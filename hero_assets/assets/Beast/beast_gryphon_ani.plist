@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>gryphon_att_ani</key>
+		<dict>
+			<key>delay</key>
+			<real>0.1</real>
+			<key>frames</key>
+			<array>
+				<string>beast_gryphon_1.png</string>
+				<string>beast_gryphon_7.png</string>
+				<string>beast_gryphon_8.png</string>
+				<string>beast_gryphon_9.png</string>
+				<string>beast_gryphon_10.png</string>
+				<string>beast_gryphon_11.png</string>
+				<string>beast_gryphon_12.png</string>
+				<string>beast_gryphon_13.png</string>
+				<string>beast_gryphon_14.png</string>
+				<string>beast_gryphon_1.png</string>
+			</array>
+		</dict>
+		<key>gryphon_wait_ani</key>
+		<dict>
+			<key>delay</key>
+			<real>0.1</real>
+			<key>frames</key>
+			<array>
+				<string>beast_gryphon_1.png</string>
+				<string>beast_gryphon_2.png</string>
+				<string>beast_gryphon_3.png</string>
+				<string>beast_gryphon_4.png</string>
+				<string>beast_gryphon_5.png</string>
+				<string>beast_gryphon_6.png</string>
+				<string>beast_gryphon_1.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+	<dict>
+		<key>spritesheets</key>
+		<array>
+			<string>Beast/beast_gryphon_set.plist</string>
+		</array>
+		<key>format</key>
+		<integer>1</integer>
+	</dict>
+</dict>
+</plist>

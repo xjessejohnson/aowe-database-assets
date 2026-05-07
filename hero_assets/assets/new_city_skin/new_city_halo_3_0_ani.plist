@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>new_city_halo_3_0_daiji</key>
+		<dict>
+			<key>delay</key>
+			<real>0.15</real>
+			<key>frames</key>
+			<array>
+	            <string>Sjingji_000_.png</string>
+	            <string>Sjingji_001_.png</string>
+	            <string>Sjingji_002_.png</string>
+	            <string>Sjingji_003_.png</string>
+	            <string>Sjingji_004_.png</string>
+	            <string>Sjingji_005_.png</string>
+	            <string>Sjingji_006_.png</string>
+	            <string>Sjingji_007_.png</string>
+	            <string>Sjingji_008_.png</string>
+	            <string>Sjingji_009_.png</string>
+	            <string>Sjingji_010_.png</string>
+	            <string>Sjingji_011_.png</string>
+	            <string>Sjingji_012_.png</string>
+	            <string>Sjingji_013_.png</string>
+	            <string>Sjingji_014_.png</string>
+	            <string>Sjingji_015_.png</string>
+	            <string>Sjingji_016_.png</string>
+	            <string>Sjingji_017_.png</string>
+	            <string>Sjingji_018_.png</string>
+	            <string>Sjingji_019_.png</string>
+	            <string>Sjingji_020_.png</string>
+	            <string>Sjingji_021_.png</string>
+	            <string>Sjingji_022_.png</string>
+	            <string>Sjingji_023_.png</string>
+	            <string>Sjingji_024_.png</string>
+	            <string>Sjingji_025_.png</string>
+				<string>Sjingji_026_.png</string>
+				<string>Sjingji_027_.png</string>
+				<string>Sjingji_028_.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>new_city_skin/new_city_halo_3_0.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

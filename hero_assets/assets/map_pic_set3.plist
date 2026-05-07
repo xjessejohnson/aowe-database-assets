@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+    <dict>
+        <key>frames</key>
+        <dict>
+            <key>mu_imperialcity.png</key>
+            <dict>
+                <key>frame</key>
+                <string>{{2,2},{519,375}}</string>
+                <key>offset</key>
+                <string>{0,-4}</string>
+                <key>rotated</key>
+                <false/>
+                <key>sourceColorRect</key>
+                <string>{{1,11},{519,375}}</string>
+                <key>sourceSize</key>
+                <string>{521,389}</string>
+            </dict>
+        </dict>
+        <key>metadata</key>
+        <dict>
+            <key>format</key>
+            <integer>2</integer>
+            <key>realTextureFileName</key>
+            <string>map_pic_set3.pvr.ccz</string>
+            <key>size</key>
+            <string>{523,379}</string>
+            <key>smartupdate</key>
+            <string>$TexturePacker:SmartUpdate:6c642655697d6bf891483a446f1b2d4f:1/1$</string>
+            <key>textureFileName</key>
+            <string>map_pic_set3.pvr.ccz</string>
+        </dict>
+    </dict>
+</plist>

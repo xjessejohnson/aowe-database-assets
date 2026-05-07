@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>new_city_156_daiji</key>
+		<dict>
+			<key>delay</key>
+			<real>0.15</real>
+			<key>frames</key>
+			<array>
+	            <string>queqiaoxian_00.png</string>
+	            <string>queqiaoxian_01.png</string>
+	            <string>queqiaoxian_02.png</string>
+	            <string>queqiaoxian_03.png</string>
+	            <string>queqiaoxian_04.png</string>
+	            <string>queqiaoxian_05.png</string>
+	            <string>queqiaoxian_06.png</string>
+	            <string>queqiaoxian_07.png</string>
+	            <string>queqiaoxian_08.png</string>
+	            <string>queqiaoxian_09.png</string>
+	            <string>queqiaoxian_10.png</string>
+	            <string>queqiaoxian_11.png</string>
+	            <string>queqiaoxian_12.png</string>
+	            <string>queqiaoxian_13.png</string>
+	            <string>queqiaoxian_14.png</string>
+	            <string>queqiaoxian_15.png</string>
+	            <string>queqiaoxian_16.png</string>
+	            <string>queqiaoxian_17.png</string>
+	            <string>queqiaoxian_18.png</string>
+	            <string>queqiaoxian_19.png</string>
+	            <string>queqiaoxian_20.png</string>
+	            <string>queqiaoxian_21.png</string>
+	            <string>queqiaoxian_22.png</string>
+	            <string>queqiaoxian_23.png</string>
+	            <string>queqiaoxian_24.png</string>
+	            <string>queqiaoxian_25.png</string>
+	            <string>queqiaoxian_26.png</string>
+	            <string>queqiaoxian_27.png</string>
+	            <string>queqiaoxian_28.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>new_city_skin/new_city_156.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

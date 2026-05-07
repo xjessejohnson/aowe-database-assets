@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>cast_iron_ani</key>
+		<dict>
+			<key>delay</key>
+			<real>0.15</real>
+			<key>frames</key>
+			<array>
+				<string>cast_iron_ani_00.png</string>
+				<string>cast_iron_ani_01.png</string>
+				<string>cast_iron_ani_02.png</string>
+				<string>cast_iron_ani_03.png</string>
+				<string>cast_iron_ani_04.png</string>
+			</array>
+		</dict>
+		<key>linkage_skill_ani</key>
+		<dict>
+			<key>delay</key>
+			<real>0.2000</real>
+			<key>frames</key>
+			<array>
+				<string>connect_skill_1.png</string>
+				<string>connect_skill_2.png</string>
+				<string>connect_skill_3.png</string>
+				<string>connect_skill_4.png</string>
+				<string>connect_skill_5.png</string>
+			</array>
+		</dict>
+	</dict>
+    <key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>cast_iron_set.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+
+</dict>
+</plist>

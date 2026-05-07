@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>new_city_192_daiji</key>
+		<dict>
+			<key>delay</key>
+			<real>0.15</real>
+			<key>frames</key>
+			<array>
+	            <string>ShenglinShouhu_00.png</string>
+	            <string>ShenglinShouhu_01.png</string>
+	            <string>ShenglinShouhu_02.png</string>
+	            <string>ShenglinShouhu_03.png</string>
+	            <string>ShenglinShouhu_04.png</string>
+	            <string>ShenglinShouhu_05.png</string>
+	            <string>ShenglinShouhu_06.png</string>
+	            <string>ShenglinShouhu_07.png</string>
+	            <string>ShenglinShouhu_08.png</string>
+	            <string>ShenglinShouhu_09.png</string>
+	            <string>ShenglinShouhu_10.png</string>
+	            <string>ShenglinShouhu_11.png</string>
+	            <string>ShenglinShouhu_12.png</string>
+	            <string>ShenglinShouhu_13.png</string>
+	            <string>ShenglinShouhu_14.png</string>
+	            <string>ShenglinShouhu_15.png</string>
+	            <string>ShenglinShouhu_16.png</string>
+	            <string>ShenglinShouhu_17.png</string>
+	            <string>ShenglinShouhu_18.png</string>
+	            <string>ShenglinShouhu_19.png</string>
+	            <string>ShenglinShouhu_20.png</string>
+	            <string>ShenglinShouhu_21.png</string>
+	            <string>ShenglinShouhu_22.png</string>
+	            <string>ShenglinShouhu_23.png</string>
+	            <string>ShenglinShouhu_24.png</string>
+	            <string>ShenglinShouhu_25.png</string>
+	            <string>ShenglinShouhu_26.png</string>
+	            <string>ShenglinShouhu_27.png</string>
+	            <string>ShenglinShouhu_28.png</string>
+	            <string>ShenglinShouhu_29.png</string>
+	            <string>ShenglinShouhu_30.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>new_city_skin/new_city_192.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

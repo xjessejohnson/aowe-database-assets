@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>battle_goblin_be_att_ani</key>
+		<dict>
+			<key>delay</key>
+			<real>0.2</real>
+			<key>frames</key>
+			<array>
+				<string>battle_goblin_be_att_1.png</string>
+				<string>battle_goblin_be_att_2.png</string>
+				<string>battle_goblin_be_att_3.png</string>
+				<string>battle_goblin_be_att_4.png</string>
+				<string>battle_goblin_be_att_5.png</string>
+				<string>battle_goblin_be_att_6.png</string>
+				<string>battle_goblin_be_att_7.png</string>
+				<string>battle_goblin_be_att_8.png</string>
+			</array>
+		</dict>
+		<key>goblin_angry_ani</key>
+		<dict>
+			<key>delay</key>
+			<real>0.05</real>
+			<key>frames</key>
+			<array>
+				<string>goblin_angry_1.png</string>
+				<string>goblin_angry_2.png</string>
+				<string>goblin_angry_3.png</string>
+				<string>goblin_angry_4.png</string>
+				<string>goblin_angry_5.png</string>
+				<string>goblin_angry_6.png</string>
+				<string>goblin_angry_7.png</string>
+				<string>goblin_angry_8.png</string>
+			</array>
+		</dict>
+		<key>goblin_star_ani</key>
+		<dict>
+			<key>delay</key>
+			<real>0.1</real>
+			<key>frames</key>
+			<array>
+				<string>goblin_star_1.png</string>
+				<string>goblin_star_2.png</string>
+				<string>goblin_star_3.png</string>
+			</array>
+		</dict>
+	</dict>
+    <key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>battle_goblin_set.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+
+</dict>
+</plist>

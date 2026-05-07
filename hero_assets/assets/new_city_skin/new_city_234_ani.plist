@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>new_city_234_daiji</key>
+		<dict>
+			<key>delay</key>
+			<real>0.15</real>
+			<key>frames</key>
+			<array>
+	            <string>hanhui_00.png</string>
+	            <string>hanhui_01.png</string>
+	            <string>hanhui_02.png</string>
+	            <string>hanhui_03.png</string>
+	            <string>hanhui_04.png</string>
+	            <string>hanhui_05.png</string>
+	            <string>hanhui_06.png</string>
+	            <string>hanhui_07.png</string>
+	            <string>hanhui_08.png</string>
+	            <string>hanhui_09.png</string>
+	            <string>hanhui_10.png</string>
+	            <string>hanhui_11.png</string>
+	            <string>hanhui_12.png</string>
+	            <string>hanhui_13.png</string>
+	            <string>hanhui_14.png</string>
+	            <string>hanhui_15.png</string>
+	            <string>hanhui_16.png</string>
+	            <string>hanhui_17.png</string>
+	            <string>hanhui_18.png</string>
+	            <string>hanhui_19.png</string>
+	            <string>hanhui_20.png</string>
+	            <string>hanhui_21.png</string>
+	            <string>hanhui_22.png</string>
+	            <string>hanhui_23.png</string>
+	            <string>hanhui_24.png</string>
+	            <string>hanhui_25.png</string>
+	            <string>hanhui_26.png</string>
+	            <string>hanhui_27.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>new_city_skin/new_city_234.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

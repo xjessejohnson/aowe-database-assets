@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>new_city_163_daiji</key>
+		<dict>
+			<key>delay</key>
+			<real>0.15</real>
+			<key>frames</key>
+			<array>
+	            <string>niulang_00.png</string>
+	            <string>niulang_01.png</string>
+	            <string>niulang_02.png</string>
+	            <string>niulang_03.png</string>
+	            <string>niulang_04.png</string>
+	            <string>niulang_05.png</string>
+	            <string>niulang_06.png</string>
+	            <string>niulang_07.png</string>
+	            <string>niulang_08.png</string>
+	            <string>niulang_09.png</string>
+	            <string>niulang_10.png</string>
+	            <string>niulang_11.png</string>
+	            <string>niulang_12.png</string>
+	            <string>niulang_13.png</string>
+	            <string>niulang_14.png</string>
+	            <string>niulang_15.png</string>
+	            <string>niulang_16.png</string>
+	            <string>niulang_17.png</string>
+	            <string>niulang_18.png</string>
+	            <string>niulang_19.png</string>
+	            <string>niulang_20.png</string>
+	            <string>niulang_21.png</string>
+	            <string>niulang_22.png</string>
+	            <string>niulang_23.png</string>
+	            <string>niulang_24.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>new_city_skin/new_city_163.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>new_city_116_daiji</key>
+		<dict>
+			<key>delay</key>
+			<real>0.15</real>
+			<key>frames</key>
+			<array>
+	            <string>嫦娥攻击_03.png</string>
+	            <string>嫦娥攻击_06.png</string>
+	            <string>嫦娥攻击_09.png</string>
+	            <string>嫦娥攻击_12.png</string>
+	            <string>嫦娥攻击_15.png</string>
+	            <string>嫦娥攻击_18.png</string>
+	            <string>嫦娥攻击_21.png</string>
+	            <string>嫦娥攻击_24.png</string>
+	            <string>嫦娥攻击_27.png</string>
+	            <string>嫦娥攻击_30.png</string>
+	            <string>嫦娥攻击_33.png</string>
+	            <string>嫦娥攻击_36.png</string>
+	            <string>嫦娥攻击_39.png</string>
+	            <string>嫦娥攻击_42.png</string>
+	            <string>嫦娥攻击_45.png</string>
+	            <string>嫦娥攻击_48.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>new_city_skin/new_city_116.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

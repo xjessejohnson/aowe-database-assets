@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>emo_daiji</key>
+		<dict>
+			<key>delay</key>
+			<real>0.1</real>
+			<key>frames</key>
+			<array>
+				<string>daiji_00000.png</string>
+				<string>daiji_00015.png</string>
+				<string>daiji_00030.png</string>
+				<string>daiji_00045.png</string>
+			</array>
+		</dict>
+		<key>emo_gongji</key>
+		<dict>
+			<key>delay</key>
+			<real>0.1</real>
+			<key>frames</key>
+			<array>
+				<string>gongji_00000.png</string>
+				<string>gongji_00011.png</string>
+				<string>gongji_00014.png</string>
+				<string>gongji_00017.png</string>
+				<string>gongji_00019.png</string>
+				<string>gongji_00021.png</string>
+				<string>gongji_00024.png</string>
+				<string>gongji_00026.png</string>
+				<string>gongji_00029.png</string>
+				<string>gongji_00037.png</string>
+			</array>
+		</dict>
+		<key>emo_shouji</key>
+		<dict>
+			<key>delay</key>
+			<real>0.1</real>
+			<key>frames</key>
+			<array>
+				<string>shouji_00000.png</string>
+				<string>shouji_00002.png</string>
+				<string>shouji_00004.png</string>
+				<string>shouji_00006.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>emozhandou.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

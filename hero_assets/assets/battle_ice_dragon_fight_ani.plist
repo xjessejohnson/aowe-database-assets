@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>dragon_ice_ani</key>
+		<dict>
+			<key>delay</key>
+			<real>0.2</real>
+			<key>frames</key>
+			<array>
+				<string>battle_ice_dragon_att_1.png</string>
+				<string>battle_ice_dragon_att_2.png</string>
+				<string>battle_ice_dragon_att_3.png</string>
+				<string>battle_ice_dragon_att_4.png</string>
+				<string>battle_ice_dragon_att_5.png</string>
+				<string>battle_ice_dragon_att_6.png</string>
+				<string>battle_ice_dragon_att_7.png</string>
+			</array>
+		</dict>
+		<key>be_dragon_iced_ani</key>
+		<dict>
+			<key>delay</key>
+			<real>0.2</real>
+			<key>frames</key>
+			<array>
+				<string>battle_be_iced_1.png</string>
+				<string>battle_be_iced_2.png</string>
+				<string>battle_be_iced_3.png</string>
+				<string>battle_be_iced_4.png</string>
+				<string>battle_be_iced_5.png</string>
+				<string>battle_be_iced_6.png</string>
+				<string>battle_be_iced_7.png</string>
+				<string>battle_be_iced_8.png</string>
+				<string>battle_be_iced_9.png</string>
+				<string>battle_be_iced_10.png</string>
+				<string>battle_be_iced_11.png</string>
+				<string>battle_be_iced_12.png</string>
+				<string>battle_be_iced_13.png</string>
+				<string>battle_be_iced_14.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>battle_ice_dragon_fight_set.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

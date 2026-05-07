@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>hero_reciuit</key>
+		<dict>
+			<key>delay</key>
+			<real>0.1</real>
+			<key>frames</key>
+			<array>
+				<string>hero_build_ani1.png</string>
+				<string>hero_build_ani2.png</string>
+				<string>hero_build_ani2.png</string>
+				<string>hero_build_ani1.png</string>
+				<string>hero_build_ani1.png</string>
+				<string>hero_build_ani2.png</string>
+				<string>hero_build_ani2.png</string>
+				<string>hero_build_ani1.png</string>
+				<string>hero_build_ani3.png</string>
+				<string>hero_build_ani4.png</string>
+				<string>hero_build_ani5.png</string>
+				<string>hero_build_ani6.png</string>
+				<string>hero_build_ani7.png</string>
+				<string>hero_build_ani8.png</string>
+				<string>hero_build_ani9.png</string>
+				<string>hero_build_ani10.png</string>
+				<string>hero_build_ani11.png</string>
+				<string>hero_build_ani12.png</string>
+				<string>hero_build_ani13.png</string>
+			</array>
+		</dict>
+	</dict>
+</dict>
+</plist>

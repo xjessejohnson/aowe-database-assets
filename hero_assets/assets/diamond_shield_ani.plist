@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>diamond_shield</key>
+		<dict>
+			<key>delay</key>
+			<real>0.15</real>
+			<key>frames</key>
+			<array>
+				<string>diamond_shield_1.png</string>
+				<string>diamond_shield_2.png</string>
+				<string>diamond_shield_3.png</string>
+				<string>diamond_shield_4.png</string>
+				<string>diamond_shield_5.png</string>
+				<string>diamond_shield_6.png</string>
+				<string>diamond_shield_7.png</string>
+				<string>diamond_shield_8.png</string>
+				<string>diamond_shield_9.png</string>
+				<string>diamond_shield_10.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+	<dict>
+		<key>spritesheets</key>
+		<array>
+			<string>diamond_shield_set.plist</string>
+		</array>
+		<key>format</key>
+		<integer>1</integer>
+	</dict>
+</dict>
+</plist>

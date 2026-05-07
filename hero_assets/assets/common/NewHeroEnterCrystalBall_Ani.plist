@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>NewHeroEnterCrystalBall</key>
+		<dict>
+			<key>delay</key>
+			<real>0.1</real>
+			<key>frames</key>
+			<array>
+				<string>NewHeroEnterCrystalBall01.png</string>
+				<string>NewHeroEnterCrystalBall02.png</string>
+				<string>NewHeroEnterCrystalBall03.png</string>
+				<string>NewHeroEnterCrystalBall04.png</string>
+				<string>NewHeroEnterCrystalBall05.png</string>
+				<string>NewHeroEnterCrystalBall06.png</string>
+				<string>NewHeroEnterCrystalBall07.png</string>
+				<string>NewHeroEnterCrystalBall08.png</string>
+				<string>NewHeroEnterCrystalBall09.png</string>
+				<string>NewHeroEnterCrystalBall10.png</string>
+				<string>NewHeroEnterCrystalBall11.png</string>
+				<string>NewHeroEnterCrystalBall12.png</string>
+				<string>NewHeroEnterCrystalBall13.png</string>
+				<string>NewHeroEnterCrystalBall14.png</string>
+				<string>NewHeroEnterCrystalBall15.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>common/NewHeroEnterCrystalBall.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

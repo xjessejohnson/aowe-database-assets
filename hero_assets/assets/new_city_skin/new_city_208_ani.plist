@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>new_city_208_daiji</key>
+		<dict>
+			<key>delay</key>
+			<real>0.15</real>
+			<key>frames</key>
+			<array>
+	            <string>dadaochuanzhagn_00.png</string>
+	            <string>dadaochuanzhagn_01.png</string>
+	            <string>dadaochuanzhagn_02.png</string>
+	            <string>dadaochuanzhagn_03.png</string>
+	            <string>dadaochuanzhagn_04.png</string>
+	            <string>dadaochuanzhagn_05.png</string>
+	            <string>dadaochuanzhagn_06.png</string>
+	            <string>dadaochuanzhagn_07.png</string>
+	            <string>dadaochuanzhagn_08.png</string>
+	            <string>dadaochuanzhagn_09.png</string>
+	            <string>dadaochuanzhagn_10.png</string>
+	            <string>dadaochuanzhagn_11.png</string>
+	            <string>dadaochuanzhagn_12.png</string>
+	            <string>dadaochuanzhagn_13.png</string>
+	            <string>dadaochuanzhagn_14.png</string>
+	            <string>dadaochuanzhagn_15.png</string>
+	            <string>dadaochuanzhagn_16.png</string>
+	            <string>dadaochuanzhagn_17.png</string>
+	            <string>dadaochuanzhagn_18.png</string>
+	            <string>dadaochuanzhagn_19.png</string>
+	            <string>dadaochuanzhagn_20.png</string>
+	            <string>dadaochuanzhagn_21.png</string>
+	            <string>dadaochuanzhagn_22.png</string>
+	            <string>dadaochuanzhagn_23.png</string>
+	            <string>dadaochuanzhagn_24.png</string>
+	            <string>dadaochuanzhagn_25.png</string>
+	            <string>dadaochuanzhagn_26.png</string>
+	            <string>dadaochuanzhagn_27.png</string>
+	            <string>dadaochuanzhagn_28.png</string>
+	            <string>dadaochuanzhagn_29.png</string>
+	            <string>dadaochuanzhagn_30.png</string>
+	            <string>dadaochuanzhagn_31.png</string>
+	            <string>dadaochuanzhagn_32.png</string>
+	            <string>dadaochuanzhagn_33.png</string>
+	            <string>dadaochuanzhagn_34.png</string>
+	            <string>dadaochuanzhagn_35.png</string>
+	            <string>dadaochuanzhagn_36.png</string>
+	            <string>dadaochuanzhagn_37.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>new_city_skin/new_city_208.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

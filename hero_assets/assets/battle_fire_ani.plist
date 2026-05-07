@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>battle_fire</key>
+		<dict>
+			<key>delay</key>
+			<real>0.1</real>
+			<key>frames</key>
+			<array>
+				<string>fire_01.png</string>
+				<string>fire_02.png</string>
+				<string>fire_03.png</string>
+				<string>fire_04.png</string>
+				<string>fire_05.png</string>
+				<string>fire_06.png</string>
+				<string>fire_07.png</string>
+				<string>fire_08.png</string>
+			</array>
+		</dict>
+	</dict>
+    <key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>battle_fire_set.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>year_monster_att_ani</key>
+		<dict>
+			<key>delay</key>
+			<real>0.1</real>
+			<key>frames</key>
+			<array>
+				<string>beast_year_monster_1.png</string>
+				<string>beast_year_monster_2.png</string>
+				<string>beast_year_monster_3.png</string>
+				<string>beast_year_monster_4.png</string>
+				<string>beast_year_monster_5.png</string>
+				<string>beast_year_monster_6.png</string>
+				<string>beast_year_monster_7.png</string>
+				<string>beast_year_monster_8.png</string>
+				<string>beast_year_monster_9.png</string>
+				<string>beast_year_monster_10.png</string>
+				<string>beast_year_monster_11.png</string>
+				<string>beast_year_monster_12.png</string>
+				<string>beast_year_monster_1.png</string>
+			</array>
+		</dict>
+		<key>year_monster_wait_ani</key>
+		<dict>
+			<key>delay</key>
+			<real>0.1</real>
+			<key>frames</key>
+			<array>
+				<string>beast_year_monster_1.png</string>
+				<string>beast_year_monster_15.png</string>
+				<string>beast_year_monster_16.png</string>
+				<string>beast_year_monster_17.png</string>
+				<string>beast_year_monster_18.png</string>
+				<string>beast_year_monster_19.png</string>
+				<string>beast_year_monster_20.png</string>
+				<string>beast_year_monster_1.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+	<dict>
+		<key>spritesheets</key>
+		<array>
+			<string>Beast/beast_year_monster_set.plist</string>
+		</array>
+		<key>format</key>
+		<integer>1</integer>
+	</dict>
+</dict>
+</plist>

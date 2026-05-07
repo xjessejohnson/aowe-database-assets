@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>new_city_halo_4_1_daiji</key>
+		<dict>
+			<key>delay</key>
+			<real>0.15</real>
+			<key>frames</key>
+			<array>
+	            <string>Sbagua_000_.png</string>
+	            <string>Sbagua_001_.png</string>
+	            <string>Sbagua_002_.png</string>
+	            <string>Sbagua_003_.png</string>
+	            <string>Sbagua_004_.png</string>
+	            <string>Sbagua_005_.png</string>
+	            <string>Sbagua_006_.png</string>
+	            <string>Sbagua_007_.png</string>
+	            <string>Sbagua_008_.png</string>
+	            <string>Sbagua_009_.png</string>
+	            <string>Sbagua_010_.png</string>
+	            <string>Sbagua_011_.png</string>
+	            <string>Sbagua_012_.png</string>
+	            <string>Sbagua_013_.png</string>
+	            <string>Sbagua_014_.png</string>
+	            <string>Sbagua_015_.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>new_city_skin/new_city_halo_4_1.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

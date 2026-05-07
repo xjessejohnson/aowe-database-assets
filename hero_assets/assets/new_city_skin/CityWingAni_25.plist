@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>CityWingAni_25_daiji</key>
+		<dict>
+			<key>delay</key>
+			<real>0.15</real>
+			<key>frames</key>
+			<array>
+				<string>youlanmizong_00.png</string>
+				<string>youlanmizong_01.png</string>
+				<string>youlanmizong_02.png</string>
+				<string>youlanmizong_03.png</string>
+				<string>youlanmizong_04.png</string>
+				<string>youlanmizong_05.png</string>
+				<string>youlanmizong_06.png</string>
+				<string>youlanmizong_07.png</string>
+				<string>youlanmizong_08.png</string>
+				<string>youlanmizong_09.png</string>
+				<string>youlanmizong_10.png</string>
+				<string>youlanmizong_11.png</string>
+				<string>youlanmizong_12.png</string>
+				<string>youlanmizong_13.png</string>
+				<string>youlanmizong_14.png</string>
+				<string>youlanmizong_15.png</string>
+				<string>youlanmizong_16.png</string>
+				<string>youlanmizong_17.png</string>
+				<string>youlanmizong_18.png</string>
+				<string>youlanmizong_19.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>new_city_skin/CityWing_25.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

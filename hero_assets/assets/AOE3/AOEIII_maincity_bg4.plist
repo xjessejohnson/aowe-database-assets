@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+    <dict>
+        <key>frames</key>
+        <dict>
+            <key>ui_aoe3_main_city_part4.jpg</key>
+            <dict>
+                <key>frame</key>
+                <string>{{0,0},{1024,1024}}</string>
+                <key>offset</key>
+                <string>{0,0}</string>
+                <key>rotated</key>
+                <false/>
+                <key>sourceColorRect</key>
+                <string>{{0,0},{1024,1024}}</string>
+                <key>sourceSize</key>
+                <string>{1024,1024}</string>
+            </dict>
+        </dict>
+        <key>metadata</key>
+        <dict>
+            <key>format</key>
+            <integer>2</integer>
+            <key>realTextureFileName</key>
+            <string>AOEIII_maincity_bg4.pkm</string>
+            <key>size</key>
+            <string>{1024,1024}</string>
+            <key>smartupdate</key>
+            <string>$TexturePacker:SmartUpdate:6c3e5db4b1b2ec3f301935d74783d5bb:1/1$</string>
+            <key>textureFileName</key>
+            <string>AOEIII_maincity_bg4.pkm</string>
+        </dict>
+    </dict>
+</plist>

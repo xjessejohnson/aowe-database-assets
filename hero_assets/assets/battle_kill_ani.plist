@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>battle_kill</key>
+		<dict>
+			<key>delay</key>
+			<real>0.1</real>
+			<key>frames</key>
+			<array>
+				<string>kill_1_.png</string>
+				<string>kill_2_.png</string>
+				<string>kill_3_.png</string>
+				<string>kill_4_.png</string>
+				<string>kill_5_.png</string>
+				<string>kill_6_.png</string>
+				<string>kill_7_.png</string>
+				<string>kill_8_.png</string>
+				<string>kill_9_.png</string>
+				<string>kill_10_.png</string>
+				<string>kill_11_.png</string>
+				<string>kill_12_.png</string>
+				<string>kill_13_.png</string>
+				<string>kill_14_.png</string>
+				<string>kill_15_.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>battle_kill_set.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

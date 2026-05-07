@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>red_dragon_effect</key>
+		<dict>
+			<key>delay</key>
+			<real>0.1</real>
+			<key>frames</key>
+			<array>
+				<string>Dragon_R_Effice_22_.png</string>
+				<string>Dragon_R_Effice_23_.png</string>
+				<string>Dragon_R_Effice_24_.png</string>
+				<string>Dragon_R_Effice_25_.png</string>
+				<string>Dragon_R_Effice_26_.png</string>
+				<string>Dragon_R_Effice_27_.png</string>
+				<string>Dragon_R_Effice_28_.png</string>
+				<string>Dragon_R_Effice_29_.png</string>
+				<string>Dragon_R_Effice_30_.png</string>
+				<string>Dragon_R_Effice_31_.png</string>
+				<string>Dragon_R_Effice_32_.png</string>
+				<string>Dragon_R_Effice_33_.png</string>
+				<string>Dragon_R_Effice_34_.png</string>
+				<string>Dragon_R_Effice_35_.png</string>
+				<string>Dragon_R_Effice_36_.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>red_dragon_effect_set.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

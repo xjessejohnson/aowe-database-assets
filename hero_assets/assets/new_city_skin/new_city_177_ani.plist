@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>new_city_177_daiji</key>
+		<dict>
+			<key>delay</key>
+			<real>0.15</real>
+			<key>frames</key>
+			<array>
+	            <string>huancaishenshou_00.png</string>
+	            <string>huancaishenshou_01.png</string>
+	            <string>huancaishenshou_02.png</string>
+	            <string>huancaishenshou_03.png</string>
+	            <string>huancaishenshou_04.png</string>
+	            <string>huancaishenshou_05.png</string>
+	            <string>huancaishenshou_06.png</string>
+	            <string>huancaishenshou_07.png</string>
+	            <string>huancaishenshou_08.png</string>
+	            <string>huancaishenshou_09.png</string>
+	            <string>huancaishenshou_10.png</string>
+	            <string>huancaishenshou_11.png</string>
+	            <string>huancaishenshou_12.png</string>
+	            <string>huancaishenshou_13.png</string>
+	            <string>huancaishenshou_14.png</string>
+	            <string>huancaishenshou_15.png</string>
+	            <string>huancaishenshou_16.png</string>
+	            <string>huancaishenshou_17.png</string>
+	            <string>huancaishenshou_18.png</string>
+	            <string>huancaishenshou_19.png</string>
+	            <string>huancaishenshou_20.png</string>
+	            <string>huancaishenshou_21.png</string>
+	            <string>huancaishenshou_22.png</string>
+	            <string>huancaishenshou_23.png</string>
+	            <string>huancaishenshou_24.png</string>
+	            <string>huancaishenshou_25.png</string>
+	            <string>huancaishenshou_26.png</string>
+	            <string>huancaishenshou_27.png</string>
+	            <string>huancaishenshou_28.png</string>
+	            <string>huancaishenshou_29.png</string>
+	            <string>huancaishenshou_30.png</string>
+	            <string>huancaishenshou_31.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>new_city_skin/new_city_177.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>new_city_202_daiji</key>
+		<dict>
+			<key>delay</key>
+			<real>0.15</real>
+			<key>frames</key>
+			<array>
+	            <string>ezhibaoluan_00.png</string>
+	            <string>ezhibaoluan_01.png</string>
+	            <string>ezhibaoluan_02.png</string>
+	            <string>ezhibaoluan_03.png</string>
+	            <string>ezhibaoluan_04.png</string>
+	            <string>ezhibaoluan_05.png</string>
+	            <string>ezhibaoluan_06.png</string>
+	            <string>ezhibaoluan_07.png</string>
+	            <string>ezhibaoluan_08.png</string>
+	            <string>ezhibaoluan_09.png</string>
+	            <string>ezhibaoluan_010.png</string>
+	            <string>ezhibaoluan_011.png</string>
+	            <string>ezhibaoluan_012.png</string>
+	            <string>ezhibaoluan_013.png</string>
+	            <string>ezhibaoluan_014.png</string>
+	            <string>ezhibaoluan_015.png</string>
+	            <string>ezhibaoluan_016.png</string>
+	            <string>ezhibaoluan_017.png</string>
+	            <string>ezhibaoluan_018.png</string>
+	            <string>ezhibaoluan_019.png</string>
+	            <string>ezhibaoluan_020.png</string>
+	            <string>ezhibaoluan_021.png</string>
+	            <string>ezhibaoluan_022.png</string>
+	            <string>ezhibaoluan_023.png</string>
+	            <string>ezhibaoluan_024.png</string>
+	            <string>ezhibaoluan_025.png</string>
+	            <string>ezhibaoluan_026.png</string>
+	            <string>ezhibaoluan_027.png</string>
+	            <string>ezhibaoluan_028.png</string>
+	            <string>ezhibaoluan_029.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>new_city_skin/new_city_202.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

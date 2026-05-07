@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>nameplate_ani_80</key>
+		<dict>
+			<key>delay</key>
+			<real>0.1</real>
+			<key>frames</key>
+			<array>
+				<string>ThunderDragon_00.png</string>
+				<string>ThunderDragon_01.png</string>
+				<string>ThunderDragon_02.png</string>
+				<string>ThunderDragon_03.png</string>
+				<string>ThunderDragon_04.png</string>
+				<string>ThunderDragon_05.png</string>
+				<string>ThunderDragon_06.png</string>
+				<string>ThunderDragon_07.png</string>
+				<string>ThunderDragon_08.png</string>
+				<string>ThunderDragon_09.png</string>
+				<string>ThunderDragon_10.png</string>
+				<string>ThunderDragon_11.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+	<dict>
+		<key>spritesheets</key>
+		<array>
+			<string>flash_card/nameplate_type_80_set.plist</string>
+		</array>
+		<key>format</key>
+		<integer>1</integer>
+	</dict>
+</dict>
+</plist>

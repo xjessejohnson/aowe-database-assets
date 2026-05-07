@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>new_city_halo_3_1_daiji</key>
+		<dict>
+			<key>delay</key>
+			<real>0.15</real>
+			<key>frames</key>
+			<array>
+	            <string>Xjingji_000_.png</string>
+	            <string>Xjingji_001_.png</string>
+	            <string>Xjingji_002_.png</string>
+	            <string>Xjingji_003_.png</string>
+	            <string>Xjingji_004_.png</string>
+	            <string>Xjingji_005_.png</string>
+	            <string>Xjingji_006_.png</string>
+	            <string>Xjingji_007_.png</string>
+	            <string>Xjingji_008_.png</string>
+	            <string>Xjingji_009_.png</string>
+	            <string>Xjingji_010_.png</string>
+	            <string>Xjingji_011_.png</string>
+	            <string>Xjingji_012_.png</string>
+	            <string>Xjingji_013_.png</string>
+	            <string>Xjingji_014_.png</string>
+	            <string>Xjingji_015_.png</string>
+	            <string>Xjingji_016_.png</string>
+	            <string>Xjingji_017_.png</string>
+	            <string>Xjingji_018_.png</string>
+	            <string>Xjingji_019_.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>new_city_skin/new_city_halo_3_1.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

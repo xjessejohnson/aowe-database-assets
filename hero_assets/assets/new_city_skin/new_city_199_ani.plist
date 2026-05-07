@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>new_city_199_daiji</key>
+		<dict>
+			<key>delay</key>
+			<real>0.15</real>
+			<key>frames</key>
+			<array>
+	            <string>hynshsty_00.png</string>
+	            <string>hynshsty_01.png</string>
+	            <string>hynshsty_02.png</string>
+	            <string>hynshsty_03.png</string>
+	            <string>hynshsty_04.png</string>
+	            <string>hynshsty_05.png</string>
+	            <string>hynshsty_06.png</string>
+	            <string>hynshsty_07.png</string>
+	            <string>hynshsty_08.png</string>
+	            <string>hynshsty_09.png</string>
+	            <string>hynshsty_010.png</string>
+	            <string>hynshsty_011.png</string>
+	            <string>hynshsty_012.png</string>
+	            <string>hynshsty_013.png</string>
+	            <string>hynshsty_014.png</string>
+	            <string>hynshsty_015.png</string>
+	            <string>hynshsty_016.png</string>
+	            <string>hynshsty_017.png</string>
+	            <string>hynshsty_018.png</string>
+	            <string>hynshsty_019.png</string>
+	            <string>hynshsty_020.png</string>
+	            <string>hynshsty_021.png</string>
+	            <string>hynshsty_022.png</string>
+	            <string>hynshsty_023.png</string>
+	            <string>hynshsty_024.png</string>
+	            <string>hynshsty_025.png</string>
+	            <string>hynshsty_026.png</string>
+	            <string>hynshsty_027.png</string>
+	            <string>hynshsty_028.png</string>
+	            <string>hynshsty_029.png</string>
+	            <string>hynshsty_030.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>new_city_skin/new_city_199.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

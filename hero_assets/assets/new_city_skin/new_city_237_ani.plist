@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>new_city_237_daiji</key>
+		<dict>
+			<key>delay</key>
+			<real>0.15</real>
+			<key>frames</key>
+			<array>
+	            <string>lingyu_00.png</string>
+	            <string>lingyu_01.png</string>
+	            <string>lingyu_02.png</string>
+	            <string>lingyu_03.png</string>
+	            <string>lingyu_04.png</string>
+	            <string>lingyu_05.png</string>
+	            <string>lingyu_06.png</string>
+	            <string>lingyu_07.png</string>
+	            <string>lingyu_08.png</string>
+	            <string>lingyu_09.png</string>
+	            <string>lingyu_10.png</string>
+	            <string>lingyu_11.png</string>
+	            <string>lingyu_12.png</string>
+	            <string>lingyu_13.png</string>
+	            <string>lingyu_14.png</string>
+	            <string>lingyu_15.png</string>
+	            <string>lingyu_16.png</string>
+	            <string>lingyu_17.png</string>
+	            <string>lingyu_18.png</string>
+	            <string>lingyu_19.png</string>
+	            <string>lingyu_20.png</string>
+	            <string>lingyu_21.png</string>
+	            <string>lingyu_22.png</string>
+	            <string>lingyu_23.png</string>
+	            <string>lingyu_24.png</string>
+	            <string>lingyu_25.png</string>
+	            <string>lingyu_26.png</string>
+	            <string>lingyu_27.png</string>
+	            <string>lingyu_28.png</string>
+	            <string>lingyu_29.png</string>
+	            <string>lingyu_30.png</string>
+	            <string>lingyu_31.png</string>
+	            <string>lingyu_32.png</string>
+	            <string>lingyu_33.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>new_city_skin/new_city_237.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

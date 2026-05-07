@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>iron_dragon_att_ani</key>
+		<dict>
+			<key>delay</key>
+			<real>0.1</real>
+			<key>frames</key>
+			<array>
+				<string>iron_def_00009.png</string>
+				<string>iron_def_000010.png</string>
+				<string>iron_def_000011.png</string>
+				<string>iron_def_000012.png</string>
+				<string>iron_def_000013.png</string>
+				<string>iron_def_000014.png</string>
+			</array>
+		</dict>
+		<key>iron_dragon_wait_ani</key>
+		<dict>
+			<key>delay</key>
+			<real>0.1</real>
+			<key>frames</key>
+			<array>
+				<string>iron_def_00001.png</string>
+				<string>iron_def_00002.png</string>
+				<string>iron_def_00003.png</string>
+				<string>iron_def_00004.png</string>
+				<string>iron_def_00005.png</string>
+				<string>iron_def_00006.png</string>
+				<string>iron_def_00007.png</string>
+				<string>iron_def_00008.png</string>
+			</array>
+		</dict>
+		<key>iron_dragon_att_eff_ani</key>
+		<dict>
+			<key>delay</key>
+			<real>0.1</real>
+			<key>frames</key>
+			<array>
+				<string>attack_00001.png</string>
+				<string>attack_00002.png</string>
+				<string>attack_00003.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+	<dict>
+		<key>spritesheets</key>
+		<array>
+			<string>hero_ani/iron_dragon/hero_iron_dragon_set.plist</string>
+		</array>
+		<key>format</key>
+		<integer>1</integer>
+	</dict>
+</dict>
+</plist>

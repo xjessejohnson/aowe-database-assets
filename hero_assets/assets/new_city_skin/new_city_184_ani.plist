@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>new_city_184_daiji</key>
+		<dict>
+			<key>delay</key>
+			<real>0.15</real>
+			<key>frames</key>
+			<array>
+	            <string>Hudiexianzi_00.png</string>
+	            <string>Hudiexianzi_01.png</string>
+	            <string>Hudiexianzi_02.png</string>
+	            <string>Hudiexianzi_03.png</string>
+	            <string>Hudiexianzi_04.png</string>
+	            <string>Hudiexianzi_05.png</string>
+	            <string>Hudiexianzi_06.png</string>
+	            <string>Hudiexianzi_07.png</string>
+	            <string>Hudiexianzi_08.png</string>
+	            <string>Hudiexianzi_09.png</string>
+	            <string>Hudiexianzi_10.png</string>
+	            <string>Hudiexianzi_11.png</string>
+	            <string>Hudiexianzi_12.png</string>
+	            <string>Hudiexianzi_13.png</string>
+	            <string>Hudiexianzi_14.png</string>
+	            <string>Hudiexianzi_15.png</string>
+	            <string>Hudiexianzi_16.png</string>
+	            <string>Hudiexianzi_17.png</string>
+	            <string>Hudiexianzi_18.png</string>
+	            <string>Hudiexianzi_19.png</string>
+	            <string>Hudiexianzi_20.png</string>
+	            <string>Hudiexianzi_21.png</string>
+	            <string>Hudiexianzi_22.png</string>
+	            <string>Hudiexianzi_23.png</string>
+	            <string>Hudiexianzi_24.png</string>
+	            <string>Hudiexianzi_25.png</string>
+	            <string>Hudiexianzi_26.png</string>
+	            <string>Hudiexianzi_27.png</string>
+	            <string>Hudiexianzi_28.png</string>
+	            <string>Hudiexianzi_29.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>new_city_skin/new_city_184.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

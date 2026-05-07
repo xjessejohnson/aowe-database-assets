@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>Lion_Heart_ani</key>
+		<dict>
+			<key>delay</key>
+			<real>0.05</real>
+			<key>frames</key>
+			<array>
+				<string>Lion_Heart_ani_1_01.png</string>
+				<string>Lion_Heart_ani_1_02.png</string>
+				<string>Lion_Heart_ani_1_03.png</string>
+				<string>Lion_Heart_ani_1_04.png</string>
+				<string>Lion_Heart_ani_1_05.png</string>
+				<string>Lion_Heart_ani_1_06.png</string>
+				<string>Lion_Heart_ani_1_07.png</string>
+				<string>Lion_Heart_ani_2_01.png</string>
+				<string>Lion_Heart_ani_2_02.png</string>
+				<string>Lion_Heart_ani_2_03.png</string>
+				<string>Lion_Heart_ani_2_04.png</string>
+				<string>Lion_Heart_ani_2_05.png</string>
+				<string>Lion_Heart_ani_2_06.png</string>
+				<string>Lion_Heart_ani_2_07.png</string>
+			</array>
+		</dict>
+	</dict>	
+    <key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>role_battle_Lion_Heart_set.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

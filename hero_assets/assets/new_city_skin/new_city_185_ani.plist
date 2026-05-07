@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>new_city_185_daiji</key>
+		<dict>
+			<key>delay</key>
+			<real>0.15</real>
+			<key>frames</key>
+			<array>
+	            <string>PijiuHouse_00.png</string>
+	            <string>PijiuHouse_01.png</string>
+	            <string>PijiuHouse_02.png</string>
+	            <string>PijiuHouse_03.png</string>
+	            <string>PijiuHouse_04.png</string>
+	            <string>PijiuHouse_05.png</string>
+	            <string>PijiuHouse_06.png</string>
+	            <string>PijiuHouse_07.png</string>
+	            <string>PijiuHouse_08.png</string>
+	            <string>PijiuHouse_09.png</string>
+	            <string>PijiuHouse_10.png</string>
+	            <string>PijiuHouse_11.png</string>
+	            <string>PijiuHouse_12.png</string>
+	            <string>PijiuHouse_13.png</string>
+	            <string>PijiuHouse_14.png</string>
+	            <string>PijiuHouse_15.png</string>
+	            <string>PijiuHouse_16.png</string>
+	            <string>PijiuHouse_17.png</string>
+	            <string>PijiuHouse_18.png</string>
+	            <string>PijiuHouse_19.png</string>
+	            <string>PijiuHouse_20.png</string>
+	            <string>PijiuHouse_21.png</string>
+	            <string>PijiuHouse_22.png</string>
+	            <string>PijiuHouse_23.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>new_city_skin/new_city_185.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

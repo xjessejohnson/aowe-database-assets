@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>boss_attack</key>
+		<dict>
+			<key>delay</key>
+			<real>0.1</real>
+			<key>frames</key>
+			<array>
+				<string>boss_dragon_1_1.png</string>
+				<string>boss_dragon_1_2.png</string>
+				<string>boss_dragon_1_3.png</string>
+				<string>boss_dragon_1_4.png</string>
+				<string>boss_dragon_1_5.png</string>
+				<string>boss_dragon_1_6.png</string>
+				<string>boss_dragon_1_7.png</string>
+				<string>boss_dragon_1_8.png</string>
+			</array>
+		</dict>
+	</dict>	
+    <key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>role_battle_boss_dragon_set.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>miluan</key>
+		<dict>
+			<key>delay</key>
+			<real>0.1</real>
+			<key>frames</key>
+			<array>
+				<string>fense_01.png</string>
+				<string>fense_02.png</string>
+				<string>fense_03.png</string>
+				<string>fense_04.png</string>
+				<string>fense_05.png</string>
+				<string>fense_06.png</string>	
+				<string>fense_07.png</string>
+				<string>fense_08.png</string>
+				<string>fense_09.png</string>	
+				<string>fense_10.png</string>
+				<string>fense_11.png</string>
+				<string>fense_12.png</string>
+				<string>fense_13.png</string>	
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>skill_miluan_set.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

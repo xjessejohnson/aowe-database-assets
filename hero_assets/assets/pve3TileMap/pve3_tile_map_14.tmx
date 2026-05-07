@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.0" orientation="orthogonal" renderorder="right-down" width="20" height="10" tilewidth="64" tileheight="72" nextobjectid="997">
+ <tileset firstgid="2" name="pve3_element_iecberg_big" tilewidth="363" tileheight="276">
+  <image source="pve3_element_iecberg_big.png" width="1815" height="276"/>
+ </tileset>
+ <tileset firstgid="7" name="pve3_element_other" tilewidth="80" tileheight="90">
+  <image source="pve3_element_other.png" width="880" height="90"/>
+ </tileset>
+ <tileset firstgid="18" name="pve3_element_iecberg_small" tilewidth="185" tileheight="130">
+  <image source="pve3_element_iecberg_small.png" width="370" height="130"/>
+ </tileset>
+ <tileset firstgid="20" name="pve3_element_city" tilewidth="185" tileheight="130">
+  <image source="pve3_element_city.png" width="370" height="150"/>
+ </tileset>
+ <objectgroup name="2">
+  <object id="873" gid="2" x="1047" y="242"/>
+  <object id="889" gid="2147483650" x="1102" y="498"/>
+  <object id="924" gid="5" x="894" y="478"/>
+  <object id="890" gid="6" x="951" y="296"/>
+  <object id="879" gid="5" x="329" y="753"/>
+  <object id="876" gid="2" x="305" y="457"/>
+  <object id="896" gid="2" x="-37" y="166"/>
+  <object id="886" gid="2147483650" x="-75" y="439"/>
+  <object id="926" gid="10" x="1054" y="125"/>
+  <object id="927" gid="10" x="1094" y="138"/>
+  <object id="928" gid="10" x="1209" y="230"/>
+  <object id="929" gid="10" x="1180" y="297"/>
+  <object id="930" gid="10" x="1001" y="447"/>
+  <object id="931" gid="10" x="1206" y="481"/>
+  <object id="932" gid="10" x="1149" y="479"/>
+  <object id="933" gid="10" x="796" y="480"/>
+  <object id="934" gid="10" x="834" y="452"/>
+  <object id="935" gid="9" x="551" y="218"/>
+  <object id="936" gid="9" x="705" y="204"/>
+  <object id="941" gid="9" x="728" y="245"/>
+  <object id="942" gid="9" x="760" y="277"/>
+  <object id="943" gid="9" x="668" y="274"/>
+  <object id="945" gid="9" x="503" y="65"/>
+  <object id="946" gid="9" x="90" y="258"/>
+  <object id="947" gid="9" x="6" y="270"/>
+  <object id="948" gid="9" x="40" y="226"/>
+  <object id="949" gid="9" x="-3" y="416"/>
+  <object id="952" gid="9" x="281" y="442"/>
+  <object id="953" gid="9" x="297" y="473"/>
+  <object id="954" gid="9" x="575" y="512"/>
+  <object id="955" gid="9" x="565" y="542"/>
+  <object id="956" gid="9" x="555" y="577"/>
+  <object id="957" gid="9" x="604" y="465"/>
+  <object id="958" gid="9" x="653" y="556"/>
+  <object id="959" gid="9" x="679" y="535"/>
+  <object id="963" gid="9" x="641" y="278"/>
+  <object id="964" gid="19" x="918" y="125"/>
+  <object id="965" gid="18" x="832" y="111"/>
+  <object id="967" gid="10" x="1004" y="151"/>
+  <object id="968" gid="10" x="952" y="165"/>
+  <object id="969" gid="10" x="882" y="147"/>
+  <object id="875" gid="2" x="614" y="462"/>
+  <object id="995" gid="2" x="219" y="341"/>
+  <object id="882" gid="5" x="527" y="564"/>
+  <object id="909" gid="19" x="626" y="317"/>
+  <object id="914" gid="18" x="858" y="559"/>
+  <object id="913" gid="18" x="912" y="556"/>
+ </objectgroup>
+ <objectgroup name="1">
+  <object id="473" name="node1" gid="20" x="143" y="141"/>
+  <object id="474" name="node2" gid="20" x="209" y="336"/>
+  <object id="475" name="node3" gid="20" x="46" y="543"/>
+  <object id="476" name="node4" gid="20" x="384" y="532.5"/>
+  <object id="477" name="node5" gid="20" x="551.667" y="354.333"/>
+  <object id="478" name="node6" gid="20" x="416.667" y="193"/>
+  <object id="479" name="node7" gid="20" x="735" y="185"/>
+  <object id="480" name="node8" gid="20" x="899.667" y="359"/>
+  <object id="482" name="node11" gid="14" x="1132" y="196"/>
+  <object id="483" name="node10" gid="21" x="1058.67" y="535"/>
+  <object id="740" gid="16" x="216.667" y="304.333"/>
+  <object id="741" gid="16" x="285.333" y="361.667"/>
+  <object id="742" gid="16" x="282" y="386.333"/>
+  <object id="743" gid="16" x="268.667" y="403.667"/>
+  <object id="744" gid="16" x="242" y="413"/>
+  <object id="745" gid="16" x="209.333" y="417.667"/>
+  <object id="746" gid="16" x="176.667" y="421"/>
+  <object id="747" gid="16" x="144.667" y="427"/>
+  <object id="748" gid="16" x="108" y="431.667"/>
+  <object id="749" gid="16" x="78" y="442.333"/>
+  <object id="750" gid="16" x="61.3333" y="465"/>
+  <object id="751" gid="16" x="58" y="487.667"/>
+  <object id="752" gid="16" x="61.3333" y="511.667"/>
+  <object id="753" gid="16" x="130" y="571.667"/>
+  <object id="756" gid="16" x="156.667" y="587.667"/>
+  <object id="757" gid="16" x="186" y="598.333"/>
+  <object id="758" gid="16" x="218.667" y="607"/>
+  <object id="759" gid="16" x="252" y="611.667"/>
+  <object id="760" gid="16" x="280" y="614.333"/>
+  <object id="761" gid="16" x="310.667" y="616.333"/>
+  <object id="762" gid="16" x="343.333" y="617"/>
+  <object id="765" gid="16" x="378" y="618.333"/>
+  <object id="766" gid="16" x="408.667" y="613.667"/>
+  <object id="767" gid="16" x="433.333" y="600.333"/>
+  <object id="768" gid="16" x="449.333" y="582.333"/>
+  <object id="769" gid="16" x="457.333" y="559.667"/>
+  <object id="770" gid="16" x="396.667" y="497"/>
+  <object id="771" gid="16" x="397.333" y="472.333"/>
+  <object id="772" gid="16" x="422" y="456.333"/>
+  <object id="773" gid="16" x="453.333" y="455"/>
+  <object id="774" gid="16" x="480.667" y="461.667"/>
+  <object id="775" gid="16" x="509.333" y="467"/>
+  <object id="776" gid="16" x="540.667" y="467"/>
+  <object id="777" gid="16" x="568.667" y="464.333"/>
+  <object id="778" gid="16" x="590.667" y="450.333"/>
+  <object id="779" gid="16" x="606.667" y="431.667"/>
+  <object id="780" gid="16" x="617.333" y="412.333"/>
+  <object id="781" gid="16" x="625.333" y="388.333"/>
+  <object id="782" gid="16" x="568" y="311"/>
+  <object id="783" gid="16" x="548" y="295.667"/>
+  <object id="784" gid="16" x="526" y="276.333"/>
+  <object id="785" gid="16" x="508.667" y="255.667"/>
+  <object id="786" gid="16" x="497.333" y="232.333"/>
+  <object id="787" gid="16" x="492.667" y="214.333"/>
+  <object id="788" gid="16" x="427.5" y="159.5"/>
+  <object id="796" gid="16" x="434" y="135"/>
+  <object id="797" gid="16" x="480" y="98"/>
+  <object id="798" gid="16" x="450" y="112"/>
+  <object id="799" gid="16" x="517" y="87.5"/>
+  <object id="800" gid="16" x="553" y="89.5"/>
+  <object id="801" gid="16" x="729.5" y="155"/>
+  <object id="802" gid="16" x="822.667" y="215.667"/>
+  <object id="803" gid="16" x="829" y="239.333"/>
+  <object id="804" gid="16" x="837.667" y="262"/>
+  <object id="808" gid="16" x="852.667" y="284"/>
+  <object id="809" gid="16" x="901.333" y="332.333"/>
+  <object id="828" gid="16" x="971.333" y="393.667"/>
+  <object id="829" gid="16" x="972.667" y="421"/>
+  <object id="830" gid="16" x="931.333" y="457.667"/>
+  <object id="831" gid="16" x="900" y="452.333"/>
+  <object id="832" gid="16" x="956.667" y="442.333"/>
+  <object id="833" gid="16" x="862.667" y="441"/>
+  <object id="834" gid="16" x="841.333" y="426.333"/>
+  <object id="835" gid="16" x="811.333" y="416.333"/>
+  <object id="836" gid="16" x="782.667" y="414.333"/>
+  <object id="837" gid="16" x="757.333" y="429"/>
+  <object id="838" gid="16" x="738.667" y="452.333"/>
+  <object id="840" gid="16" x="732" y="481"/>
+  <object id="841" gid="16" x="738" y="506.333"/>
+  <object id="842" gid="16" x="800" y="575"/>
+  <object id="843" gid="16" x="814.667" y="593"/>
+  <object id="848" gid="16" x="831.333" y="609"/>
+  <object id="849" gid="16" x="857.333" y="623.667"/>
+  <object id="850" gid="16" x="886.667" y="630.333"/>
+  <object id="851" gid="16" x="917.333" y="634.333"/>
+  <object id="852" gid="16" x="950.667" y="635.667"/>
+  <object id="853" gid="16" x="983.333" y="634.333"/>
+  <object id="854" gid="16" x="1017.33" y="633.667"/>
+  <object id="855" gid="16" x="1046.67" y="631.667"/>
+  <object id="856" gid="16" x="1072" y="623"/>
+  <object id="857" gid="16" x="1094.67" y="611"/>
+  <object id="858" gid="16" x="1116" y="594.333"/>
+  <object id="859" gid="16" x="1134" y="575.333"/>
+  <object id="860" gid="16" x="1049.33" y="474.333"/>
+  <object id="861" gid="16" x="1048" y="452.333"/>
+  <object id="862" gid="16" x="1057.33" y="431.667"/>
+  <object id="863" gid="16" x="1082.67" y="421"/>
+  <object id="864" gid="16" x="1106.67" y="411.667"/>
+  <object id="865" gid="16" x="1124.67" y="391.667"/>
+  <object id="866" gid="16" x="1131.33" y="364.333"/>
+  <object id="867" gid="16" x="1126.67" y="341.667"/>
+  <object id="868" gid="16" x="1112.67" y="318.333"/>
+  <object id="869" gid="16" x="1104.67" y="288.333"/>
+  <object id="870" gid="16" x="1111" y="254.333"/>
+  <object id="871" gid="16" x="1119.33" y="236.333"/>
+  <object id="884" gid="5" x="212" y="554"/>
+  <object id="900" gid="19" x="1033" y="107"/>
+  <object id="903" gid="19" x="316" y="97"/>
+  <object id="907" gid="19" x="82" y="361"/>
+  <object id="481" name="node9" gid="20" x="719.333" y="546.667"/>
+  <object id="973" gid="16" x="225" y="172.5"/>
+  <object id="977" gid="16" x="235.5" y="196"/>
+  <object id="978" gid="16" x="227.5" y="217.5"/>
+  <object id="979" gid="16" x="213.5" y="236.5"/>
+  <object id="980" gid="16" x="201.5" y="257.5"/>
+  <object id="981" gid="16" x="201" y="284"/>
+  <object id="982" gid="16" x="584" y="101"/>
+  <object id="983" gid="16" x="609" y="113"/>
+  <object id="984" gid="16" x="640" y="126"/>
+  <object id="985" gid="16" x="671" y="137"/>
+  <object id="986" gid="16" x="701" y="147"/>
+  <object id="989" gid="16" x="873" y="307"/>
+ </objectgroup>
+</map>

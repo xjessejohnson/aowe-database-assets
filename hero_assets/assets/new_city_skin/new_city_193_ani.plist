@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>new_city_193_daiji</key>
+		<dict>
+			<key>delay</key>
+			<real>0.15</real>
+			<key>frames</key>
+			<array>
+	            <string>Fenghou_00.png</string>
+	            <string>Fenghou_01.png</string>
+	            <string>Fenghou_02.png</string>
+	            <string>Fenghou_03.png</string>
+	            <string>Fenghou_04.png</string>
+	            <string>Fenghou_05.png</string>
+	            <string>Fenghou_06.png</string>
+	            <string>Fenghou_07.png</string>
+	            <string>Fenghou_08.png</string>
+	            <string>Fenghou_09.png</string>
+	            <string>Fenghou_10.png</string>
+	            <string>Fenghou_11.png</string>
+	            <string>Fenghou_12.png</string>
+	            <string>Fenghou_13.png</string>
+	            <string>Fenghou_14.png</string>
+	            <string>Fenghou_15.png</string>
+	            <string>Fenghou_16.png</string>
+	            <string>Fenghou_17.png</string>
+	            <string>Fenghou_18.png</string>
+	            <string>Fenghou_19.png</string>
+	            <string>Fenghou_20.png</string>
+	            <string>Fenghou_21.png</string>
+	            <string>Fenghou_22.png</string>
+	            <string>Fenghou_23.png</string>
+	            <string>Fenghou_24.png</string>
+	            <string>Fenghou_25.png</string>
+	            <string>Fenghou_26.png</string>
+	            <string>Fenghou_27.png</string>
+	            <string>Fenghou_28.png</string>
+	            <string>Fenghou_29.png</string>
+	            <string>Fenghou_30.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>new_city_skin/new_city_193.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>new_city_236_daiji</key>
+		<dict>
+			<key>delay</key>
+			<real>0.15</real>
+			<key>frames</key>
+			<array>
+	            <string>linlie_00.png</string>
+	            <string>linlie_01.png</string>
+	            <string>linlie_02.png</string>
+	            <string>linlie_03.png</string>
+	            <string>linlie_04.png</string>
+	            <string>linlie_05.png</string>
+	            <string>linlie_06.png</string>
+	            <string>linlie_07.png</string>
+	            <string>linlie_08.png</string>
+	            <string>linlie_09.png</string>
+	            <string>linlie_10.png</string>
+	            <string>linlie_11.png</string>
+	            <string>linlie_12.png</string>
+	            <string>linlie_13.png</string>
+	            <string>linlie_14.png</string>
+	            <string>linlie_15.png</string>
+	            <string>linlie_16.png</string>
+	            <string>linlie_17.png</string>
+	            <string>linlie_18.png</string>
+	            <string>linlie_19.png</string>
+	            <string>linlie_20.png</string>
+	            <string>linlie_21.png</string>
+	            <string>linlie_22.png</string>
+	            <string>linlie_23.png</string>
+	            <string>linlie_24.png</string>
+	            <string>linlie_25.png</string>
+	            <string>linlie_26.png</string>
+	            <string>linlie_27.png</string>
+	            <string>linlie_28.png</string>
+	            <string>linlie_29.png</string>
+	            <string>linlie_30.png</string>
+	            <string>linlie_31.png</string>
+	            <string>linlie_32.png</string>
+	            <string>linlie_33.png</string>
+	            <string>linlie_34.png</string>
+	            <string>linlie_35.png</string>
+	            <string>linlie_36.png</string>
+	            <string>linlie_37.png</string>
+	            <string>linlie_38.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>new_city_skin/new_city_236.plist</string>
+            <string>new_city_skin/new_city_236_1.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

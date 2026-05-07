@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>new_city_235_daiji</key>
+		<dict>
+			<key>delay</key>
+			<real>0.15</real>
+			<key>frames</key>
+			<array>
+	            <string>huangpao_00.png</string>
+	            <string>huangpao_01.png</string>
+	            <string>huangpao_02.png</string>
+	            <string>huangpao_03.png</string>
+	            <string>huangpao_04.png</string>
+	            <string>huangpao_05.png</string>
+	            <string>huangpao_06.png</string>
+	            <string>huangpao_07.png</string>
+	            <string>huangpao_08.png</string>
+	            <string>huangpao_09.png</string>
+	            <string>huangpao_10.png</string>
+	            <string>huangpao_11.png</string>
+	            <string>huangpao_12.png</string>
+	            <string>huangpao_13.png</string>
+	            <string>huangpao_14.png</string>
+	            <string>huangpao_15.png</string>
+	            <string>huangpao_16.png</string>
+	            <string>huangpao_17.png</string>
+	            <string>huangpao_18.png</string>
+	            <string>huangpao_19.png</string>
+	            <string>huangpao_20.png</string>
+	            <string>huangpao_21.png</string>
+	            <string>huangpao_22.png</string>
+	            <string>huangpao_23.png</string>
+	            <string>huangpao_24.png</string>
+	            <string>huangpao_25.png</string>
+	            <string>huangpao_26.png</string>
+	            <string>huangpao_27.png</string>
+	            <string>huangpao_28.png</string>
+	            <string>huangpao_29.png</string>
+	            <string>huangpao_30.png</string>
+	            <string>huangpao_31.png</string>
+	            <string>huangpao_32.png</string>
+	            <string>huangpao_33.png</string>
+	            <string>huangpao_34.png</string>
+	            <string>huangpao_35.png</string>
+	            <string>huangpao_36.png</string>
+	            <string>huangpao_37.png</string>
+	            <string>huangpao_38.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>new_city_skin/new_city_235.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

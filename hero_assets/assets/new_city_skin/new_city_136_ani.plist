@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>new_city_136_daiji</key>
+		<dict>
+			<key>delay</key>
+			<real>0.15</real>
+			<key>frames</key>
+			<array>
+	            <string>lion_purple2_face_out_gongji-dj_0.png</string>
+	            <string>lion_purple2_face_out_gongji-dj_1.png</string>
+	            <string>lion_purple2_face_out_gongji-dj_10.png</string>
+	            <string>lion_purple2_face_out_gongji-dj_11.png</string>
+	            <string>lion_purple2_face_out_gongji-dj_12.png</string>
+	            <string>lion_purple2_face_out_gongji-dj_13.png</string>
+	            <string>lion_purple2_face_out_gongji-dj_14.png</string>
+	            <string>lion_purple2_face_out_gongji-dj_15.png</string>
+	            <string>lion_purple2_face_out_gongji-dj_16.png</string>
+	            <string>lion_purple2_face_out_gongji-dj_17.png</string>
+	            <string>lion_purple2_face_out_gongji-dj_18.png</string>
+	            <string>lion_purple2_face_out_gongji-dj_19.png</string>
+	            <string>lion_purple2_face_out_gongji-dj_2.png</string>
+	            <string>lion_purple2_face_out_gongji-dj_20.png</string>
+	            <string>lion_purple2_face_out_gongji-dj_21.png</string>
+	            <string>lion_purple2_face_out_gongji-dj_22.png</string>
+	            <string>lion_purple2_face_out_gongji-dj_23.png</string>
+	            <string>lion_purple2_face_out_gongji-dj_24.png</string>
+	            <string>lion_purple2_face_out_gongji-dj_25.png</string>
+	            <string>lion_purple2_face_out_gongji-dj_26.png</string>
+	            <string>lion_purple2_face_out_gongji-dj_3.png</string>
+	            <string>lion_purple2_face_out_gongji-dj_4.png</string>
+	            <string>lion_purple2_face_out_gongji-dj_5.png</string>
+	            <string>lion_purple2_face_out_gongji-dj_6.png</string>
+	            <string>lion_purple2_face_out_gongji-dj_7.png</string>
+	            <string>lion_purple2_face_out_gongji-dj_8.png</string>
+	            <string>lion_purple2_face_out_gongji-dj_9.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>new_city_skin/new_city_136.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

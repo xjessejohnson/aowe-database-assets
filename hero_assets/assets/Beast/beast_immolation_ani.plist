@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>beast_immolation</key>
+		<dict>
+			<key>delay</key>
+			<real>0.1</real>
+			<key>frames</key>
+			<array>
+				<string>beast_immolation_1.png</string>
+				<string>beast_immolation_2.png</string>
+				<string>beast_immolation_3.png</string>
+				<string>beast_immolation_4.png</string>
+				<string>beast_immolation_5.png</string>
+				<string>beast_immolation_6.png</string>
+				<string>beast_immolation_7.png</string>
+				<string>beast_immolation_8.png</string>
+				<string>beast_immolation_9.png</string>
+				<string>beast_immolation_10.png</string>
+			</array>
+		</dict>
+		<key>beast_immolation_loop</key>
+		<dict>
+			<key>delay</key>
+			<real>0.1</real>
+			<key>frames</key>
+			<array>
+				<string>beast_immolation_loop_1.png</string>
+				<string>beast_immolation_loop_2.png</string>
+				<string>beast_immolation_loop_3.png</string>
+				<string>beast_immolation_loop_4.png</string>
+				<string>beast_immolation_loop_5.png</string>
+				<string>beast_immolation_loop_6.png</string>
+				<string>beast_immolation_loop_7.png</string>
+				<string>beast_immolation_loop_8.png</string>
+				<string>beast_immolation_loop_9.png</string>
+				<string>beast_immolation_loop_10.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+	<dict>
+		<key>spritesheets</key>
+		<array>
+			<string>Beast/beast_immolation_set.plist</string>
+		</array>
+		<key>format</key>
+		<integer>1</integer>
+	</dict>
+</dict>
+</plist>

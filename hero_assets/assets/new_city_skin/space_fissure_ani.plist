@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>liexi_daiji</key>
+		<dict>
+			<key>delay</key>
+			<real>0.1</real>
+			<key>frames</key>
+			<array>
+				<string>chuansongmen1.png</string>
+				<string>chuansongmen2.png</string>
+				<string>chuansongmen3.png</string>
+				<string>chuansongmen4.png</string>
+				<string>chuansongmen5.png</string>
+				<string>chuansongmen6.png</string>
+				<string>chuansongmen7.png</string>
+				<string>chuansongmen8.png</string>
+				<string>chuansongmen9.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>new_city_skin/space_fissure.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

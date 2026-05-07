@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>new_city_196_daiji</key>
+		<dict>
+			<key>delay</key>
+			<real>0.15</real>
+			<key>frames</key>
+			<array>
+	            <string>hzxwzf_00.png</string>
+	            <string>hzxwzf_01.png</string>
+	            <string>hzxwzf_02.png</string>
+	            <string>hzxwzf_03.png</string>
+	            <string>hzxwzf_04.png</string>
+	            <string>hzxwzf_05.png</string>
+	            <string>hzxwzf_06.png</string>
+	            <string>hzxwzf_07.png</string>
+	            <string>hzxwzf_08.png</string>
+	            <string>hzxwzf_09.png</string>
+	            <string>hzxwzf_010.png</string>
+	            <string>hzxwzf_011.png</string>
+	            <string>hzxwzf_012.png</string>
+	            <string>hzxwzf_013.png</string>
+	            <string>hzxwzf_014.png</string>
+	            <string>hzxwzf_015.png</string>
+	            <string>hzxwzf_016.png</string>
+	            <string>hzxwzf_017.png</string>
+	            <string>hzxwzf_018.png</string>
+	            <string>hzxwzf_019.png</string>
+	            <string>hzxwzf_020.png</string>
+	            <string>hzxwzf_021.png</string>
+	            <string>hzxwzf_022.png</string>
+	            <string>hzxwzf_023.png</string>
+	            <string>hzxwzf_024.png</string>
+	            <string>hzxwzf_025.png</string>
+	            <string>hzxwzf_026.png</string>
+	            <string>hzxwzf_027.png</string>
+	            <string>hzxwzf_028.png</string>
+	            <string>hzxwzf_029.png</string>
+	            <string>hzxwzf_030.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>new_city_skin/new_city_196.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

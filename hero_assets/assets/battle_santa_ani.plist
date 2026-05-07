@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>battle_santa_be_att_ani</key>
+		<dict>
+			<key>delay</key>
+			<real>0.2</real>
+			<key>frames</key>
+			<array>
+				<string>battle_santa_be_att_1.png</string>
+				<string>battle_santa_be_att_2.png</string>
+				<string>battle_santa_be_att_3.png</string>
+				<string>battle_santa_be_att_4.png</string>
+				<string>battle_santa_be_att_5.png</string>
+				<string>battle_santa_be_att_6.png</string>
+				<string>battle_santa_be_att_7.png</string>
+				<string>battle_santa_be_att_8.png</string>
+				<string>battle_santa_be_att_9.png</string>
+				<string>battle_santa_be_att_10.png</string>
+			</array>
+		</dict>
+		<key>santa_buff_ani</key>
+		<dict>
+			<key>delay</key>
+			<real>0.1</real>
+			<key>frames</key>
+			<array>
+				<string>battle_santa_buff_1.png</string>
+				<string>battle_santa_buff_2.png</string>
+				<string>battle_santa_buff_3.png</string>
+				<string>battle_santa_buff_4.png</string>
+				<string>battle_santa_buff_5.png</string>
+				<string>battle_santa_buff_6.png</string>
+				<string>battle_santa_buff_7.png</string>
+				<string>battle_santa_buff_8.png</string>
+				<string>battle_santa_buff_9.png</string>
+				<string>battle_santa_buff_10.png</string>
+				<string>battle_santa_buff_11.png</string>
+				<string>battle_santa_buff_12.png</string>
+				<string>battle_santa_buff_13.png</string>
+				<string>battle_santa_buff_14.png</string>
+				<string>battle_santa_buff_15.png</string>
+				<string>battle_santa_buff_16.png</string>
+				<string>battle_santa_buff_17.png</string>
+			</array>
+		</dict>
+	</dict>
+    <key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>battle_santa_set.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

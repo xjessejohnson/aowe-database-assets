@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>new_city_halo_1_1_daiji</key>
+		<dict>
+			<key>delay</key>
+			<real>0.15</real>
+			<key>frames</key>
+			<array>
+	            <string>B_00.png</string>
+	            <string>B_01.png</string>
+	            <string>B_02.png</string>
+	            <string>B_03.png</string>
+	            <string>B_04.png</string>
+	            <string>B_05.png</string>
+	            <string>B_06.png</string>
+	            <string>B_07.png</string>
+	            <string>B_08.png</string>
+	            <string>B_09.png</string>
+	            <string>B_10.png</string>
+	            <string>B_11.png</string>
+	            <string>B_12.png</string>
+	            <string>B_13.png</string>
+	            <string>B_14.png</string>
+	            <string>B_15.png</string>
+	            <string>B_16.png</string>
+	            <string>B_17.png</string>
+	            <string>B_18.png</string>
+	            <string>B_19.png</string>
+	            <string>B_20.png</string>
+	            <string>B_21.png</string>
+	            <string>B_22.png</string>
+	            <string>B_23.png</string>
+	            <string>B_24.png</string>
+	            <string>B_25.png</string>
+				<string>B_26.png</string>
+				<string>B_27.png</string>
+				<string>B_28.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>new_city_skin/new_city_halo_1_1.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

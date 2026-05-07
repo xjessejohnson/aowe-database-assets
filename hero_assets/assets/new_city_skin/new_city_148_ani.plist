@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>new_city_148_daiji</key>
+		<dict>
+			<key>delay</key>
+			<real>0.15</real>
+			<key>frames</key>
+			<array>
+	            <string>taijixiongmao_00.png</string>
+	            <string>taijixiongmao_01.png</string>
+	            <string>taijixiongmao_02.png</string>
+	            <string>taijixiongmao_03.png</string>
+	            <string>taijixiongmao_04.png</string>
+	            <string>taijixiongmao_05.png</string>
+	            <string>taijixiongmao_06.png</string>
+	            <string>taijixiongmao_07.png</string>
+	            <string>taijixiongmao_08.png</string>
+	            <string>taijixiongmao_09.png</string>
+	            <string>taijixiongmao_10.png</string>
+	            <string>taijixiongmao_11.png</string>
+	            <string>taijixiongmao_12.png</string>
+	            <string>taijixiongmao_13.png</string>
+	            <string>taijixiongmao_14.png</string>
+	            <string>taijixiongmao_15.png</string>
+	            <string>taijixiongmao_16.png</string>
+	            <string>taijixiongmao_17.png</string>
+	            <string>taijixiongmao_18.png</string>
+	            <string>taijixiongmao_19.png</string>
+	            <string>taijixiongmao_20.png</string>
+	            <string>taijixiongmao_21.png</string>
+	            <string>taijixiongmao_22.png</string>
+	            <string>taijixiongmao_23.png</string>
+	            <string>taijixiongmao_24.png</string>
+	            <string>taijixiongmao_25.png</string>
+	            <string>taijixiongmao_26.png</string>
+	            <string>taijixiongmao_27.png</string>
+	            <string>taijixiongmao_28.png</string>
+	            <string>taijixiongmao_29.png</string>
+	            <string>taijixiongmao_30.png</string>
+	            <string>taijixiongmao_31.png</string>
+	            <string>taijixiongmao_32.png</string>
+	            <string>taijixiongmao_33.png</string>
+	            <string>taijixiongmao_34.png</string>
+	            <string>taijixiongmao_35.png</string>
+	            <string>taijixiongmao_36.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>new_city_skin/new_city_148.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

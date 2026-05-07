@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>new_city_189_daiji</key>
+		<dict>
+			<key>delay</key>
+			<real>0.15</real>
+			<key>frames</key>
+			<array>
+	            <string>Langren_00.png</string>
+	            <string>Langren_01.png</string>
+	            <string>Langren_02.png</string>
+	            <string>Langren_03.png</string>
+	            <string>Langren_04.png</string>
+	            <string>Langren_05.png</string>
+	            <string>Langren_06.png</string>
+	            <string>Langren_07.png</string>
+	            <string>Langren_08.png</string>
+	            <string>Langren_09.png</string>
+	            <string>Langren_10.png</string>
+	            <string>Langren_11.png</string>
+	            <string>Langren_12.png</string>
+	            <string>Langren_13.png</string>
+	            <string>Langren_14.png</string>
+	            <string>Langren_15.png</string>
+	            <string>Langren_16.png</string>
+	            <string>Langren_17.png</string>
+	            <string>Langren_18.png</string>
+	            <string>Langren_19.png</string>
+	            <string>Langren_20.png</string>
+	            <string>Langren_21.png</string>
+	            <string>Langren_22.png</string>
+	            <string>Langren_23.png</string>
+	            <string>Langren_24.png</string>
+	            <string>Langren_25.png</string>
+	            <string>Langren_26.png</string>
+	            <string>Langren_27.png</string>
+	            <string>Langren_28.png</string>
+	            <string>Langren_29.png</string>
+	            <string>Langren_30.png</string>
+	            <string>Langren_31.png</string>
+	            <string>Langren_32.png</string>
+	            <string>Langren_33.png</string>
+	            <string>Langren_34.png</string>
+	            <string>Langren_35.png</string>
+	            <string>Langren_36.png</string>
+	            <string>Langren_37.png</string>
+	            <string>Langren_38.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>new_city_skin/new_city_189.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

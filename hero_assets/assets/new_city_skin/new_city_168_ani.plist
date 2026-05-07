@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>new_city_168_daiji</key>
+		<dict>
+			<key>delay</key>
+			<real>0.15</real>
+			<key>frames</key>
+			<array>
+	            <string>shoushendeluyi_00.png</string>
+	            <string>shoushendeluyi_01.png</string>
+	            <string>shoushendeluyi_02.png</string>
+	            <string>shoushendeluyi_03.png</string>
+	            <string>shoushendeluyi_04.png</string>
+	            <string>shoushendeluyi_05.png</string>
+	            <string>shoushendeluyi_06.png</string>
+	            <string>shoushendeluyi_07.png</string>
+	            <string>shoushendeluyi_08.png</string>
+	            <string>shoushendeluyi_09.png</string>
+	            <string>shoushendeluyi_10.png</string>
+	            <string>shoushendeluyi_11.png</string>
+	            <string>shoushendeluyi_12.png</string>
+	            <string>shoushendeluyi_13.png</string>
+	            <string>shoushendeluyi_14.png</string>
+	            <string>shoushendeluyi_15.png</string>
+	            <string>shoushendeluyi_16.png</string>
+	            <string>shoushendeluyi_17.png</string>
+	            <string>shoushendeluyi_18.png</string>
+	            <string>shoushendeluyi_19.png</string>
+	            <string>shoushendeluyi_20.png</string>
+	            <string>shoushendeluyi_21.png</string>
+	            <string>shoushendeluyi_22.png</string>
+	            <string>shoushendeluyi_23.png</string>
+	            <string>shoushendeluyi_24.png</string>
+	            <string>shoushendeluyi_25.png</string>
+	            <string>shoushendeluyi_26.png</string>
+	            <string>shoushendeluyi_27.png</string>
+	            <string>shoushendeluyi_28.png</string>
+	            <string>shoushendeluyi_29.png</string>
+	            <string>shoushendeluyi_30.png</string>
+	            <string>shoushendeluyi_31.png</string>
+	            <string>shoushendeluyi_32.png</string>
+	            <string>shoushendeluyi_33.png</string>
+	            <string>shoushendeluyi_34.png</string>
+	            <string>shoushendeluyi_35.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>new_city_skin/new_city_168.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

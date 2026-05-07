@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>qiongqi_lightning</key>
+		<dict>
+			<key>delay</key>
+			<real>0.15</real>
+			<key>frames</key>
+			<array>
+				<string>qiongqi_lightning_1.png</string>
+				<string>qiongqi_lightning_2.png</string>
+				<string>qiongqi_lightning_3.png</string>
+				<string>qiongqi_lightning_4.png</string>
+				<string>qiongqi_lightning_5.png</string>
+				<string>qiongqi_lightning_6.png</string>
+				<string>qiongqi_lightning_7.png</string>
+				<string>qiongqi_lightning_8.png</string>
+				<string>qiongqi_lightning_9.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+	<dict>
+		<key>spritesheets</key>
+		<array>
+			<string>Beast/qiongqi_lightning_set.plist</string>
+		</array>
+		<key>format</key>
+		<integer>1</integer>
+	</dict>
+</dict>
+</plist>

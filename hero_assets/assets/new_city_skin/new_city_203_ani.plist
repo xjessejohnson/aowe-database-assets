@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>new_city_203_daiji</key>
+		<dict>
+			<key>delay</key>
+			<real>0.15</real>
+			<key>frames</key>
+			<array>
+	            <string>lzjx_0.png</string>
+	            <string>lzjx_1.png</string>
+	            <string>lzjx_2.png</string>
+	            <string>lzjx_3.png</string>
+	            <string>lzjx_4.png</string>
+	            <string>lzjx_5.png</string>
+	            <string>lzjx_6.png</string>
+	            <string>lzjx_7.png</string>
+	            <string>lzjx_8.png</string>
+	            <string>lzjx_9.png</string>
+	            <string>zzhylz_10.png</string>
+	            <string>zzhylz_11.png</string>
+	            <string>zzhylz_12.png</string>
+	            <string>zzhylz_13.png</string>
+	            <string>zzhylz_14.png</string>
+	            <string>zzhylz_15.png</string>
+	            <string>zzhylz_16.png</string>
+	            <string>zzhylz_17.png</string>
+	            <string>zzhylz_18.png</string>
+	            <string>zzhylz_19.png</string>
+	            <string>zzhylz_20.png</string>
+	            <string>zzhylz_21.png</string>
+	            <string>zzhylz_22.png</string>
+	            <string>zzhylz_23.png</string>
+	            <string>zzhylz_24.png</string>
+	            <string>zzhylz_25.png</string>
+	            <string>zzhylz_26.png</string>
+	            <string>zzhylz_27.png</string>
+	            <string>zzhylz_28.png</string>
+	            <string>zzhylz_29.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>new_city_skin/new_city_203.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

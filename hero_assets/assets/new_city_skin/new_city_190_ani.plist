@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>new_city_190_daiji</key>
+		<dict>
+			<key>delay</key>
+			<real>0.15</real>
+			<key>frames</key>
+			<array>
+	            <string>NiumoZhanshi_00.png</string>
+	            <string>NiumoZhanshi_01.png</string>
+	            <string>NiumoZhanshi_02.png</string>
+	            <string>NiumoZhanshi_03.png</string>
+	            <string>NiumoZhanshi_04.png</string>
+	            <string>NiumoZhanshi_05.png</string>
+	            <string>NiumoZhanshi_06.png</string>
+	            <string>NiumoZhanshi_07.png</string>
+	            <string>NiumoZhanshi_08.png</string>
+	            <string>NiumoZhanshi_09.png</string>
+	            <string>NiumoZhanshi_10.png</string>
+	            <string>NiumoZhanshi_11.png</string>
+	            <string>NiumoZhanshi_12.png</string>
+	            <string>NiumoZhanshi_13.png</string>
+	            <string>NiumoZhanshi_14.png</string>
+	            <string>NiumoZhanshi_15.png</string>
+	            <string>NiumoZhanshi_16.png</string>
+	            <string>NiumoZhanshi_17.png</string>
+	            <string>NiumoZhanshi_18.png</string>
+	            <string>NiumoZhanshi_19.png</string>
+	            <string>NiumoZhanshi_20.png</string>
+	            <string>NiumoZhanshi_21.png</string>
+	            <string>NiumoZhanshi_22.png</string>
+	            <string>NiumoZhanshi_23.png</string>
+	            <string>NiumoZhanshi_24.png</string>
+	            <string>NiumoZhanshi_25.png</string>
+	            <string>NiumoZhanshi_26.png</string>
+	            <string>NiumoZhanshi_27.png</string>
+	            <string>NiumoZhanshi_28.png</string>
+	            <string>NiumoZhanshi_29.png</string>
+	            <string>NiumoZhanshi_30.png</string>
+	            <string>NiumoZhanshi_31.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>new_city_skin/new_city_190.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

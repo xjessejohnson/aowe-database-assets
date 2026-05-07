@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>new_city_139_daiji</key>
+		<dict>
+			<key>delay</key>
+			<real>0.15</real>
+			<key>frames</key>
+			<array>
+	            <string>fuhuojie_00.png</string>
+	            <string>fuhuojie_01.png</string>
+	            <string>fuhuojie_02.png</string>
+	            <string>fuhuojie_03.png</string>
+	            <string>fuhuojie_04.png</string>
+	            <string>fuhuojie_05.png</string>
+	            <string>fuhuojie_06.png</string>
+	            <string>fuhuojie_07.png</string>
+	            <string>fuhuojie_08.png</string>
+	            <string>fuhuojie_09.png</string>
+	            <string>fuhuojie_10.png</string>
+	            <string>fuhuojie_11.png</string>
+	            <string>fuhuojie_12.png</string>
+	            <string>fuhuojie_14.png</string>
+	            <string>fuhuojie_16.png</string>
+	            <string>fuhuojie_18.png</string>
+	            <string>fuhuojie_20.png</string>
+	            <string>fuhuojie_21.png</string>
+	            <string>fuhuojie_22.png</string>
+	            <string>fuhuojie_23.png</string>
+	            <string>fuhuojie_24.png</string>
+	            <string>fuhuojie_25.png</string>
+	            <string>fuhuojie_27.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>new_city_skin/new_city_139.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

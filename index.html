@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Age of Warring Empire // Knowledge Base</title>
+    <style>
+        body { font-family: sans-serif; margin: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 100vh; }
+        .tech-title { font-size: 18px; font-weight: bold; margin-bottom: 10px; border-bottom: 1px solid #aaa; }
+        .container { position: relative; width: 500px; height: 400px; display: flex; align-items: center; justify-content: center; }
+        .logo { width: 150px; height: 150px; border: 1px solid #ccc; z-index: 5; background: #eee; }
+        .logo img { width: 100%; height: 100%; object-fit: cover; }
+        .node { position: absolute; text-decoration: none; color: #0645ad; font-weight: bold; font-size: 14px; text-align: center; width: 100px; }
+        .node span { display: block; font-size: 10px; color: #666; font-weight: normal; }
+        .n1 { top: 10px; } .n2 { top: 100px; right: 10px; } .n3 { bottom: 100px; right: 10px; }
+        .n4 { bottom: 10px; } .n5 { bottom: 100px; left: 10px; } .n6 { top: 100px; left: 10px; }
+        .search { margin-top: 20px; width: 300px; padding: 8px; border: 1px solid #aaa; }
+    </style>
+</head>
+<body>
+    <div class="tech-title">Age of Warring Empire // Knowledge Base</div>
+    <div class="container">
+        <div class="logo"><img src="hero_assets/icon.png" onerror="this.style.display='none';this.parentElement.innerText='LOGO';"></div>
+        <a href="heroes.html" class="node n1">Heroes<span>Stats & Skills</span></a>
+        <a href="#" class="node n2">Equipment<span>Sets & Forging</span></a>
+        <a href="#" class="node n3">Gems<span>Levels & Attributes</span></a>
+        <a href="#" class="node n4">Ancient Powers<span>Runes & Totems</span></a>
+        <a href="#" class="node n5">Alliance<span>Tech & Territory</span></a>
+        <a href="#" class="node n6">Events<span>Schedules & Logs</span></a>
+    </div>
+    <input type="text" class="search" placeholder="Query technical database...">
+    <div style="margin-top: 15px; font-size: 12px;">
+        <a href="#" style="margin: 0 10px; color: #0645ad;">Donate</a>
+        <a href="#" style="margin: 0 10px; color: #0645ad;">News</a>
+        <a href="#" style="margin: 0 10px; color: #0645ad;">Download</a>
+    </div>
+</body>
+</html>

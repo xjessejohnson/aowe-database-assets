@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>tips_animation</key>
+		<dict>
+			<key>delay</key>
+			<real>0.12</real>
+			<key>frames</key>
+			<array>
+				<string>tips_ani_0.png</string>
+				<string>tips_ani_1.png</string>
+				<string>tips_ani_2.png</string>
+				<string>tips_ani_3.png</string>
+				<string>tips_ani_4.png</string>
+				<string>tips_ani_5.png</string>
+				<string>tips_ani_6.png</string>
+				<string>tips_ani_7.png</string>
+			</array>
+		</dict>
+	</dict>
+</dict>
+</plist>

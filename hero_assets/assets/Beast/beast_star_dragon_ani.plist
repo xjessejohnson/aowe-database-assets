@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>star_dragon_att_ani</key>
+		<dict>
+			<key>delay</key>
+			<real>0.1</real>
+			<key>frames</key>
+			<array>
+				<string>SCD_15_.png</string>
+				<string>SCD_17_.png</string>
+				<string>SCD_19_.png</string>
+				<string>SCD_21_.png</string>
+				<string>SCD_23_.png</string>
+				<string>SCD_25_.png</string>
+				<string>SCD_27_.png</string>
+				<string>SCD_29_.png</string>
+				<string>SCD_30_.png</string>
+			</array>
+		</dict>
+		<key>star_dragon_wait_ani</key>
+		<dict>
+			<key>delay</key>
+			<real>0.1</real>
+			<key>frames</key>
+			<array>
+				<string>SCD_01_.png</string>
+				<string>SCD_03_.png</string>
+				<string>SCD_05_.png</string>
+				<string>SCD_07_.png</string>
+				<string>SCD_09_.png</string>
+				<string>SCD_11_.png</string>
+				<string>SCD_13_.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+	<dict>
+		<key>spritesheets</key>
+		<array>
+			<string>Beast/beast_star_dragon_set.plist</string>
+		</array>
+		<key>format</key>
+		<integer>1</integer>
+	</dict>
+</dict>
+</plist>

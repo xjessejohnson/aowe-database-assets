@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>new_city_174_daiji</key>
+		<dict>
+			<key>delay</key>
+			<real>0.15</real>
+			<key>frames</key>
+			<array>
+	            <string>langren_00.png</string>
+	            <string>langren_01.png</string>
+	            <string>langren_02.png</string>
+	            <string>langren_03.png</string>
+	            <string>langren_04.png</string>
+	            <string>langren_05.png</string>
+	            <string>langren_06.png</string>
+	            <string>langren_07.png</string>
+	            <string>langren_08.png</string>
+	            <string>langren_09.png</string>
+	            <string>langren_10.png</string>
+	            <string>langren_11.png</string>
+	            <string>langren_12.png</string>
+	            <string>langren_13.png</string>
+	            <string>langren_14.png</string>
+	            <string>langren_15.png</string>
+	            <string>langren_16.png</string>
+	            <string>langren_17.png</string>
+	            <string>langren_18.png</string>
+	            <string>langren_19.png</string>
+	            <string>langren_20.png</string>
+	            <string>langren_21.png</string>
+	            <string>langren_22.png</string>
+	            <string>langren_23.png</string>
+	            <string>langren_24.png</string>
+	            <string>langren_25.png</string>
+	            <string>langren_26.png</string>
+	            <string>langren_27.png</string>
+	            <string>langren_28.png</string>
+	            <string>langren_29.png</string>
+	            <string>langren_30.png</string>
+	            <string>langren_31.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>new_city_skin/new_city_174.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

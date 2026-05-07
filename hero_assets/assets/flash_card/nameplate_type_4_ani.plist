@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>nameplate_ani_4</key>
+		<dict>
+			<key>delay</key>
+			<real>0.1</real>
+			<key>frames</key>
+			<array>
+				<string>mingpai_gy-animation_0.png</string>
+				<string>mingpai_gy-animation_2.png</string>
+				<string>mingpai_gy-animation_4.png</string>
+				<string>mingpai_gy-animation_6.png</string>
+				<string>mingpai_gy-animation_8.png</string>
+				<string>mingpai_gy-animation_10.png</string>
+				<string>mingpai_gy-animation_12.png</string>
+				<string>mingpai_gy-animation_14.png</string>
+				<string>mingpai_gy-animation_16.png</string>
+				<string>mingpai_gy-animation_18.png</string>
+				<string>mingpai_gy-animation_20.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+	<dict>
+		<key>spritesheets</key>
+		<array>
+			<string>flash_card/nameplate_type_4_set.plist</string>
+		</array>
+		<key>format</key>
+		<integer>1</integer>
+	</dict>
+</dict>
+</plist>

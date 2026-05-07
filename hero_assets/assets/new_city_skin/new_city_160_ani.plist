@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>new_city_160_daiji</key>
+		<dict>
+			<key>delay</key>
+			<real>0.15</real>
+			<key>frames</key>
+			<array>
+	            <string>zhinv_00.png</string>
+	            <string>zhinv_01.png</string>
+	            <string>zhinv_02.png</string>
+	            <string>zhinv_03.png</string>
+	            <string>zhinv_04.png</string>
+	            <string>zhinv_05.png</string>
+	            <string>zhinv_06.png</string>
+	            <string>zhinv_07.png</string>
+	            <string>zhinv_08.png</string>
+	            <string>zhinv_09.png</string>
+	            <string>zhinv_10.png</string>
+	            <string>zhinv_11.png</string>
+	            <string>zhinv_12.png</string>
+	            <string>zhinv_13.png</string>
+	            <string>zhinv_14.png</string>
+	            <string>zhinv_15.png</string>
+	            <string>zhinv_16.png</string>
+	            <string>zhinv_17.png</string>
+	            <string>zhinv_18.png</string>
+	            <string>zhinv_19.png</string>
+	            <string>zhinv_20.png</string>
+	            <string>zhinv_21.png</string>
+	            <string>zhinv_22.png</string>
+	            <string>zhinv_23.png</string>
+	            <string>zhinv_24.png</string>
+	            <string>zhinv_25.png</string>
+	            <string>zhinv_26.png</string>
+	            <string>zhinv_27.png</string>
+	            <string>zhinv_28.png</string>
+	            <string>zhinv_29.png</string>
+	            <string>zhinv_30.png</string>
+	            <string>zhinv_31.png</string>
+	            <string>zhinv_32.png</string>
+	            <string>zhinv_33.png</string>
+	            <string>zhinv_34.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>new_city_skin/new_city_160.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

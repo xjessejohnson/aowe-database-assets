@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>black_knight_att_ani</key>
+		<dict>
+			<key>delay</key>
+			<real>0.1</real>
+			<key>frames</key>
+			<array>
+				<string>siwangqishi_attack_0.png</string>
+				<string>siwangqishi_attack_1.png</string>
+				<string>siwangqishi_attack_2.png</string>
+				<string>siwangqishi_attack_3.png</string>
+				<string>siwangqishi_attack_4.png</string>
+				<string>siwangqishi_attack_5.png</string>
+				<string>siwangqishi_attack_6.png</string>
+				<string>siwangqishi_attack_7.png</string>
+				<string>siwangqishi_attack_8.png</string>
+				<string>siwangqishi_attack_9.png</string>
+			</array>
+		</dict>
+		<key>black_knight_wait_ani</key>
+		<dict>
+			<key>delay</key>
+			<real>0.1</real>
+			<key>frames</key>
+			<array>
+				<string>siwangqishi_idle_0.png</string>
+				<string>siwangqishi_idle_1.png</string>
+				<string>siwangqishi_idle_2.png</string>
+				<string>siwangqishi_idle_3.png</string>
+				<string>siwangqishi_idle_4.png</string>
+				<string>siwangqishi_idle_5.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+	<dict>
+		<key>spritesheets</key>
+		<array>
+			<string>hero_ani/black_knight/hero_black_knight_set.plist</string>
+		</array>
+		<key>format</key>
+		<integer>1</integer>
+	</dict>
+</dict>
+</plist>

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>icephoenix_att_ani</key>
+		<dict>
+			<key>delay</key>
+			<real>0.1</real>
+			<key>frames</key>
+			<array>
+				<string>atk_girl_00007.png</string>
+				<string>atk_girl_00008.png</string>
+				<string>atk_girl_00009.png</string>
+				<string>atk_girl_00010.png</string>
+				<string>atk_girl_00011.png</string>
+				<string>atk_girl_00012.png</string>
+				<string>atk_girl_00013.png</string>
+				<string>atk_girl_00014.png</string>
+				<string>atk_girl_00015.png</string>
+				<string>atk_girl_00016.png</string>
+				<string>atk_girl_00017.png</string>
+				<string>atk_girl_00018.png</string>
+				<string>atk_girl_00019.png</string>
+				<string>atk_girl_00020.png</string>
+			</array>
+		</dict>
+		<key>icephoenix_wait_ani</key>
+		<dict>
+			<key>delay</key>
+			<real>0.1</real>
+			<key>frames</key>
+			<array>
+				<string>atk_girl_00001.png</string>
+				<string>atk_girl_00002.png</string>
+				<string>atk_girl_00003.png</string>
+				<string>atk_girl_00004.png</string>
+				<string>atk_girl_00005.png</string>
+				<string>atk_girl_00006.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+	<dict>
+		<key>spritesheets</key>
+		<array>
+			<string>Beast/icephoenix_set.plist</string>
+		</array>
+		<key>format</key>
+		<integer>1</integer>
+	</dict>
+</dict>
+</plist>

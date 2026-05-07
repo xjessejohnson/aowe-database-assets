@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--Honghaier Game Editor : Version 1.0 -->
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>shadow_hydra_ani_normal</key>
+		<dict>
+			<key>delay</key>
+			<real>0.1500</real>
+			<key>frames</key>
+			<array>
+				<string>shadow_hydra_ani_1.png</string>
+				<string>shadow_hydra_ani_2.png</string>
+				<string>shadow_hydra_ani_3.png</string>
+				<string>shadow_hydra_ani_4.png</string>
+				<string>shadow_hydra_ani_3.png</string>
+				<string>shadow_hydra_ani_2.png</string>
+			</array>
+		</dict>
+		<key>shadow_hydra_ani_attack</key>
+		<dict>
+			<key>delay</key>
+			<real>0.1500</real>
+			<key>frames</key>
+			<array>
+				<string>shadow_hydra_ani_1.png</string>
+				<string>shadow_hydra_ani_2.png</string>
+				<string>shadow_hydra_ani_3.png</string>
+				<string>shadow_hydra_ani_4.png</string>
+				<string>shadow_hydra_ani_5.png</string>
+				<string>shadow_hydra_ani_6.png</string>
+				<string>shadow_hydra_ani_7.png</string>
+				<string>shadow_hydra_ani_5.png</string>
+				<string>shadow_hydra_ani_4.png</string>
+				<string>shadow_hydra_ani_3.png</string>
+				<string>shadow_hydra_ani_2.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+	<dict>
+		<key>spritesheets</key>
+		<array>
+			<string>shadow_hydra_set.plist</string>
+		</array>
+		<key>format</key>
+		<integer>1</integer>
+	</dict>
+</dict>
+</plist>

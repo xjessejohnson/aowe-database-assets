@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>pumpkin_rest</key>
+		<dict>
+			<key>delay</key>
+			<real>0.1</real>
+			<key>frames</key>
+			<array>
+				<string>pumpkin_1.png</string>
+				<string>pumpkin_2.png</string>
+				<string>pumpkin_3.png</string>
+				<string>pumpkin_4.png</string>
+				<string>pumpkin_5.png</string>
+				<string>pumpkin_6.png</string>
+				<string>pumpkin_7.png</string>
+				<string>pumpkin_8.png</string>
+				<string>pumpkin_9.png</string>
+				<string>pumpkin_10.png</string>
+				<string>pumpkin_11.png</string>
+				<string>pumpkin_12.png</string>
+			</array>
+		</dict>
+		<key>properties</key>
+		<dict>
+			<key>spritesheets</key>
+			<array>
+				<string>monster_pumpkin_set.plist</string>
+			</array>
+			<key>format</key>
+			<integer>1</integer>
+		</dict>
+	</dict>
+</dict>
+</plist>

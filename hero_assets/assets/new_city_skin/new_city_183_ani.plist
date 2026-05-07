@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>new_city_183_daiji</key>
+		<dict>
+			<key>delay</key>
+			<real>0.15</real>
+			<key>frames</key>
+			<array>
+	            <string>Aishen_00.png</string>
+	            <string>Aishen_01.png</string>
+	            <string>Aishen_02.png</string>
+	            <string>Aishen_03.png</string>
+	            <string>Aishen_04.png</string>
+	            <string>Aishen_05.png</string>
+	            <string>Aishen_06.png</string>
+	            <string>Aishen_07.png</string>
+	            <string>Aishen_08.png</string>
+	            <string>Aishen_09.png</string>
+	            <string>Aishen_10.png</string>
+	            <string>Aishen_11.png</string>
+	            <string>Aishen_12.png</string>
+	            <string>Aishen_13.png</string>
+	            <string>Aishen_14.png</string>
+	            <string>Aishen_15.png</string>
+	            <string>Aishen_16.png</string>
+	            <string>Aishen_17.png</string>
+	            <string>Aishen_18.png</string>
+	            <string>Aishen_19.png</string>
+	            <string>Aishen_20.png</string>
+	            <string>Aishen_21.png</string>
+	            <string>Aishen_22.png</string>
+	            <string>Aishen_23.png</string>
+	            <string>Aishen_24.png</string>
+	            <string>Aishen_25.png</string>
+	            <string>Aishen_26.png</string>
+	            <string>Aishen_27.png</string>
+	            <string>Aishen_28.png</string>
+	            <string>Aishen_29.png</string>
+	            <string>Aishen_30.png</string>
+	            <string>Aishen_31.png</string>
+	            <string>Aishen_32.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>new_city_skin/new_city_183.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

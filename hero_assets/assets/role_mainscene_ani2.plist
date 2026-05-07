@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--Honghaier Game Editor : Version 1.0 -->
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>hammer</key>
+		<dict>
+			<key>delay</key>
+			<real>0.2000</real>
+			<key>frames</key>
+			<array>
+				<string>hammer1.png</string>
+				<string>hammer2.png</string>
+				<string>hammer3.png</string>
+			</array>
+		</dict>
+		<key>tech</key>
+		<dict>
+			<key>delay</key>
+			<real>0.2000</real>
+			<key>frames</key>
+			<array>
+				<string>tech_1.png</string>
+				<string>tech_2.png</string>
+				<string>tech_3.png</string>
+				<string>tech_4.png</string>
+				<string>tech_5.png</string>
+				<string>tech_6.png</string>
+			</array>
+		</dict>
+		<key>training</key>
+		<dict>
+			<key>delay</key>
+			<real>0.2000</real>
+			<key>frames</key>
+			<array>
+				<string>trainning_1.png</string>
+				<string>trainning_2.png</string>
+				<string>trainning_3.png</string>
+				<string>trainning_4.png</string>
+				<string>trainning_5.png</string>
+				<string>trainning_6.png</string>
+			</array>
+		</dict>
+	</dict>
+</dict>
+</plist>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>CityWingAni_11_daiji</key>
+		<dict>
+			<key>delay</key>
+			<real>0.15</real>
+			<key>frames</key>
+			<array>
+				<string>Wings_DreamStar_face-animation_00.png</string>
+				<string>Wings_DreamStar_face-animation_01.png</string>
+				<string>Wings_DreamStar_face-animation_02.png</string>
+				<string>Wings_DreamStar_face-animation_03.png</string>
+				<string>Wings_DreamStar_face-animation_04.png</string>
+				<string>Wings_DreamStar_face-animation_05.png</string>
+				<string>Wings_DreamStar_face-animation_06.png</string>
+				<string>Wings_DreamStar_face-animation_07.png</string>
+				<string>Wings_DreamStar_face-animation_08.png</string>
+				<string>Wings_DreamStar_face-animation_09.png</string>
+				<string>Wings_DreamStar_face-animation_10.png</string>
+				<string>Wings_DreamStar_face-animation_11.png</string>
+				<string>Wings_DreamStar_face-animation_12.png</string>
+				<string>Wings_DreamStar_face-animation_13.png</string>
+				<string>Wings_DreamStar_face-animation_14.png</string>
+				<string>Wings_DreamStar_face-animation_15.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>new_city_skin/CityWing_11.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

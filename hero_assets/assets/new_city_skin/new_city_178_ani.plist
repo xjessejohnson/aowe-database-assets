@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>new_city_178_daiji</key>
+		<dict>
+			<key>delay</key>
+			<real>0.15</real>
+			<key>frames</key>
+			<array>
+	            <string>Bingxuenvzhanshi_00.png</string>
+	            <string>Bingxuenvzhanshi_01.png</string>
+	            <string>Bingxuenvzhanshi_02.png</string>
+	            <string>Bingxuenvzhanshi_03.png</string>
+	            <string>Bingxuenvzhanshi_04.png</string>
+	            <string>Bingxuenvzhanshi_05.png</string>
+	            <string>Bingxuenvzhanshi_06.png</string>
+	            <string>Bingxuenvzhanshi_07.png</string>
+	            <string>Bingxuenvzhanshi_08.png</string>
+	            <string>Bingxuenvzhanshi_09.png</string>
+	            <string>Bingxuenvzhanshi_10.png</string>
+	            <string>Bingxuenvzhanshi_11.png</string>
+	            <string>Bingxuenvzhanshi_12.png</string>
+	            <string>Bingxuenvzhanshi_13.png</string>
+	            <string>Bingxuenvzhanshi_14.png</string>
+	            <string>Bingxuenvzhanshi_15.png</string>
+	            <string>Bingxuenvzhanshi_16.png</string>
+	            <string>Bingxuenvzhanshi_17.png</string>
+	            <string>Bingxuenvzhanshi_18.png</string>
+	            <string>Bingxuenvzhanshi_19.png</string>
+	            <string>Bingxuenvzhanshi_20.png</string>
+	            <string>Bingxuenvzhanshi_21.png</string>
+	            <string>Bingxuenvzhanshi_22.png</string>
+	            <string>Bingxuenvzhanshi_23.png</string>
+	            <string>Bingxuenvzhanshi_24.png</string>
+	            <string>Bingxuenvzhanshi_25.png</string>
+	            <string>Bingxuenvzhanshi_26.png</string>
+	            <string>Bingxuenvzhanshi_27.png</string>
+	            <string>Bingxuenvzhanshi_28.png</string>
+	            <string>Bingxuenvzhanshi_29.png</string>
+	            <string>Bingxuenvzhanshi_30.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>new_city_skin/new_city_178.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

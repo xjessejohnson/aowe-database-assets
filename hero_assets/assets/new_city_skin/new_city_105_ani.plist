@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>new_city_105_daiji</key>
+		<dict>
+			<key>delay</key>
+			<real>0.15</real>
+			<key>frames</key>
+			<array>
+				<string>huoyanemo_00.png</string>
+				<string>huoyanemo_01.png</string>
+				<string>huoyanemo_02.png</string>
+				<string>huoyanemo_03.png</string>
+				<string>huoyanemo_04.png</string>
+				<string>huoyanemo_05.png</string>
+				<string>huoyanemo_06.png</string>
+				<string>huoyanemo_07.png</string>
+				<string>huoyanemo_08.png</string>
+				<string>huoyanemo_09.png</string>
+				<string>huoyanemo_10.png</string>
+				<string>huoyanemo_11.png</string>
+				<string>huoyanemo_12.png</string>
+				<string>huoyanemo_13.png</string>
+				<string>huoyanemo_14.png</string>
+				<string>huoyanemo_15.png</string>
+				<string>huoyanemo_16.png</string>
+				<string>huoyanemo_17.png</string>
+				<string>huoyanemo_18.png</string>
+				<string>huoyanemo_19.png</string>
+				<string>huoyanemo_20.png</string>
+				<string>huoyanemo_21.png</string>
+				<string>huoyanemo_22.png</string>
+				<string>huoyanemo_23.png</string>
+				<string>huoyanemo_24.png</string>
+				<string>huoyanemo_25.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>new_city_skin/new_city_105.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

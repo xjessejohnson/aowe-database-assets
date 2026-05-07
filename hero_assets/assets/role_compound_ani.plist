@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--Honghaier Game Editor : Version 1.0 -->
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>compound_fire_ani</key>
+		<dict>
+			<key>delay</key>
+			<real>0.1000</real>
+			<key>frames</key>
+			<array>
+				<string>fire_anib1.png</string>
+				<string>fire_anib2.png</string>
+				<string>fire_anib3.png</string>
+			</array>
+		</dict>
+		<key>compound_full_ani</key>
+		<dict>
+			<key>delay</key>
+			<real>0.1000</real>
+			<key>frames</key>
+			<array>
+				<string>an_composition_full_1.png</string>
+				<string>an_composition_full_2.png</string>
+				<string>an_composition_full_3.png</string>
+			</array>
+		</dict>
+		<key>compound_success_ani</key>
+		<dict>
+			<key>delay</key>
+			<real>0.1000</real>
+			<key>frames</key>
+			<array>
+				<string>an_composition_1.png</string>
+				<string>an_composition_2.png</string>
+				<string>an_composition_3.png</string>
+				<string>an_composition_4.png</string>
+				<string>an_composition_5.png</string>
+				<string>an_composition_6.png</string>
+			</array>
+		</dict>
+	</dict>
+</dict>
+</plist>

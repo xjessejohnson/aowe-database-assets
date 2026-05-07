@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>battle_be_restrained</key>
+		<dict>
+			<key>delay</key>
+			<real>0.2</real>
+			<key>frames</key>
+			<array>
+				<string>battle_be_restrained1.png</string>
+				<string>battle_be_restrained2.png</string>
+				<string>battle_be_restrained3.png</string>
+				<string>battle_be_restrained4.png</string>
+				<string>battle_be_restrained5.png</string>
+				<string>battle_be_restrained6.png</string>
+				<string>battle_be_restrained7.png</string>
+				<string>battle_be_restrained8.png</string>
+				<string>battle_be_restrained9.png</string>
+				<string>battle_be_restrained10.png</string>
+				<string>battle_be_restrained11.png</string>
+			</array>
+		</dict>
+	</dict>
+    <key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>battle_be_restrained_set.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

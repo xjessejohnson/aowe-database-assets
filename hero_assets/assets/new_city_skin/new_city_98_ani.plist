@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>new_city_98_daiji</key>
+		<dict>
+			<key>delay</key>
+			<real>0.15</real>
+			<key>frames</key>
+			<array>
+				<string>Fantasy_World_face2_out-animation_1.png</string>
+				<string>Fantasy_World_face2_out-animation_2.png</string>
+				<string>Fantasy_World_face2_out-animation_3.png</string>
+				<string>Fantasy_World_face2_out-animation_4.png</string>
+				<string>Fantasy_World_face2_out-animation_5.png</string>
+				<string>Fantasy_World_face2_out-animation_6.png</string>
+				<string>Fantasy_World_face2_out-animation_7.png</string>
+				<string>Fantasy_World_face2_out-animation_8.png</string>
+				<string>Fantasy_World_face2_out-animation_9.png</string>
+				<string>Fantasy_World_face2_out-animation_10.png</string>
+				<string>Fantasy_World_face2_out-animation_11.png</string>
+				<string>Fantasy_World_face2_out-animation_12.png</string>
+				<string>Fantasy_World_face2_out-animation_13.png</string>
+				<string>Fantasy_World_face2_out-animation_14.png</string>
+				<string>Fantasy_World_face2_out-animation_15.png</string>
+				<string>Fantasy_World_face2_out-animation_16.png</string>
+				<string>Fantasy_World_face2_out-animation_17.png</string>
+				<string>Fantasy_World_face2_out-animation_18.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>new_city_skin/new_city_98.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

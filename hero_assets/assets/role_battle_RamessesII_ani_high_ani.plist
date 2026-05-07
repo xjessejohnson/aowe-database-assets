@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>RamessesII_ani_high</key>
+		<dict>
+			<key>delay</key>
+			<real>0.1</real>
+			<key>frames</key>
+			<array>
+				<string>RamessesII_ani_high_01.png</string>
+				<string>RamessesII_ani_high_02.png</string>
+				<string>RamessesII_ani_high_03.png</string>
+				<string>RamessesII_ani_high_04.png</string>
+				<string>RamessesII_ani_high_05.png</string>
+				<string>RamessesII_ani_high_06.png</string>
+			</array>
+		</dict>
+	</dict>	
+    <key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>new_battle_specially_effect_set.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

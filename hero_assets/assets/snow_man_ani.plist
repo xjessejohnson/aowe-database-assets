@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>snow_man</key>
+		<dict>
+			<key>delay</key>
+			<real>0.1</real>
+			<key>frames</key>
+			<array>
+				<string>battle_snowman_A_1.png</string>
+				<string>battle_snowman_A_2.png</string>
+				<string>battle_snowman_A_3.png</string>
+				<string>battle_snowman_A_4.png</string>
+				<string>battle_snowman_A_5.png</string>
+				<string>battle_snowman_A_6.png</string>
+				<string>battle_snowman_A_7.png</string>
+				<string>battle_snowman_A_8.png</string>
+				<string>battle_snowman_A_9.png</string>
+				<string>battle_snowman_A_10.png</string>
+				<string>battle_snowman_A_11.png</string>
+				<string>battle_snowman_A_12.png</string>
+				<string>battle_snowman_A_13.png</string>
+				<string>battle_snowman_A_14.png</string>
+				<string>battle_snowman_A_15.png</string>
+				<string>battle_snowman_A_16.png</string>
+				<string>battle_snowman_A_17.png</string>
+				<string>battle_snowman_A_18.png</string>
+				<string>battle_snowman_A_19.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>snow_man_set.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

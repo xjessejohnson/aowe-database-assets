@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>dragon_fire_ani</key>
+		<dict>
+			<key>delay</key>
+			<real>0.2</real>
+			<key>frames</key>
+			<array>
+				<string>battle_dragon_att_1.png</string>
+				<string>battle_dragon_att_2.png</string>
+				<string>battle_dragon_att_3.png</string>
+				<string>battle_dragon_att_4.png</string>
+				<string>battle_dragon_att_5.png</string>
+				<string>battle_dragon_att_6.png</string>
+				<string>battle_dragon_att_7.png</string>
+			</array>
+		</dict>
+		<key>be_dragon_fired_ani</key>
+		<dict>
+			<key>delay</key>
+			<real>0.2</real>
+			<key>frames</key>
+			<array>
+				<string>battle_be_fired_1.png</string>
+				<string>battle_be_fired_2.png</string>
+				<string>battle_be_fired_3.png</string>
+				<string>battle_be_fired_4.png</string>
+				<string>battle_be_fired_5.png</string>
+				<string>battle_be_fired_6.png</string>
+				<string>battle_be_fired_7.png</string>
+				<string>battle_be_fired_8.png</string>
+				<string>battle_be_fired_9.png</string>
+				<string>battle_be_fired_10.png</string>
+				<string>battle_be_fired_11.png</string>
+				<string>battle_be_fired_12.png</string>
+				<string>battle_be_fired_13.png</string>
+				<string>battle_be_fired_14.png</string>
+			</array>
+		</dict>
+	</dict>
+    <key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>battle_monster_fight_set.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

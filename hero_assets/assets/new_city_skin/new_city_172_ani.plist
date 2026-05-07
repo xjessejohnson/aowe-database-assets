@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>new_city_172_daiji</key>
+		<dict>
+			<key>delay</key>
+			<real>0.15</real>
+			<key>frames</key>
+			<array>
+	            <string>cangqiongxiuluo_00.png</string>
+	            <string>cangqiongxiuluo_01.png</string>
+	            <string>cangqiongxiuluo_02.png</string>
+	            <string>cangqiongxiuluo_03.png</string>
+	            <string>cangqiongxiuluo_04.png</string>
+	            <string>cangqiongxiuluo_05.png</string>
+	            <string>cangqiongxiuluo_06.png</string>
+	            <string>cangqiongxiuluo_07.png</string>
+	            <string>cangqiongxiuluo_08.png</string>
+	            <string>cangqiongxiuluo_09.png</string>
+	            <string>cangqiongxiuluo_10.png</string>
+	            <string>cangqiongxiuluo_11.png</string>
+	            <string>cangqiongxiuluo_12.png</string>
+	            <string>cangqiongxiuluo_13.png</string>
+	            <string>cangqiongxiuluo_14.png</string>
+	            <string>cangqiongxiuluo_15.png</string>
+	            <string>cangqiongxiuluo_16.png</string>
+	            <string>cangqiongxiuluo_17.png</string>
+	            <string>cangqiongxiuluo_18.png</string>
+	            <string>cangqiongxiuluo_19.png</string>
+	            <string>cangqiongxiuluo_20.png</string>
+	            <string>cangqiongxiuluo_21.png</string>
+	            <string>cangqiongxiuluo_22.png</string>
+	            <string>cangqiongxiuluo_23.png</string>
+	            <string>cangqiongxiuluo_24.png</string>
+	            <string>cangqiongxiuluo_25.png</string>
+	            <string>cangqiongxiuluo_26.png</string>
+	            <string>cangqiongxiuluo_27.png</string>
+	            <string>cangqiongxiuluo_28.png</string>
+	            <string>cangqiongxiuluo_29.png</string>
+	            <string>cangqiongxiuluo_30.png</string>
+	            <string>cangqiongxiuluo_31.png</string>
+	            <string>cangqiongxiuluo_32.png</string>
+	            <string>cangqiongxiuluo_33.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>new_city_skin/new_city_172.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

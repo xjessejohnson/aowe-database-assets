@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>new_city_147_daiji</key>
+		<dict>
+			<key>delay</key>
+			<real>0.15</real>
+			<key>frames</key>
+			<array>
+	            <string>shenyuanmojiao_00.png</string>
+	            <string>shenyuanmojiao_01.png</string>
+	            <string>shenyuanmojiao_02.png</string>
+	            <string>shenyuanmojiao_03.png</string>
+	            <string>shenyuanmojiao_04.png</string>
+	            <string>shenyuanmojiao_05.png</string>
+	            <string>shenyuanmojiao_06.png</string>
+	            <string>shenyuanmojiao_07.png</string>
+	            <string>shenyuanmojiao_08.png</string>
+	            <string>shenyuanmojiao_09.png</string>
+	            <string>shenyuanmojiao_10.png</string>
+	            <string>shenyuanmojiao_11.png</string>
+	            <string>shenyuanmojiao_12.png</string>
+	            <string>shenyuanmojiao_13.png</string>
+	            <string>shenyuanmojiao_14.png</string>
+	            <string>shenyuanmojiao_15.png</string>
+	            <string>shenyuanmojiao_16.png</string>
+	            <string>shenyuanmojiao_17.png</string>
+	            <string>shenyuanmojiao_18.png</string>
+	            <string>shenyuanmojiao_19.png</string>
+	            <string>shenyuanmojiao_20.png</string>
+	            <string>shenyuanmojiao_21.png</string>
+	            <string>shenyuanmojiao_22.png</string>
+	            <string>shenyuanmojiao_23.png</string>
+	            <string>shenyuanmojiao_24.png</string>
+	            <string>shenyuanmojiao_25.png</string>
+	            <string>shenyuanmojiao_26.png</string>
+	            <string>shenyuanmojiao_27.png</string>
+	            <string>shenyuanmojiao_28.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>new_city_skin/new_city_147.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

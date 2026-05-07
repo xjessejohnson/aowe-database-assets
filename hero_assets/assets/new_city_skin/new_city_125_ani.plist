@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>new_city_125_daiji</key>
+		<dict>
+			<key>delay</key>
+			<real>0.15</real>
+			<key>frames</key>
+			<array>
+	            <string>sikadi_00.png</string>
+	            <string>sikadi_02.png</string>
+	            <string>sikadi_04.png</string>
+	            <string>sikadi_06.png</string>
+	            <string>sikadi_08.png</string>
+	            <string>sikadi_10.png</string>
+	            <string>sikadi_12.png</string>
+	            <string>sikadi_14.png</string>
+	            <string>sikadi_16.png</string>
+	            <string>sikadi_18.png</string>
+	            <string>sikadi_20.png</string>
+	            <string>sikadi_22.png</string>
+	            <string>sikadi_24.png</string>
+	            <string>sikadi_26.png</string>
+	            <string>sikadi_28.png</string>
+	            <string>sikadi_30.png</string>
+	            <string>sikadi_32.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>new_city_skin/new_city_125.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

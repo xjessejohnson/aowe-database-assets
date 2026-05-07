@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>new_city_218_daiji</key>
+		<dict>
+			<key>delay</key>
+			<real>0.15</real>
+			<key>frames</key>
+			<array>
+	            <string>bingfeng_00.png</string>
+	            <string>bingfeng_01.png</string>
+	            <string>bingfeng_02.png</string>
+	            <string>bingfeng_03.png</string>
+	            <string>bingfeng_04.png</string>
+	            <string>bingfeng_05.png</string>
+	            <string>bingfeng_06.png</string>
+	            <string>bingfeng_07.png</string>
+	            <string>bingfeng_08.png</string>
+	            <string>bingfeng_09.png</string>
+	            <string>bingfeng_10.png</string>
+	            <string>bingfeng_11.png</string>
+	            <string>bingfeng_12.png</string>
+	            <string>bingfeng_13.png</string>
+	            <string>bingfeng_14.png</string>
+	            <string>bingfeng_15.png</string>
+	            <string>bingfeng_16.png</string>
+	            <string>bingfeng_17.png</string>
+	            <string>bingfeng_18.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>new_city_skin/new_city_218.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

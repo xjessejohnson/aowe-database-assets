@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>new_city_197_daiji</key>
+		<dict>
+			<key>delay</key>
+			<real>0.15</real>
+			<key>frames</key>
+			<array>
+	            <string>yueshen_00.png</string>
+	            <string>yueshen_01.png</string>
+	            <string>yueshen_02.png</string>
+	            <string>yueshen_03.png</string>
+	            <string>yueshen_04.png</string>
+	            <string>yueshen_05.png</string>
+	            <string>yueshen_06.png</string>
+	            <string>yueshen_07.png</string>
+	            <string>yueshen_08.png</string>
+	            <string>yueshen_09.png</string>
+	            <string>yueshen_10.png</string>
+	            <string>yueshen_11.png</string>
+	            <string>yueshen_12.png</string>
+	            <string>yueshen_13.png</string>
+	            <string>yueshen_14.png</string>
+	            <string>yueshen_15.png</string>
+	            <string>yueshen_16.png</string>
+	            <string>yueshen_17.png</string>
+	            <string>yueshen_18.png</string>
+	            <string>yueshen_19.png</string>
+	            <string>yueshen_20.png</string>
+	            <string>yueshen_21.png</string>
+	            <string>yueshen_22.png</string>
+	            <string>yueshen_23.png</string>
+	            <string>yueshen_24.png</string>
+	            <string>yueshen_25.png</string>
+	            <string>yueshen_26.png</string>
+	            <string>yueshen_27.png</string>
+	            <string>yueshen_28.png</string>
+	            <string>yueshen_29.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>new_city_skin/new_city_197.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

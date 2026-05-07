@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>animations</key>
+    <dict>
+        <key>soldier_move</key>
+        <dict>
+            <key>delay</key>
+            <real>0.15</real>
+            <key>frames</key>
+            <array>
+                <string>00000.png</string>
+                <string>00005.png</string>
+                <string>00010.png</string>
+                <string>00015.png</string>
+                <string>00020.png</string>
+                <string>00025.png</string>
+            </array>
+        </dict>
+    </dict>
+    <key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>world_travel_move.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

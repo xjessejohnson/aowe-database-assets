@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>balrog_att_ani</key>
+		<dict>
+			<key>delay</key>
+			<real>0.1</real>
+			<key>frames</key>
+			<array>
+				<string>beast_balrog_att_1.png</string>
+				<string>beast_balrog_att_2.png</string>
+				<string>beast_balrog_att_3.png</string>
+				<string>beast_balrog_att_4.png</string>
+				<string>beast_balrog_att_5.png</string>
+				<string>beast_balrog_att_6.png</string>
+				<string>beast_balrog_att_7.png</string>
+				<string>beast_balrog_att_8.png</string>
+				<string>beast_balrog_att_9.png</string>
+				<string>beast_balrog_att_10.png</string>
+				<string>beast_balrog_att_11.png</string>
+				<string>beast_balrog_att_12.png</string>
+				<string>beast_balrog_att_13.png</string>
+				<string>beast_balrog_att_14.png</string>
+				<string>beast_balrog_att_15.png</string>
+				<string>beast_balrog_att_16.png</string>
+				<string>beast_balrog_att_17.png</string>
+			</array>
+		</dict>
+		<key>balrog_wait_ani</key>
+		<dict>
+			<key>delay</key>
+			<real>0.1</real>
+			<key>frames</key>
+			<array>
+				<string>beast_balrog_wait_1.png</string>
+				<string>beast_balrog_wait_2.png</string>
+				<string>beast_balrog_wait_3.png</string>
+				<string>beast_balrog_wait_4.png</string>
+				<string>beast_balrog_wait_5.png</string>
+				<string>beast_balrog_wait_6.png</string>
+				<string>beast_balrog_wait_7.png</string>
+				<string>beast_balrog_wait_8.png</string>
+				<string>beast_balrog_wait_9.png</string>
+				<string>beast_balrog_wait_10.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+	<dict>
+		<key>spritesheets</key>
+		<array>
+			<string>Beast/beast_balrog_set.plist</string>
+		</array>
+		<key>format</key>
+		<integer>1</integer>
+	</dict>
+</dict>
+</plist>

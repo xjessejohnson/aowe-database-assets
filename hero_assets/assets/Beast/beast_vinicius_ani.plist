@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>vinicius_att_ani</key>
+		<dict>
+			<key>delay</key>
+			<real>0.1</real>
+			<key>frames</key>
+			<array>
+				<string>beast_vinicius_1.png</string>
+				<string>beast_vinicius_7.png</string>
+				<string>beast_vinicius_8.png</string>
+				<string>beast_vinicius_9.png</string>
+				<string>beast_vinicius_10.png</string>
+				<string>beast_vinicius_11.png</string>
+				<string>beast_vinicius_12.png</string>
+				<string>beast_vinicius_13.png</string>
+				<string>beast_vinicius_14.png</string>
+				<string>beast_vinicius_15.png</string>
+			</array>
+		</dict>
+		<key>vinicius_wait_ani</key>
+		<dict>
+			<key>delay</key>
+			<real>0.1</real>
+			<key>frames</key>
+			<array>
+				<string>beast_vinicius_1.png</string>
+				<string>beast_vinicius_2.png</string>
+				<string>beast_vinicius_3.png</string>
+				<string>beast_vinicius_4.png</string>
+				<string>beast_vinicius_5.png</string>
+				<string>beast_vinicius_6.png</string>
+				<string>beast_vinicius_1.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+	<dict>
+		<key>spritesheets</key>
+		<array>
+			<string>Beast/beast_vinicius_set.plist</string>
+		</array>
+		<key>format</key>
+		<integer>1</integer>
+	</dict>
+</dict>
+</plist>

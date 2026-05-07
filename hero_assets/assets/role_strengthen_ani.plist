@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--Honghaier Game Editor : Version 1.0 -->
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>strengthen_ani</key>
+		<dict>
+			<key>delay</key>
+			<real>0.2000</real>
+			<key>frames</key>
+			<array>
+				<string>ani_strengthen_1.png</string>
+				<string>ani_strengthen_2.png</string>
+				<string>ani_strengthen_3.png</string>
+				<string>ani_strengthen_4.png</string>
+			</array>
+		</dict>
+		<key>slot_machine_lottery_ani</key>
+		<dict>
+			<key>delay</key>
+			<real>0.1000</real>
+			<key>frames</key>
+			<array>
+				<string>slot_machine_ani_1.png</string>
+				<string>slot_machine_ani_2.png</string>
+				<string>slot_machine_ani_3.png</string>
+				<string>slot_machine_ani_1.png</string>
+				<string>slot_machine_ani_2.png</string>
+				<string>slot_machine_ani_3.png</string>
+				<string>slot_machine_ani_1.png</string>
+				<string>slot_machine_ani_2.png</string>
+				<string>slot_machine_ani_3.png</string>
+			</array>
+		</dict>
+		<key>slot_machine_rod_ani</key>
+		<dict>
+			<key>delay</key>
+			<real>0.1000</real>
+			<key>frames</key>
+			<array>
+				<string>slot_machine_rod_ani_1.png</string>
+				<string>slot_machine_rod_ani_2.png</string>
+				<string>slot_machine_rod_ani_3.png</string>
+				<string>slot_machine_rod_ani_1.png</string>
+			</array>
+		</dict>
+	</dict>
+</dict>
+</plist>

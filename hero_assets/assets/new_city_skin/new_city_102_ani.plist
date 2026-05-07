@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>new_city_102_daiji</key>
+		<dict>
+			<key>delay</key>
+			<real>0.15</real>
+			<key>frames</key>
+			<array>
+				<string>face_helagj-animation_0.png</string>
+				<string>face_helagj-animation_2.png</string>
+				<string>face_helagj-animation_4.png</string>
+				<string>face_helagj-animation_6.png</string>
+				<string>face_helagj-animation_8.png</string>
+				<string>face_helagj-animation_10.png</string>
+				<string>face_helagj-animation_12.png</string>
+				<string>face_helagj-animation_14.png</string>
+				<string>face_helagj-animation_16.png</string>
+				<string>face_helagj-animation_18.png</string>
+				<string>face_helagj-animation_20.png</string>
+				<string>face_helagj-animation_22.png</string>
+				<string>face_helagj-animation_24.png</string>
+				<string>face_helagj-animation_26.png</string>
+				<string>face_helagj-animation_27.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>new_city_skin/new_city_102.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

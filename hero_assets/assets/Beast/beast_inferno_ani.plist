@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>inferno_att_ani</key>
+		<dict>
+			<key>delay</key>
+			<real>0.1</real>
+			<key>frames</key>
+			<array>
+ 				<string>ym_low_attack_A-animation_0.png</string>
+				<string>ym_low_attack_A-animation_2.png</string>
+				<string>ym_low_attack_A-animation_4.png</string>
+				<string>ym_low_attack_A-animation_6.png</string>
+				<string>ym_low_attack_A-animation_8.png</string>
+				<string>ym_low_attack_A-animation_10.png</string>
+				<string>ym_low_attack_B-animation_12.png</string>
+				<string>ym_low_attack_B-animation_14.png</string>
+			</array>
+		</dict>
+		<key>inferno_wait_ani</key>
+		<dict>
+			<key>delay</key>
+			<real>0.1</real>
+			<key>frames</key>
+			<array>
+				<string>ym_low_idle_B-animation_19.png</string>
+				<string>ym_low_idle_B-animation_21.png</string>
+				<string>ym_low_idle_B-animation_23.png</string>
+				<string>ym_low_idle_B-animation_25.png</string>
+				<string>ym_low_idle_B-animation_27.png</string>
+			</array>
+		</dict>
+		<key>inferno_mingzhong_ani</key>
+		<dict>
+			<key>delay</key>
+			<real>0.1</real>
+			<key>frames</key>
+			<array>
+				<string>ym_mingzhong_001.png</string>
+				<string>ym_mingzhong_003.png</string>
+				<string>ym_mingzhong_005.png</string>
+				<string>ym_mingzhong_007.png</string>
+				<string>ym_mingzhong_009.png</string>
+				<string>ym_mingzhong_011.png</string>
+				<string>ym_mingzhong_013.png</string>
+				<string>ym_mingzhong_015.png</string>
+				<string>ym_mingzhong_017.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+	<dict>
+		<key>spritesheets</key>
+		<array>
+			<string>Beast/beast_inferno_set.plist</string>
+		</array>
+		<key>format</key>
+		<integer>1</integer>
+	</dict>
+</dict>
+</plist>

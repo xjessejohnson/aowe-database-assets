@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>red_dragon_rest</key>
+		<dict>
+			<key>delay</key>
+			<real>0.1</real>
+			<key>frames</key>
+			<array>
+				<string>Dragon_R_1_.png</string>
+				<string>Dragon_R_2_.png</string>
+				<string>Dragon_R_3_.png</string>
+				<string>Dragon_R_4_.png</string>
+				<string>Dragon_R_5_.png</string>
+				<string>Dragon_R_6_.png</string>
+				<string>Dragon_R_7_.png</string>
+				<string>Dragon_R_8_.png</string>
+				<string>Dragon_R_9_.png</string>
+				<string>Dragon_R_10_.png</string>
+				<string>Dragon_R_11_.png</string>
+				<string>Dragon_R_12_.png</string>
+				<string>Dragon_R_13_.png</string>
+				<string>Dragon_R_14_.png</string>
+				<string>Dragon_R_15_.png</string>
+				<string>Dragon_R_16_.png</string>
+			</array>
+		</dict>
+		<key>red_dragon_att</key>
+		<dict>
+			<key>delay</key>
+			<real>0.1</real>
+			<key>frames</key>
+			<array>
+				<string>Dragon_R_17_.png</string>
+				<string>Dragon_R_18_.png</string>
+				<string>Dragon_R_19_.png</string>
+				<string>Dragon_R_20_.png</string>
+				<string>Dragon_R_21_.png</string>
+				<string>Dragon_R_22_.png</string>
+				<string>Dragon_R_23_.png</string>
+				<string>Dragon_R_24_.png</string>
+				<string>Dragon_R_25_.png</string>
+				<string>Dragon_R_26_.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>red_dragon_set.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

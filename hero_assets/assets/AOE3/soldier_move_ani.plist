@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>soldier_move_1</key>
+		<dict>
+			<key>delay</key>
+			<real>0.2</real>
+			<key>frames</key>
+			<array>
+				<string>shibing_move_-135_0.png</string>
+				<string>shibing_move_-135_1.png</string>
+				<string>shibing_move_-135_2.png</string>
+				<string>shibing_move_-135_3.png</string>
+				<string>shibing_move_-135_4.png</string>
+				<string>shibing_move_-135_5.png</string>
+				<string>shibing_move_-135_6.png</string>
+				<string>shibing_move_-135_7.png</string>
+			</array>
+		</dict>
+		<key>soldier_move_2</key>
+		<dict>
+			<key>delay</key>
+			<real>0.2</real>
+			<key>frames</key>
+			<array>
+				<string>shibing_move_135_0.png</string>
+				<string>shibing_move_135_1.png</string>
+				<string>shibing_move_135_2.png</string>
+				<string>shibing_move_135_3.png</string>
+				<string>shibing_move_135_4.png</string>
+				<string>shibing_move_135_5.png</string>
+				<string>shibing_move_135_6.png</string>
+				<string>shibing_move_135_7.png</string>
+			</array>
+		</dict>
+	</dict>
+</dict>
+</plist>

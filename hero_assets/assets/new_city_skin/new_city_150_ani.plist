@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>new_city_150_daiji</key>
+		<dict>
+			<key>delay</key>
+			<real>0.15</real>
+			<key>frames</key>
+			<array>
+	            <string>meihuonvpu_00.png</string>
+	            <string>meihuonvpu_01.png</string>
+	            <string>meihuonvpu_02.png</string>
+	            <string>meihuonvpu_03.png</string>
+	            <string>meihuonvpu_04.png</string>
+	            <string>meihuonvpu_05.png</string>
+	            <string>meihuonvpu_06.png</string>
+	            <string>meihuonvpu_07.png</string>
+	            <string>meihuonvpu_08.png</string>
+	            <string>meihuonvpu_09.png</string>
+	            <string>meihuonvpu_10.png</string>
+	            <string>meihuonvpu_11.png</string>
+	            <string>meihuonvpu_12.png</string>
+	            <string>meihuonvpu_13.png</string>
+	            <string>meihuonvpu_14.png</string>
+	            <string>meihuonvpu_15.png</string>
+	            <string>meihuonvpu_16.png</string>
+	            <string>meihuonvpu_17.png</string>
+	            <string>meihuonvpu_18.png</string>
+	            <string>meihuonvpu_19.png</string>
+	            <string>meihuonvpu_20.png</string>
+	            <string>meihuonvpu_21.png</string>
+	            <string>meihuonvpu_22.png</string>
+	            <string>meihuonvpu_23.png</string>
+	            <string>meihuonvpu_24.png</string>
+	            <string>meihuonvpu_25.png</string>
+	            <string>meihuonvpu_26.png</string>
+	            <string>meihuonvpu_27.png</string>
+	            <string>meihuonvpu_28.png</string>
+	            <string>meihuonvpu_29.png</string>
+	            <string>meihuonvpu_30.png</string>
+	            <string>meihuonvpu_31.png</string>
+	            <string>meihuonvpu_32.png</string>
+	            <string>meihuonvpu_33.png</string>
+	            <string>meihuonvpu_34.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>new_city_skin/new_city_150.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

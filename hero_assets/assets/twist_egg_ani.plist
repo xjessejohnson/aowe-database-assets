@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>twist_egg_ani</key>
+		<dict>
+			<key>delay</key>
+			<real>0.1</real>
+			<key>frames</key>
+			<array>
+				<string>xynd-animation_0.png</string>
+				<string>xynd-animation_1.png</string>
+				<string>xynd-animation_2.png</string>
+				<string>xynd-animation_3.png</string>
+				<string>xynd-animation_4.png</string>
+				<string>xynd-animation_5.png</string>
+				<string>xynd-animation_6.png</string>
+				<string>xynd-animation_7.png</string>
+				<string>xynd-animation_8.png</string>
+				<string>xynd-animation_9.png</string>
+				<string>xynd-animation_10.png</string>
+				<string>xynd-animation_11.png</string>
+				<string>xynd-animation_12.png</string>
+				<string>xynd-animation_13.png</string>
+				<string>xynd-animation_14.png</string>
+				<string>xynd-animation_15.png</string>
+				<string>xynd-animation_16.png</string>
+				<string>xynd-animation_17.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+	<dict>
+		<key>spritesheets</key>
+		<array>
+			<string>twist_egg_ani_set.plist</string>
+		</array>
+		<key>format</key>
+		<integer>1</integer>
+	</dict>
+</dict>
+</plist>

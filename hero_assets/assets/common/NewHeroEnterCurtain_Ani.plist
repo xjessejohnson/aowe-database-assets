@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>NewHeroEnterCurtain</key>
+		<dict>
+			<key>delay</key>
+			<real>0.2</real>
+			<key>frames</key>
+			<array>
+				<string>NewHeroEnterCurtain01.png</string>
+				<string>NewHeroEnterCurtain02.png</string>
+				<string>NewHeroEnterCurtain03.png</string>
+				<string>NewHeroEnterCurtain04.png</string>
+				<string>NewHeroEnterCurtain05.png</string>
+				<string>NewHeroEnterCurtain06.png</string>
+				<string>NewHeroEnterCurtain07.png</string>
+				<string>NewHeroEnterCurtain08.png</string>
+				<string>NewHeroEnterCurtain09.png</string>
+				<string>NewHeroEnterCurtain10.png</string>
+				<string>NewHeroEnterCurtain11.png</string>
+				<string>NewHeroEnterCurtain12.png</string>
+				<string>NewHeroEnterCurtain13.png</string>
+				<string>NewHeroEnterCurtain14.png</string>
+				<string>NewHeroEnterCurtain15.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>common/NewHeroEnterCurtain.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

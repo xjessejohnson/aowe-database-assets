@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>CityWingAni_14_daiji</key>
+		<dict>
+			<key>delay</key>
+			<real>0.15</real>
+			<key>frames</key>
+			<array>
+				<string>Wings_AbyssAlien_face-animation_0.png</string>
+				<string>Wings_AbyssAlien_face-animation_1.png</string>
+				<string>Wings_AbyssAlien_face-animation_2.png</string>
+				<string>Wings_AbyssAlien_face-animation_3.png</string>
+				<string>Wings_AbyssAlien_face-animation_4.png</string>
+				<string>Wings_AbyssAlien_face-animation_5.png</string>
+				<string>Wings_AbyssAlien_face-animation_6.png</string>
+				<string>Wings_AbyssAlien_face-animation_7.png</string>
+				<string>Wings_AbyssAlien_face-animation_8.png</string>
+				<string>Wings_AbyssAlien_face-animation_9.png</string>
+				<string>Wings_AbyssAlien_face-animation_10.png</string>
+				<string>Wings_AbyssAlien_face-animation_11.png</string>
+				<string>Wings_AbyssAlien_face-animation_12.png</string>
+				<string>Wings_AbyssAlien_face-animation_13.png</string>
+				<string>Wings_AbyssAlien_face-animation_14.png</string>
+				<string>Wings_AbyssAlien_face-animation_15.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>new_city_skin/CityWing_14.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

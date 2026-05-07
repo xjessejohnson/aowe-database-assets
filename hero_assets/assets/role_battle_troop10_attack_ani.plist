@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>troop10_attack</key>
+		<dict>
+			<key>delay</key>
+			<real>0.1</real>
+			<key>frames</key>
+			<array>
+				<string>troop10_1_0.png</string>
+				<string>troop10_1_1.png</string>
+				<string>troop10_1_2.png</string>
+				<string>troop10_1_3.png</string>
+				<string>troop10_1_4.png</string>
+				<string>troop10_1_5.png</string>
+				<string>troop10_1_6.png</string>
+				<string>troop10_1_7.png</string>
+				<string>troop10_1_8.png</string>
+				<string>troop10_1_9.png</string>
+			</array>
+		</dict>
+		<key>troop10_rest</key>
+		<dict>
+			<key>delay</key>
+			<real>0.1</real>
+			<key>frames</key>
+			<array>
+				<string>troop10_1_16.png</string>
+				<string>troop10_1_13.png</string>
+				<string>troop10_1_14.png</string>
+				<string>troop10_1_15.png</string>
+			</array>
+		</dict>
+		<key>troop10_defend</key>
+		<dict>
+			<key>delay</key>
+			<real>0.1</real>
+			<key>frames</key>
+			<array>
+				<string>troop10_1_0.png</string>
+				<string>troop10_1_10.png</string>
+				<string>troop10_1_11.png</string>
+				<string>troop10_1_12.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+	<dict>
+		<key>spritesheets</key>
+		<array>
+			<string>role_battle_troop10_attack_set.plist</string>
+		</array>
+		<key>format</key>
+		<integer>1</integer>
+	</dict>
+</dict>
+</plist>

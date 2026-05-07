@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>new_city_215_daiji</key>
+		<dict>
+			<key>delay</key>
+			<real>0.15</real>
+			<key>frames</key>
+			<array>
+	            <string>anyan_00.png</string>
+	            <string>anyan_01.png</string>
+	            <string>anyan_02.png</string>
+	            <string>anyan_03.png</string>
+	            <string>anyan_04.png</string>
+	            <string>anyan_05.png</string>
+	            <string>anyan_06.png</string>
+	            <string>anyan_07.png</string>
+	            <string>anyan_08.png</string>
+	            <string>anyan_09.png</string>
+	            <string>anyan_10.png</string>
+	            <string>anyan_11.png</string>
+	            <string>anyan_12.png</string>
+	            <string>anyan_13.png</string>
+	            <string>anyan_14.png</string>
+	            <string>anyan_15.png</string>
+	            <string>anyan_16.png</string>
+	            <string>anyan_17.png</string>
+	            <string>anyan_18.png</string>
+	            <string>anyan_19.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>new_city_skin/new_city_215.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

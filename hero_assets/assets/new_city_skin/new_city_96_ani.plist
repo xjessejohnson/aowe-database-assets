@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>new_city_96_daiji</key>
+		<dict>
+			<key>delay</key>
+			<real>0.15</real>
+			<key>frames</key>
+			<array>
+				<string>face_goldTower-dj_0.png</string>
+				<string>face_goldTower-dj_1.png</string>
+				<string>face_goldTower-dj_2.png</string>
+				<string>face_goldTower-dj_3.png</string>
+				<string>face_goldTower-dj_4.png</string>
+				<string>face_goldTower-dj_5.png</string>
+				<string>face_goldTower-dj_6.png</string>
+				<string>face_goldTower-dj_7.png</string>
+				<string>face_goldTower-dj_8.png</string>
+				<string>face_goldTower-dj_9.png</string>
+				<string>face_goldTower-dj_10.png</string>
+				<string>face_goldTower-dj_11.png</string>
+				<string>face_goldTower-dj_12.png</string>
+				<string>face_goldTower-dj_13.png</string>
+				<string>face_goldTower-dj_14.png</string>
+				<string>face_goldTower-dj_15.png</string>
+				<string>face_goldTower-dj_16.png</string>
+				<string>face_goldTower-dj_17.png</string>
+				<string>face_goldTower-dj_18.png</string>
+				<string>face_goldTower-dj_19.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>new_city_skin/new_city_96.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

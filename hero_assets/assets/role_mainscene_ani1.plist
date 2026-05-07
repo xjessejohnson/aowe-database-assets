@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--Honghaier Game Editor : Version 1.0 -->
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>soldier_move1</key>
+		<dict>
+			<key>delay</key>
+			<real>0.1500</real>
+			<key>frames</key>
+			<array>
+				<string>a100_1_move_0.png</string>
+				<string>a100_1_move_1.png</string>
+				<string>a100_1_move_2.png</string>
+				<string>a100_1_move_3.png</string>
+				<string>a100_1_move_4.png</string>
+				<string>a100_1_move_5.png</string>
+				<string>a100_1_move_6.png</string>
+				<string>a100_1_move_7.png</string>
+			</array>
+		</dict>
+		<key>soldier_move2</key>
+		<dict>
+			<key>delay</key>
+			<real>0.1500</real>
+			<key>frames</key>
+			<array>
+				<string>a100_0_move_0.png</string>
+				<string>a100_0_move_1.png</string>
+				<string>a100_0_move_2.png</string>
+				<string>a100_0_move_3.png</string>
+				<string>a100_0_move_4.png</string>
+				<string>a100_0_move_5.png</string>
+				<string>a100_0_move_6.png</string>
+				<string>a100_0_move_7.png</string>
+			</array>
+		</dict>
+		<key>eagle</key>
+		<dict>
+			<key>delay</key>
+			<real>0.1500</real>
+			<key>frames</key>
+			<array>
+				<string>eagle_00000.png</string>
+				<string>eagle_00001.png</string>
+				<string>eagle_00002.png</string>
+				<string>eagle_00003.png</string>
+				<string>eagle_00004.png</string>
+				<string>eagle_00005.png</string>
+				<string>eagle_00006.png</string>
+				<string>eagle_00007.png</string>
+			</array>
+		</dict>
+		<key>pigeon</key>
+		<dict>
+			<key>delay</key>
+			<real>0.1500</real>
+			<key>frames</key>
+			<array>
+				<string>pigeon_00000.png</string>
+				<string>pigeon_00001.png</string>
+				<string>pigeon_00002.png</string>
+				<string>pigeon_00003.png</string>
+				<string>pigeon_00004.png</string>
+				<string>pigeon_00005.png</string>
+				<string>pigeon_00006.png</string>
+				<string>pigeon_00007.png</string>
+			</array>
+		</dict>
+	</dict>
+</dict>
+</plist>

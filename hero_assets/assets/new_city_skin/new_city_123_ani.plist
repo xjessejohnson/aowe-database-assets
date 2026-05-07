@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>new_city_123_daiji</key>
+		<dict>
+			<key>delay</key>
+			<real>0.15</real>
+			<key>frames</key>
+			<array>
+	            <string>sk_castle_600302-animation_0.png</string>
+	            <string>sk_castle_600302-animation_2.png</string>	            
+	            <string>sk_castle_600302-animation_4.png</string>
+	            <string>sk_castle_600302-animation_5.png</string>
+	            <string>sk_castle_600302-animation_6.png</string>
+	            <string>sk_castle_600302-animation_7.png</string>
+	            <string>sk_castle_600302-animation_8.png</string>
+	            <string>sk_castle_600302-animation_9.png</string>
+	            <string>sk_castle_600302-animation_10.png</string>
+	            <string>sk_castle_600302-animation_11.png</string>
+	            <string>sk_castle_600302-animation_12.png</string>
+	            <string>sk_castle_600302-animation_13.png</string>
+	            <string>sk_castle_600302-animation_14.png</string>
+	            <string>sk_castle_600302-animation_15.png</string>
+	            <string>sk_castle_600302-animation_16.png</string>
+	            <string>sk_castle_600302-animation_17.png</string>
+	            <string>sk_castle_600302-animation_19.png</string>
+	            <string>sk_castle_600302-animation_20.png</string>
+	            <string>sk_castle_600302-animation_21.png</string>
+	            <string>sk_castle_600302-animation_22.png</string>
+	            <string>sk_castle_600302-animation_23.png</string>
+	            <string>sk_castle_600302-animation_24.png</string>
+	            <string>sk_castle_600302-animation_26.png</string>
+	            <string>sk_castle_600302-animation_27.png</string>
+	            <string>sk_castle_600302-animation_28.png</string>
+	            <string>sk_castle_600302-animation_29.png</string>
+	            <string>sk_castle_600302-animation_31.png</string>
+	            <string>sk_castle_600302-animation_33.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>new_city_skin/new_city_123.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

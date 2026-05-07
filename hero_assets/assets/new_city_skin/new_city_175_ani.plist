@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>new_city_175_daiji</key>
+		<dict>
+			<key>delay</key>
+			<real>0.15</real>
+			<key>frames</key>
+			<array>
+	            <string>huangjinshijiu_00.png</string>
+	            <string>huangjinshijiu_01.png</string>
+	            <string>huangjinshijiu_02.png</string>
+	            <string>huangjinshijiu_03.png</string>
+	            <string>huangjinshijiu_04.png</string>
+	            <string>huangjinshijiu_05.png</string>
+	            <string>huangjinshijiu_06.png</string>
+	            <string>huangjinshijiu_07.png</string>
+	            <string>huangjinshijiu_08.png</string>
+	            <string>huangjinshijiu_09.png</string>
+	            <string>huangjinshijiu_10.png</string>
+	            <string>huangjinshijiu_11.png</string>
+	            <string>huangjinshijiu_12.png</string>
+	            <string>huangjinshijiu_13.png</string>
+	            <string>huangjinshijiu_14.png</string>
+	            <string>huangjinshijiu_15.png</string>
+	            <string>huangjinshijiu_16.png</string>
+	            <string>huangjinshijiu_17.png</string>
+	            <string>huangjinshijiu_18.png</string>
+	            <string>huangjinshijiu_19.png</string>
+	            <string>huangjinshijiu_20.png</string>
+	            <string>huangjinshijiu_21.png</string>
+	            <string>huangjinshijiu_22.png</string>
+	            <string>huangjinshijiu_23.png</string>
+	            <string>huangjinshijiu_24.png</string>
+	            <string>huangjinshijiu_25.png</string>
+	            <string>huangjinshijiu_26.png</string>
+	            <string>huangjinshijiu_27.png</string>
+	            <string>huangjinshijiu_28.png</string>
+	            <string>huangjinshijiu_29.png</string>
+	            <string>huangjinshijiu_30.png</string>
+	            <string>huangjinshijiu_31.png</string>
+	            <string>huangjinshijiu_32.png</string>
+	            <string>huangjinshijiu_33.png</string>
+	            <string>huangjinshijiu_34.png</string>
+	            <string>huangjinshijiu_35.png</string>
+	            <string>huangjinshijiu_36.png</string>
+	            <string>huangjinshijiu_37.png</string>
+	            <string>huangjinshijiu_38.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>new_city_skin/new_city_175.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

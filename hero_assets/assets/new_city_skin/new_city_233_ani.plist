@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>new_city_233_daiji</key>
+		<dict>
+			<key>delay</key>
+			<real>0.15</real>
+			<key>frames</key>
+			<array>
+	            <string>baishi_00.png</string>
+	            <string>baishi_01.png</string>
+	            <string>baishi_02.png</string>
+	            <string>baishi_03.png</string>
+	            <string>baishi_04.png</string>
+	            <string>baishi_05.png</string>
+	            <string>baishi_06.png</string>
+	            <string>baishi_07.png</string>
+	            <string>baishi_08.png</string>
+	            <string>baishi_09.png</string>
+	            <string>baishi_10.png</string>
+	            <string>baishi_11.png</string>
+	            <string>baishi_12.png</string>
+	            <string>baishi_13.png</string>
+	            <string>baishi_14.png</string>
+	            <string>baishi_15.png</string>
+	            <string>baishi_16.png</string>
+	            <string>baishi_17.png</string>
+	            <string>baishi_18.png</string>
+	            <string>baishi_19.png</string>
+	            <string>baishi_20.png</string>
+	            <string>baishi_21.png</string>
+	            <string>baishi_22.png</string>
+	            <string>baishi_23.png</string>
+	            <string>baishi_24.png</string>
+	            <string>baishi_25.png</string>
+	            <string>baishi_26.png</string>
+	            <string>baishi_27.png</string>
+	            <string>baishi_28.png</string>
+	            <string>baishi_29.png</string>
+	            <string>baishi_30.png</string>
+	            <string>baishi_31.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>new_city_skin/new_city_233.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

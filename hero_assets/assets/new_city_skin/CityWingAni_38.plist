@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>CityWingAni_38_daiji</key>
+		<dict>
+			<key>delay</key>
+			<real>0.15</real>
+			<key>frames</key>
+			<array>
+				<string>xlt4_00.png</string>
+				<string>xlt4_01.png</string>
+				<string>xlt4_010.png</string>
+				<string>xlt4_011.png</string>
+				<string>xlt4_012.png</string>
+				<string>xlt4_013.png</string>
+				<string>xlt4_014.png</string>
+				<string>xlt4_015.png</string>
+				<string>xlt4_02.png</string>
+				<string>xlt4_03.png</string>
+				<string>xlt4_04.png</string>
+				<string>xlt4_05.png</string>
+				<string>xlt4_06.png</string>
+				<string>xlt4_07.png</string>
+				<string>xlt4_08.png</string>
+				<string>xlt4_09.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>new_city_skin/CityWing_38.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

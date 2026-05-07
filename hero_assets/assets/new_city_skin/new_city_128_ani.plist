@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>new_city_128_daiji</key>
+		<dict>
+			<key>delay</key>
+			<real>0.15</real>
+			<key>frames</key>
+			<array>
+	            <string>_bingyuanairen_0.png</string>
+	            <string>_bingyuanairen_1.png</string>
+	            <string>_bingyuanairen_2.png</string>
+	            <string>_bingyuanairen_3.png</string>
+	            <string>_bingyuanairen_4.png</string>
+	            <string>_bingyuanairen_5.png</string>
+	            <string>_bingyuanairen_6.png</string>
+	            <string>_bingyuanairen_7.png</string>
+	            <string>_bingyuanairen_8.png</string>
+	            <string>_bingyuanairen_9.png</string>
+	            <string>_bingyuanairen_10.png</string>
+	            <string>_bingyuanairen_11.png</string>
+	            <string>_bingyuanairen_12.png</string>
+	            <string>_bingyuanairen_13.png</string>
+	            <string>_bingyuanairen_14.png</string>
+	            <string>_bingyuanairen_15.png</string>
+	            <string>_bingyuanairen_16.png</string>
+	            <string>_bingyuanairen_17.png</string>
+	            <string>_bingyuanairen_18.png</string>
+	            <string>_bingyuanairen_19.png</string>           
+	            <string>_bingyuanairen_20.png</string>
+	            <string>_bingyuanairen_21.png</string>
+	            <string>_bingyuanairen_22.png</string>
+	            <string>_bingyuanairen_23.png</string>
+	            <string>_bingyuanairen_24.png</string>
+	            <string>_bingyuanairen_25.png</string>
+	            <string>_bingyuanairen_26.png</string>
+	            <string>_bingyuanairen_27.png</string>
+	            <string>_bingyuanairen_28.png</string>
+	            <string>_bingyuanairen_29.png</string>            
+	            <string>_bingyuanairen_30.png</string>
+	            <string>_bingyuanairen_31.png</string>
+	            <string>_bingyuanairen_32.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>new_city_skin/new_city_128.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

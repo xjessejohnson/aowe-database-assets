@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>new_city_158_daiji</key>
+		<dict>
+			<key>delay</key>
+			<real>0.15</real>
+			<key>frames</key>
+			<array>
+	            <string>tianshi_00.png</string>
+	            <string>tianshi_01.png</string>
+	            <string>tianshi_02.png</string>
+	            <string>tianshi_03.png</string>
+	            <string>tianshi_04.png</string>
+	            <string>tianshi_05.png</string>
+	            <string>tianshi_06.png</string>
+	            <string>tianshi_07.png</string>
+	            <string>tianshi_08.png</string>
+	            <string>tianshi_09.png</string>
+	            <string>tianshi_10.png</string>
+	            <string>tianshi_11.png</string>
+	            <string>tianshi_12.png</string>
+	            <string>tianshi_13.png</string>
+	            <string>tianshi_14.png</string>
+	            <string>tianshi_15.png</string>
+	            <string>tianshi_16.png</string>
+	            <string>tianshi_17.png</string>
+	            <string>tianshi_18.png</string>
+	            <string>tianshi_19.png</string>
+	            <string>tianshi_20.png</string>
+	            <string>tianshi_21.png</string>
+	            <string>tianshi_22.png</string>
+	            <string>tianshi_23.png</string>
+	            <string>tianshi_24.png</string>
+	            <string>tianshi_25.png</string>
+	            <string>tianshi_26.png</string>
+	            <string>tianshi_27.png</string>
+	            <string>tianshi_28.png</string>
+	            <string>tianshi_29.png</string>
+	            <string>tianshi_30.png</string>
+	            <string>tianshi_31.png</string>
+	            <string>tianshi_32.png</string>
+	            <string>tianshi_33.png</string>
+	            <string>tianshi_34.png</string>
+	            <string>tianshi_35.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>new_city_skin/new_city_158.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>new_city_138_daiji</key>
+		<dict>
+			<key>delay</key>
+			<real>0.15</real>
+			<key>frames</key>
+			<array>
+	            <string>zhousi_00.png</string>
+	            <string>zhousi_02.png</string>
+	            <string>zhousi_04.png</string>
+	            <string>zhousi_06.png</string>
+	            <string>zhousi_08.png</string>
+	            <string>zhousi_09.png</string>
+	            <string>zhousi_10.png</string>
+	            <string>zhousi_11.png</string>
+	            <string>zhousi_13.png</string>
+	            <string>zhousi_15.png</string>
+	            <string>zhousi_16.png</string>
+	            <string>zhousi_18.png</string>
+	            <string>zhousi_20.png</string>
+	            <string>zhousi_22.png</string>
+	            <string>zhousi_23.png</string>
+	            <string>zhousi_24.png</string>
+	            <string>zhousi_25.png</string>
+	            <string>zhousi_26.png</string>
+	            <string>zhousi_27.png</string>
+	            <string>zhousi_28.png</string>
+	            <string>zhousi_29.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>new_city_skin/new_city_138.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

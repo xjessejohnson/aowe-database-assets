@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>new_city_112_daiji</key>
+		<dict>
+			<key>delay</key>
+			<real>0.15</real>
+			<key>frames</key>
+			<array>
+				<string>yadianna_00.png</string>
+				<string>yadianna_01.png</string>
+				<string>yadianna_02.png</string>
+				<string>yadianna_03.png</string>
+				<string>yadianna_04.png</string>
+				<string>yadianna_05.png</string>
+				<string>yadianna_06.png</string>
+				<string>yadianna_07.png</string>
+				<string>yadianna_08.png</string>
+				<string>yadianna_09.png</string>
+				<string>yadianna_10.png</string>
+				<string>yadianna_11.png</string>
+				<string>yadianna_12.png</string>
+				<string>yadianna_13.png</string>
+				<string>yadianna_14.png</string>
+				<string>yadianna_15.png</string>
+				<string>yadianna_16.png</string>
+				<string>yadianna_17.png</string>
+				<string>yadianna_18.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>new_city_skin/new_city_112.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

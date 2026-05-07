@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>mohua_bianshen</key>
+		<dict>
+			<key>delay</key>
+			<real>0.1</real>
+			<key>frames</key>
+			<array>
+				<string>mo_skeleton-animation_0.png</string>
+				<string>mo_skeleton-animation_1.png</string>
+				<string>mo_skeleton-animation_2.png</string>
+				<string>mo_skeleton-animation_3.png</string>
+				<string>mo_skeleton-animation_4.png</string>
+				<string>mo_skeleton-animation_5.png</string>
+				<string>mo_skeleton-animation_6.png</string>
+				<string>mo_skeleton-animation_7.png</string>
+				<string>mo_skeleton-animation_8.png</string>
+				<string>mo_skeleton-animation_9.png</string>
+				<string>mo_skeleton-animation_10.png</string>
+				<string>mo_skeleton-animation_11.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>mohuabianshen.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

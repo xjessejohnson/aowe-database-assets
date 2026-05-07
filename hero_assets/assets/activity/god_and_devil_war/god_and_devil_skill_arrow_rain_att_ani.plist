@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>god_and_devil_skill_arrow_rain_att_ani</key>
+		<dict>
+			<key>delay</key>
+			<real>0.1</real>
+			<key>frames</key>
+			<array>
+				<string>god_and_devil_skill_arrow_rain_att_ani_1.png</string>
+				<string>god_and_devil_skill_arrow_rain_att_ani_2.png</string>
+				<string>god_and_devil_skill_arrow_rain_att_ani_3.png</string>
+				<string>god_and_devil_skill_arrow_rain_att_ani_4.png</string>
+				<string>god_and_devil_skill_arrow_rain_att_ani_5.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+	<dict>
+		<key>spritesheets</key>
+		<array>
+			<string>activity/god_and_devil_war/god_and_devil_skill_arrow_rain_att_set.plist</string>
+		</array>
+		<key>format</key>
+		<integer>1</integer>
+	</dict>
+</dict>
+</plist>

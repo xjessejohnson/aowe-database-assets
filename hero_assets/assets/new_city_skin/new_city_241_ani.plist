@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>new_city_241_daiji</key>
+		<dict>
+			<key>delay</key>
+			<real>0.15</real>
+			<key>frames</key>
+			<array>
+	            <string>ziyi_00.png</string>
+	            <string>ziyi_01.png</string>
+	            <string>ziyi_02.png</string>
+	            <string>ziyi_03.png</string>
+	            <string>ziyi_04.png</string>
+	            <string>ziyi_05.png</string>
+	            <string>ziyi_06.png</string>
+	            <string>ziyi_07.png</string>
+	            <string>ziyi_08.png</string>
+	            <string>ziyi_09.png</string>
+	            <string>ziyi_10.png</string>
+	            <string>ziyi_11.png</string>
+	            <string>ziyi_12.png</string>
+	            <string>ziyi_13.png</string>
+	            <string>ziyi_14.png</string>
+	            <string>ziyi_15.png</string>
+	            <string>ziyi_16.png</string>
+	            <string>ziyi_17.png</string>
+	            <string>ziyi_18.png</string>
+	            <string>ziyi_19.png</string>
+	            <string>ziyi_20.png</string>
+	            <string>ziyi_21.png</string>
+	            <string>ziyi_22.png</string>
+	            <string>ziyi_23.png</string>
+	            <string>ziyi_24.png</string>
+	            <string>ziyi_25.png</string>
+	            <string>ziyi_26.png</string>
+	            <string>ziyi_27.png</string>
+	            <string>ziyi_28.png</string>
+	            <string>ziyi_29.png</string>
+	            <string>ziyi_30.png</string>
+	            <string>ziyi_31.png</string>
+	            <string>ziyi_32.png</string>
+	            <string>ziyi_33.png</string>
+	            <string>ziyi_34.png</string>
+	            <string>ziyi_35.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>new_city_skin/new_city_241.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

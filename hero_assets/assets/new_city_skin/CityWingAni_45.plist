@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>CityWingAni_45_daiji</key>
+		<dict>
+			<key>delay</key>
+			<real>0.15</real>
+			<key>frames</key>
+			<array>
+				<string>fenyu_00.png</string>
+				<string>fenyu_01.png</string>
+				<string>fenyu_02.png</string>
+				<string>fenyu_03.png</string>
+				<string>fenyu_04.png</string>
+				<string>fenyu_05.png</string>
+				<string>fenyu_06.png</string>
+				<string>fenyu_07.png</string>
+				<string>fenyu_08.png</string>
+				<string>fenyu_09.png</string>
+				<string>fenyu_10.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>new_city_skin/CityWing_45.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

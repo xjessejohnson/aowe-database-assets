@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>chimera_ani_att</key>
+		<dict>
+			<key>delay</key>
+			<real>0.1</real>
+			<key>frames</key>
+			<array>
+				<string>chimera_ani_7.png</string>
+				<string>chimera_ani_8.png</string>
+				<string>chimera_ani_9.png</string>
+				<string>chimera_ani_10.png</string>
+				<string>chimera_ani_11.png</string>
+				<string>chimera_ani_12.png</string>
+				<string>chimera_ani_13.png</string>
+				<string>chimera_ani_14.png</string>
+			</array>
+		</dict>
+		<key>chimera_ani_wait</key>
+		<dict>
+			<key>delay</key>
+			<real>0.1</real>
+			<key>frames</key>
+			<array>
+				<string>chimera_ani_1.png</string>
+				<string>chimera_ani_2.png</string>
+				<string>chimera_ani_3.png</string>
+				<string>chimera_ani_4.png</string>
+				<string>chimera_ani_5.png</string>
+				<string>chimera_ani_6.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+	<dict>
+		<key>spritesheets</key>
+		<array>
+			<string>Beast/chimera_set.plist</string>
+		</array>
+		<key>format</key>
+		<integer>1</integer>
+	</dict>
+</dict>
+</plist>

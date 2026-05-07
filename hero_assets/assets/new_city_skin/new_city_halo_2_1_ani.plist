@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>new_city_halo_2_1_daiji</key>
+		<dict>
+			<key>delay</key>
+			<real>0.15</real>
+			<key>frames</key>
+			<array>
+	            <string>XL2_00.png</string>
+	            <string>XL2_01.png</string>
+	            <string>XL2_02.png</string>
+	            <string>XL2_03.png</string>
+	            <string>XL2_04.png</string>
+	            <string>XL2_05.png</string>
+	            <string>XL2_06.png</string>
+	            <string>XL2_07.png</string>
+	            <string>XL2_08.png</string>
+	            <string>XL2_09.png</string>
+	            <string>XL2_10.png</string>
+	            <string>XL2_11.png</string>
+	            <string>XL2_12.png</string>
+	            <string>XL2_13.png</string>
+	            <string>XL2_14.png</string>
+	            <string>XL2_15.png</string>
+	            <string>XL2_16.png</string>
+	            <string>XL2_17.png</string>
+	            <string>XL2_18.png</string>
+	            <string>XL2_19.png</string>
+	            <string>XL2_20.png</string>
+	            <string>XL2_21.png</string>
+	            <string>XL2_22.png</string>
+	            <string>XL2_23.png</string>
+	            <string>XL2_24.png</string>
+	            <string>XL2_25.png</string>
+				<string>XL2_26.png</string>
+				<string>XL2_27.png</string>
+				<string>XL2_28.png</string>
+				<string>XL2_29.png</string>
+	            <string>XL2_30.png</string>
+				<string>XL2_31.png</string>
+				<string>XL2_32.png</string>
+				<string>XL2_33.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>new_city_skin/new_city_halo_2_1.plist</string>
+			<string>new_city_skin/new_city_halo_2_1_1.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

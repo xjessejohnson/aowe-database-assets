@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>new_city_152_daiji</key>
+		<dict>
+			<key>delay</key>
+			<real>0.15</real>
+			<key>frames</key>
+			<array>
+	            <string>lengyanmolu_00.png</string>
+	            <string>lengyanmolu_01.png</string>
+	            <string>lengyanmolu_02.png</string>
+	            <string>lengyanmolu_03.png</string>
+	            <string>lengyanmolu_04.png</string>
+	            <string>lengyanmolu_05.png</string>
+	            <string>lengyanmolu_06.png</string>
+	            <string>lengyanmolu_07.png</string>
+	            <string>lengyanmolu_08.png</string>
+	            <string>lengyanmolu_09.png</string>
+	            <string>lengyanmolu_10.png</string>
+	            <string>lengyanmolu_11.png</string>
+	            <string>lengyanmolu_12.png</string>
+	            <string>lengyanmolu_13.png</string>
+	            <string>lengyanmolu_14.png</string>
+	            <string>lengyanmolu_15.png</string>
+	            <string>lengyanmolu_16.png</string>
+	            <string>lengyanmolu_17.png</string>
+	            <string>lengyanmolu_18.png</string>
+	            <string>lengyanmolu_19.png</string>
+	            <string>lengyanmolu_20.png</string>
+	            <string>lengyanmolu_21.png</string>
+	            <string>lengyanmolu_22.png</string>
+	            <string>lengyanmolu_23.png</string>
+	            <string>lengyanmolu_24.png</string>
+	            <string>lengyanmolu_25.png</string>
+	            <string>lengyanmolu_26.png</string>
+	            <string>lengyanmolu_27.png</string>
+	            <string>lengyanmolu_28.png</string>
+	            <string>lengyanmolu_29.png</string>
+	            <string>lengyanmolu_30.png</string>
+	            <string>lengyanmolu_31.png</string>
+	            <string>lengyanmolu_32.png</string>
+	            <string>lengyanmolu_33.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>new_city_skin/new_city_152.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

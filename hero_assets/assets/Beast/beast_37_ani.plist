@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>beast_37_att_ani</key>
+		<dict>
+			<key>delay</key>
+			<real>0.1</real>
+			<key>frames</key>
+			<array>
+				<string>beast_yuanduanyalong_00.png</string>
+				<string>beast_yuanduanyalong_01.png</string>
+				<string>beast_yuanduanyalong_02.png</string>
+				<string>beast_yuanduanyalong_03.png</string>
+				<string>beast_yuanduanyalong_04.png</string>
+				<string>beast_yuanduanyalong_05.png</string>
+				<string>beast_yuanduanyalong_06.png</string>
+				<string>beast_yuanduanyalong_07.png</string>
+			</array>
+		</dict>
+		<key>beast_37_wait_ani</key>
+		<dict>
+			<key>delay</key>
+			<real>0.1</real>
+			<key>frames</key>
+			<array>
+				<string>beast_yuanduanyalong_00.png</string>
+				<string>beast_yuanduanyalong_01.png</string>
+				<string>beast_yuanduanyalong_02.png</string>
+				<string>beast_yuanduanyalong_03.png</string>
+				<string>beast_yuanduanyalong_04.png</string>
+				<string>beast_yuanduanyalong_05.png</string>
+				<string>beast_yuanduanyalong_06.png</string>
+				<string>beast_yuanduanyalong_07.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>Beast/beast_37_set.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

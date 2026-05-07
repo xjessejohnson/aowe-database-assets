@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>troop3_attack_new</key>
+		<dict>
+			<key>delay</key>
+			<real>0.1</real>
+			<key>frames</key>
+			<array>
+				<string>troop3_new_0.png</string>
+				<string>troop3_new_1.png</string>
+				<string>troop3_new_2.png</string>
+				<string>troop3_new_3.png</string>
+				<string>troop3_new_4.png</string>
+				<string>troop3_new_5.png</string>
+				<string>troop3_new_6.png</string>
+				<string>troop3_new_7.png</string>
+				<string>troop3_new_8.png</string>
+				<string>troop3_new_9.png</string>
+			</array>
+		</dict>
+		<key>troop3_rest_new</key>
+		<dict>
+			<key>delay</key>
+			<real>0.2</real>
+			<key>frames</key>
+			<array>
+				<string>troop3_new_10.png</string>
+				<string>troop3_new_11.png</string>
+				<string>troop3_new_12.png</string>
+				<string>troop3_new_13.png</string>
+			</array>
+		</dict>
+		<key>troop3_defend_new</key>
+		<dict>
+			<key>delay</key>
+			<real>0.1</real>
+			<key>frames</key>
+			<array>
+				<string>troop3_new_14.png</string>
+				<string>troop3_new_15.png</string>
+				<string>troop3_new_16.png</string>
+				<string>troop3_new_17.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+	<dict>
+		<key>spritesheets</key>
+		<array>
+			<string>role_battle_troop3_attack_new_set.plist</string>
+		</array>
+		<key>format</key>
+		<integer>1</integer>
+	</dict>
+</dict>
+</plist>

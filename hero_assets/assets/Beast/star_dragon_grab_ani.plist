@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>star_dragon_grab</key>
+		<dict>
+			<key>delay</key>
+			<real>0.15</real>
+			<key>frames</key>
+			<array>
+				<string>SCD_effice_01_.png</string>
+				<string>SCD_effice_03_.png</string>
+				<string>SCD_effice_05_.png</string>
+				<string>SCD_effice_07_.png</string>
+				<string>SCD_effice_09_.png</string>
+				<string>SCD_effice_11_.png</string>
+				<string>SCD_effice_13_.png</string>
+				<string>SCD_effice_15_.png</string>
+				<string>SCD_effice_17_.png</string>
+				<string>SCD_effice_19_.png</string>
+				<string>SCD_effice_21_.png</string>
+				<string>SCD_effice_23_.png</string>
+				<string>SCD_effice_25_.png</string>
+				<string>SCD_effice_27_.png</string>
+				<string>SCD_effice_29_.png</string>
+				<string>SCD_effice_30_.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+	<dict>
+		<key>spritesheets</key>
+		<array>
+			<string>Beast/star_dragon_grab_set.plist</string>
+		</array>
+		<key>format</key>
+		<integer>1</integer>
+	</dict>
+</dict>
+</plist>

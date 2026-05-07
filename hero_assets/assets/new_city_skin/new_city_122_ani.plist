@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>new_city_122_daiji</key>
+		<dict>
+			<key>delay</key>
+			<real>0.15</real>
+			<key>frames</key>
+			<array>
+	            <string>_tongyuzhishi_0.png</string>
+	            <string>_tongyuzhishi_1.png</string>
+	            <string>_tongyuzhishi_2.png</string>
+	            <string>_tongyuzhishi_3.png</string>
+	            <string>_tongyuzhishi_4.png</string>
+	            <string>_tongyuzhishi_5.png</string>
+	            <string>_tongyuzhishi_6.png</string>
+	            <string>_tongyuzhishi_7.png</string>
+	            <string>_tongyuzhishi_8.png</string>
+	            <string>_tongyuzhishi_9.png</string>
+	            <string>_tongyuzhishi_10.png</string>
+	            <string>_tongyuzhishi_11.png</string>
+	            <string>_tongyuzhishi_12.png</string>
+	            <string>_tongyuzhishi_13.png</string>
+	            <string>_tongyuzhishi_14.png</string>
+	            <string>_tongyuzhishi_15.png</string>
+	            <string>_tongyuzhishi_16.png</string>
+	            <string>_tongyuzhishi_17.png</string>
+	            <string>_tongyuzhishi_18.png</string>
+	            <string>_tongyuzhishi_19.png</string>     
+	            <string>_tongyuzhishi_20.png</string>
+	            <string>_tongyuzhishi_21.png</string>
+	            <string>_tongyuzhishi_22.png</string>
+	            <string>_tongyuzhishi_23.png</string>
+	            <string>_tongyuzhishi_24.png</string>
+	            <string>_tongyuzhishi_25.png</string>
+	            <string>_tongyuzhishi_26.png</string>
+	            <string>_tongyuzhishi_27.png</string>
+	            <string>_tongyuzhishi_28.png</string>
+	            <string>_tongyuzhishi_29.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>new_city_skin/new_city_122.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+<string name="help_path">help-en</string>
+    <string name="sns_share_download_apk_url">https://play.google.com/store/apps/details?id=com.stac.empire.main</string>
+    <string name="sns_share_download_apk_url_PL">https://play.google.com/store/apps/details?id=com.stac.empire.mainpl</string>
+    <string name="sns_share_download_apk_url2">https://play.google.com/store/apps/details?id=com.stac.empire.main2</string>
+    
+    <string name="sns_share_download_ios_url">https://itunes.apple.com/us/app/age-of-empire/id654673401?ls=1&amp;mt=8</string>
+    <string name="aoe1_ios_download_url_new">https://itunes.apple.com/us/app/age-of-warring-empire/id948148581?ls=1&amp;mt=8</string>
+    <string name="sns_share_download_ios_jp_url">https://itunes.apple.com/jp/app/zhuang-jue-da-sheng-zhanbatoru/id882412392?ls=1&amp;mt=8</string>
+    <string name="dont_translate_help_dir">help-en</string>
+    <string name="service_email">stac.empire@gmail.com</string>
+    <string name="service_phone_key">service_phone_en</string>
+
+    <string name="aoe1_download_url_amazon">http://www.amazon.com/gp/mas/dl/android?p=com.stac.empire.main</string>
+
+    <!-- Total War -->
+    <string name="total_war_download_url_gp">https://play.google.com/store/apps/details?id=com.stac.row</string>
+    <string name="aoe2_gp_kr_download_url">https://play.google.com/store/apps/details?id=com.stac.row.kr</string>
+    <string name="aoe2_tstore_download_url">https://play.google.com/store/apps/details?id=com.stac.row</string>
+    <string name="aoe2_nstore_download_url">https://play.google.com/store/apps/details?id=com.stac.row</string>
+
+    <string name="aoe2_ios_appstore_download_url">https://itunes.apple.com/us/app/rise-of-war-eternal-heroes/id906959218?ls=1&amp;mt=8</string>
+    <string name="aoe2_kr_ios_appstore_download_url">https://itunes.apple.com/us/app/eiji-obeu-woling-empaieo2/id911222651?ls=1&amp;mt=8</string>
+
+</resources>

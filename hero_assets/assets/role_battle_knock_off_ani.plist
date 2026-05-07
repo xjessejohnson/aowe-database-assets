@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>anim_knock_off</key>
+		<dict>
+			<key>delay</key>
+			<real>0.15</real>
+			<key>frames</key>
+			<array>
+				<string>winds-animation_1.png</string>
+				<string>winds-animation_3.png</string>
+				<string>winds-animation_5.png</string>
+				<string>winds-animation_7.png</string>
+				<string>winds-animation_9.png</string>
+				<string>winds-animation_11.png</string>
+				<string>winds-animation_13.png</string>
+				<string>winds-animation_15.png</string>
+				<string>winds-animation_17.png</string>
+				<string>winds-animation_19.png</string>
+				<string>winds-animation_21.png</string>
+				<string>winds-animation_23.png</string>
+				<string>winds-animation_25.png</string>
+				<string>winds-animation_27.png</string>
+				<string>winds-animation_29.png</string>
+				<string>winds-animation_31.png</string>
+			</array>
+		</dict>
+	</dict>	
+    <key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>role_battle_knock_off.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

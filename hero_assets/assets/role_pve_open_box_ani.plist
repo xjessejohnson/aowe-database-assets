@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--Honghaier Game Editor : Version 1.0 -->
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>pve_open_box_ani</key>
+		<dict>
+			<key>delay</key>
+			<real>0.2000</real>
+			<key>frames</key>
+			<array>
+				<string>ani_open_box_1.png</string>
+				<string>ani_open_box_2.png</string>
+				<string>ani_open_box_3.png</string>
+				<string>ani_open_box_4.png</string>
+			</array>
+		</dict>
+		<key>pve_pass_treasure_ani_1</key>
+		<dict>
+			<key>delay</key>
+			<real>0.2000</real>
+			<key>frames</key>
+			<array>
+				<string>pve_lv_pass_treasure_1.png</string>
+				<string>pve_lv_pass_treasure_2.png</string>
+				<string>pve_lv_pass_treasure_3.png</string>
+				<string>pve_lv_pass_treasure_4.png</string>
+			</array>
+		</dict>
+		<key>pve_pass_treasure_ani_2</key>
+		<dict>
+			<key>delay</key>
+			<real>0.2000</real>
+			<key>frames</key>
+			<array>
+				<string>pve_lv_pass_treasure_4.png</string>
+				<string>pve_lv_pass_treasure_3.png</string>
+				<string>pve_lv_pass_treasure_2.png</string>
+				<string>pve_lv_pass_treasure_1.png</string>
+			</array>
+		</dict>
+		<key>pve_open_box_ani_2</key>
+		<dict>
+			<key>delay</key>
+			<real>0.1000</real>
+			<key>frames</key>
+			<array>
+				<string>ani_open_box_1.png</string>
+				<string>ani_open_box_2.png</string>
+				<string>ani_open_box_3.png</string>
+				<string>ani_open_box_4.png</string>
+			</array>
+		</dict>
+	</dict>
+</dict>
+</plist>

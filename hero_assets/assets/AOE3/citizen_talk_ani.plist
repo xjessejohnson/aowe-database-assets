@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>citizen_talk</key>
+		<dict>
+			<key>delay</key>
+			<real>0.2</real>
+			<key>frames</key>
+			<array>
+				<string>jumin_jianmian-1.01.png</string>
+				<string>jumin_jianmian-1.02.png</string>
+				<string>jumin_jianmian-1.03.png</string>
+				<string>jumin_jianmian-1.04.png</string>
+				<string>jumin_jianmian-1.05.png</string>
+				<string>jumin_jianmian-1.06.png</string>
+				<string>jumin_jianmian-1.07.png</string>
+				<string>jumin_jianmian-1.08.png</string>
+				<string>jumin_jianmian-1.09.png</string>
+				<string>jumin_jianmian-1.1.png</string>
+				<string>jumin_jianmian-1.11.png</string>
+				<string>jumin_jianmian-1.12.png</string>
+				<string>jumin_jianmian-1.13.png</string>
+				<string>jumin_jianmian-1.14.png</string>
+				<string>jumin_jianmian-1.15.png</string>
+				<string>jumin_jianmian-1.16.png</string>
+			</array>
+		</dict>
+	</dict>
+</dict>
+</plist>

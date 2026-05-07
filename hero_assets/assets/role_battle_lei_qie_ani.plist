@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>anim_lei_qie</key>
+		<dict>
+			<key>delay</key>
+			<real>0.08</real>
+			<key>frames</key>
+			<array>
+				<string>flash01_-animation_1.png</string>
+				<string>flash01_-animation_3.png</string>
+				<string>flash01_-animation_5.png</string>
+				<string>flash01_-animation_7.png</string>
+				<string>flash01_-animation_9.png</string>
+				<string>flash01_-animation_11.png</string>
+				<string>flash01_-animation_13.png</string>
+				<string>flash01_-animation_15.png</string>
+				<string>flash01_-animation_17.png</string>
+				<string>flash01_-animation_19.png</string>
+			</array>
+		</dict>
+	</dict>	
+    <key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>role_battle_lei_qie.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>lumberjack_ani</key>
+		<dict>
+			<key>delay</key>
+			<real>0.2</real>
+			<key>frames</key>
+			<array>
+				<string>fashugongren_0.png</string>
+				<string>fashugongren_1.png</string>
+				<string>fashugongren_2.png</string>
+				<string>fashugongren_3.png</string>
+				<string>fashugongren_4.png</string>
+				<string>fashugongren_5.png</string>
+				<string>fashugongren_6.png</string>
+				<string>fashugongren_7.png</string>
+				<string>fashugongren_8.png</string>
+				<string>fashugongren_9.png</string>
+				<string>fashugongren_10.png</string>
+				<string>fashugongren_11.png</string>
+				<string>fashugongren_12.png</string>
+			</array>
+		</dict>
+		<key>lumberjack_ani1</key>
+		<dict>
+			<key>delay</key>
+			<real>0.2</real>
+			<key>frames</key>
+			<array>
+				<string>fashugongren1_0.png</string>
+				<string>fashugongren1_1.png</string>
+				<string>fashugongren1_2.png</string>
+				<string>fashugongren1_3.png</string>
+				<string>fashugongren1_4.png</string>
+				<string>fashugongren1_5.png</string>
+				<string>fashugongren1_6.png</string>
+				<string>fashugongren1_7.png</string>
+				<string>fashugongren1_8.png</string>
+				<string>fashugongren1_9.png</string>
+				<string>fashugongren1_10.png</string>
+				<string>fashugongren1_11.png</string>
+				<string>fashugongren1_12.png</string>
+			</array>
+		</dict>
+	</dict>
+</dict>
+</plist>

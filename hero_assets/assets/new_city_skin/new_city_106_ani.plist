@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>new_city_106_daiji</key>
+		<dict>
+			<key>delay</key>
+			<real>0.15</real>
+			<key>frames</key>
+			<array>
+				<string>ronghuolingzhu_00.png</string>
+				<string>ronghuolingzhu_01.png</string>
+				<string>ronghuolingzhu_02.png</string>
+				<string>ronghuolingzhu_03.png</string>
+				<string>ronghuolingzhu_04.png</string>
+				<string>ronghuolingzhu_05.png</string>
+				<string>ronghuolingzhu_06.png</string>
+				<string>ronghuolingzhu_07.png</string>
+				<string>ronghuolingzhu_08.png</string>
+				<string>ronghuolingzhu_09.png</string>
+				<string>ronghuolingzhu_10.png</string>
+				<string>ronghuolingzhu_11.png</string>
+				<string>ronghuolingzhu_12.png</string>
+				<string>ronghuolingzhu_13.png</string>
+				<string>ronghuolingzhu_14.png</string>
+				<string>ronghuolingzhu_15.png</string>
+				<string>ronghuolingzhu_16.png</string>
+				<string>ronghuolingzhu_17.png</string>
+				<string>ronghuolingzhu_18.png</string>
+				<string>ronghuolingzhu_19.png</string>
+				<string>ronghuolingzhu_20.png</string>
+				<string>ronghuolingzhu_21.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>new_city_skin/new_city_106.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>unicorn_ani</key>
+		<dict>
+			<key>delay</key>
+			<real>0.1</real>
+			<key>frames</key>
+			<array>
+				<string>unicorn_freeze_1.png</string>
+				<string>unicorn_freeze_2.png</string>
+				<string>unicorn_freeze_3.png</string>
+				<string>unicorn_freeze_4.png</string>
+				<string>unicorn_freeze_5.png</string>
+				<string>unicorn_freeze_6.png</string>
+				<string>unicorn_freeze_7.png</string>
+				<string>unicorn_freeze_8.png</string>
+				<string>unicorn_freeze_9.png</string>
+				<string>unicorn_freeze_10.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+	<dict>
+		<key>spritesheets</key>
+		<array>
+			<string>Beast/unicorn_freeze_set.plist</string>
+		</array>
+		<key>format</key>
+		<integer>1</integer>
+	</dict>
+</dict>
+</plist>

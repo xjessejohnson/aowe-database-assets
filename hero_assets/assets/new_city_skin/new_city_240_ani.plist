@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>new_city_240_daiji</key>
+		<dict>
+			<key>delay</key>
+			<real>0.15</real>
+			<key>frames</key>
+			<array>
+	            <string>zilong_00.png</string>
+	            <string>zilong_01.png</string>
+	            <string>zilong_02.png</string>
+	            <string>zilong_03.png</string>
+	            <string>zilong_04.png</string>
+	            <string>zilong_05.png</string>
+	            <string>zilong_06.png</string>
+	            <string>zilong_07.png</string>
+	            <string>zilong_08.png</string>
+	            <string>zilong_09.png</string>
+	            <string>zilong_10.png</string>
+	            <string>zilong_11.png</string>
+	            <string>zilong_12.png</string>
+	            <string>zilong_13.png</string>
+	            <string>zilong_14.png</string>
+	            <string>zilong_15.png</string>
+	            <string>zilong_16.png</string>
+	            <string>zilong_17.png</string>
+	            <string>zilong_18.png</string>
+	            <string>zilong_19.png</string>
+	            <string>zilong_20.png</string>
+	            <string>zilong_21.png</string>
+	            <string>zilong_22.png</string>
+	            <string>zilong_23.png</string>
+	            <string>zilong_24.png</string>
+	            <string>zilong_25.png</string>
+	            <string>zilong_26.png</string>
+	            <string>zilong_27.png</string>
+	            <string>zilong_28.png</string>
+	            <string>zilong_29.png</string>
+	            <string>zilong_30.png</string>
+	            <string>zilong_31.png</string>
+	            <string>zilong_32.png</string>
+	            <string>zilong_33.png</string>
+	            <string>zilong_34.png</string>
+	            <string>zilong_35.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>new_city_skin/new_city_240.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

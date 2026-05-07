@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--Honghaier Game Editor : Version 1.0 -->
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>map_fire_ani</key>
+		<dict>
+			<key>delay</key>
+			<real>0.1000</real>
+			<key>frames</key>
+			<array>
+				<string>ani_fire_1.png</string>
+				<string>ani_fire_3.png</string>
+				<string>ani_fire_5.png</string>
+				<string>ani_fire_7.png</string>
+				<string>ani_fire_9.png</string>
+				<string>ani_fire_11.png</string>
+			</array>
+		</dict>
+		
+		<key>map_cityleveldown_ani1</key>
+		<dict>
+			<key>delay</key>
+			<real>0.2000</real>
+			<key>frames</key>
+			<array>
+				<string>map_cityleveldown_ani1_1.png</string>
+				<string>map_cityleveldown_ani1_3.png</string>
+				<string>map_cityleveldown_ani1_5.png</string>
+				<string>map_cityleveldown_ani1_7.png</string>
+				<string>map_cityleveldown_ani1_9.png</string>
+				<string>map_cityleveldown_ani1_11.png</string>
+			</array>
+		</dict>
+		
+		<key>map_cityleveldown_ani2</key>
+		<dict>
+			<key>delay</key>
+			<real>0.2000</real>
+			<key>frames</key>
+			<array>
+				<string>map_cityleveldown_ani2_1.png</string>
+				<string>map_cityleveldown_ani2_3.png</string>
+				<string>map_cityleveldown_ani2_5.png</string>
+				<string>map_cityleveldown_ani2_7.png</string>
+				<string>map_cityleveldown_ani2_9.png</string>
+				<string>map_cityleveldown_ani2_11.png</string>
+			</array>
+		</dict>
+		
+		<key>map_cityleveldown_ani3</key>
+		<dict>
+			<key>delay</key>
+			<real>0.2000</real>
+			<key>frames</key>
+			<array>
+				<string>map_cityleveldown_ani3_1.png</string>
+				<string>map_cityleveldown_ani3_3.png</string>
+				<string>map_cityleveldown_ani3_5.png</string>
+				<string>map_cityleveldown_ani3_7.png</string>
+				<string>map_cityleveldown_ani3_9.png</string>
+				<string>map_cityleveldown_ani3_11.png</string>
+			</array>
+		</dict>
+		
+	</dict>
+</dict>
+</plist>

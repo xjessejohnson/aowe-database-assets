@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>LuckyTurntableSuper</key>
+		<dict>
+			<key>delay</key>
+			<real>0.15</real>
+			<key>frames</key>
+			<array>
+				<string>LuckyTurntableSuper1.png</string>
+				<string>LuckyTurntableSuper3.png</string>
+				<string>LuckyTurntableSuper5.png</string>
+				<string>LuckyTurntableSuper7.png</string>
+				<string>LuckyTurntableSuper9.png</string>
+				<string>LuckyTurntableSuper11.png</string>
+				<string>LuckyTurntableSuper13.png</string>
+				<string>LuckyTurntableSuper15.png</string>
+				<string>LuckyTurntableSuper17.png</string>
+				<string>LuckyTurntableSuper19.png</string>
+				<string>LuckyTurntableSuper21.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>common/LuckyTurntableSuper.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

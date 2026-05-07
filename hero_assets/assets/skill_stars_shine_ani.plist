@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>stars_shine</key>
+		<dict>
+			<key>delay</key>
+			<real>0.1</real>
+			<key>frames</key>
+			<array>
+				<string>jn_shitu1_00.png</string>
+				<string>jn_shitu1_01.png</string>
+				<string>jn_shitu1_02.png</string>
+				<string>jn_shitu1_03.png</string>
+				<string>jn_shitu1_04.png</string>
+				<string>jn_shitu1_05.png</string>
+				<string>jn_shitu1_06.png</string>	
+				<string>jn_shitu1_07.png</string>
+				<string>jn_shitu1_08.png</string>
+				<string>jn_shitu1_09.png</string>	
+				<string>jn_shitu1_10.png</string>
+				<string>jn_shitu1_11.png</string>
+				<string>jn_shitu1_12.png</string>
+				<string>jn_shitu1_13.png</string>	
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>skill_stars_shine_set.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

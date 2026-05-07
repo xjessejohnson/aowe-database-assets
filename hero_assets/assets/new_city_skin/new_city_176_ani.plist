@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>new_city_176_daiji</key>
+		<dict>
+			<key>delay</key>
+			<real>0.15</real>
+			<key>frames</key>
+			<array>
+	            <string>kongluo_00.png</string>
+	            <string>kongluo_01.png</string>
+	            <string>kongluo_02.png</string>
+	            <string>kongluo_03.png</string>
+	            <string>kongluo_04.png</string>
+	            <string>kongluo_05.png</string>
+	            <string>kongluo_06.png</string>
+	            <string>kongluo_07.png</string>
+	            <string>kongluo_08.png</string>
+	            <string>kongluo_09.png</string>
+	            <string>kongluo_10.png</string>
+	            <string>kongluo_11.png</string>
+	            <string>kongluo_12.png</string>
+	            <string>kongluo_13.png</string>
+	            <string>kongluo_14.png</string>
+	            <string>kongluo_15.png</string>
+	            <string>kongluo_16.png</string>
+	            <string>kongluo_17.png</string>
+	            <string>kongluo_18.png</string>
+	            <string>kongluo_19.png</string>
+	            <string>kongluo_20.png</string>
+	            <string>kongluo_21.png</string>
+	            <string>kongluo_22.png</string>
+	            <string>kongluo_23.png</string>
+	            <string>kongluo_24.png</string>
+	            <string>kongluo_25.png</string>
+	            <string>kongluo_26.png</string>
+	            <string>kongluo_27.png</string>
+	            <string>kongluo_28.png</string>
+	            <string>kongluo_29.png</string>
+	            <string>kongluo_30.png</string>
+	            <string>kongluo_31.png</string>
+	            <string>kongluo_32.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>new_city_skin/new_city_176.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

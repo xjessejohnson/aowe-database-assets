@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>god_and_demon_4</key>
+		<dict>
+			<key>delay</key>
+			<real>0.1</real>
+			<key>frames</key>
+			<array>
+				<string>god_1.png</string>
+				<string>god_2.png</string>
+				<string>god_3.png</string>
+				<string>god_4.png</string>
+				<string>god_5.png</string>
+				<string>god_6.png</string>
+				<string>god_7.png</string>
+				<string>god_8.png</string>
+				<string>god_9.png</string>
+				<string>god_10.png</string>
+				<string>god_11.png</string>
+				<string>god_12.png</string>
+				<string>god_13.png</string>
+				<string>god_14.png</string>
+				<string>god_15.png</string>
+				<string>god_16.png</string>
+				<string>god_17.png</string>
+				<string>god_18.png</string>
+				<string>god_19.png</string>
+				<string>god_20.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>god_and_demon_4_set.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>new_city_115_daiji</key>
+		<dict>
+			<key>delay</key>
+			<real>0.15</real>
+			<key>frames</key>
+			<array>
+				<string>meiguiwuniang_00.png</string>
+				<string>meiguiwuniang_01.png</string>
+				<string>meiguiwuniang_02.png</string>
+				<string>meiguiwuniang_03.png</string>
+				<string>meiguiwuniang_04.png</string>
+				<string>meiguiwuniang_05.png</string>
+				<string>meiguiwuniang_06.png</string>
+				<string>meiguiwuniang_07.png</string>
+				<string>meiguiwuniang_08.png</string>
+				<string>meiguiwuniang_09.png</string>
+				<string>meiguiwuniang_10.png</string>
+				<string>meiguiwuniang_11.png</string>
+				<string>meiguiwuniang_12.png</string>
+				<string>meiguiwuniang_13.png</string>
+				<string>meiguiwuniang_14.png</string>
+				<string>meiguiwuniang_15.png</string>
+				<string>meiguiwuniang_16.png</string>
+				<string>meiguiwuniang_17.png</string>
+				<string>meiguiwuniang_18.png</string>
+				<string>meiguiwuniang_19.png</string>
+				<string>meiguiwuniang_20.png</string>
+				<string>meiguiwuniang_21.png</string>
+				<string>meiguiwuniang_22.png</string>
+				<string>meiguiwuniang_23.png</string>
+				<string>meiguiwuniang_24.png</string>
+				<string>meiguiwuniang_25.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>new_city_skin/new_city_115.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

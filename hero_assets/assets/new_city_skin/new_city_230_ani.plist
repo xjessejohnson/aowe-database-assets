@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>new_city_230_daiji</key>
+		<dict>
+			<key>delay</key>
+			<real>0.15</real>
+			<key>frames</key>
+			<array>
+	            <string>leizhenzi_00.png</string>
+	            <string>leizhenzi_01.png</string>
+	            <string>leizhenzi_02.png</string>
+	            <string>leizhenzi_03.png</string>
+	            <string>leizhenzi_04.png</string>
+	            <string>leizhenzi_05.png</string>
+	            <string>leizhenzi_06.png</string>
+	            <string>leizhenzi_07.png</string>
+	            <string>leizhenzi_08.png</string>
+	            <string>leizhenzi_09.png</string>
+	            <string>leizhenzi_10.png</string>
+	            <string>leizhenzi_11.png</string>
+	            <string>leizhenzi_12.png</string>
+	            <string>leizhenzi_13.png</string>
+	            <string>leizhenzi_14.png</string>
+	            <string>leizhenzi_15.png</string>
+	            <string>leizhenzi_16.png</string>
+	            <string>leizhenzi_17.png</string>
+	            <string>leizhenzi_18.png</string>
+	            <string>leizhenzi_19.png</string>
+	            <string>leizhenzi_20.png</string>
+	            <string>leizhenzi_21.png</string>
+	            <string>leizhenzi_22.png</string>
+	            <string>leizhenzi_23.png</string>
+	            <string>leizhenzi_24.png</string>
+	            <string>leizhenzi_25.png</string>
+	            <string>leizhenzi_26.png</string>
+	            <string>leizhenzi_27.png</string>
+	            <string>leizhenzi_28.png</string>
+	            <string>leizhenzi_29.png</string>
+	            <string>leizhenzi_30.png</string>
+	            <string>leizhenzi_31.png</string>
+	            <string>leizhenzi_32.png</string>
+	            <string>leizhenzi_33.png</string>
+	            <string>leizhenzi_34.png</string>
+	            <string>leizhenzi_35.png</string>
+	            <string>leizhenzi_36.png</string>
+	            <string>leizhenzi_37.png</string>
+	            <string>leizhenzi_38.png</string>
+	            <string>leizhenzi_39.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>new_city_skin/new_city_230.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>new_city_201_daiji</key>
+		<dict>
+			<key>delay</key>
+			<real>0.15</real>
+			<key>frames</key>
+			<array>
+	            <string>longzhiwangzuo_00.png</string>
+	            <string>longzhiwangzuo_01.png</string>
+	            <string>longzhiwangzuo_02.png</string>
+	            <string>longzhiwangzuo_03.png</string>
+	            <string>longzhiwangzuo_04.png</string>
+	            <string>longzhiwangzuo_05.png</string>
+	            <string>longzhiwangzuo_06.png</string>
+	            <string>longzhiwangzuo_07.png</string>
+	            <string>longzhiwangzuo_08.png</string>
+	            <string>longzhiwangzuo_09.png</string>
+	            <string>longzhiwangzuo_010.png</string>
+	            <string>longzhiwangzuo_011.png</string>
+	            <string>longzhiwangzuo_012.png</string>
+	            <string>longzhiwangzuo_013.png</string>
+	            <string>longzhiwangzuo_014.png</string>
+	            <string>longzhiwangzuo_015.png</string>
+	            <string>longzhiwangzuo_016.png</string>
+	            <string>longzhiwangzuo_017.png</string>
+	            <string>longzhiwangzuo_018.png</string>
+	            <string>longzhiwangzuo_019.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>new_city_skin/new_city_201.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

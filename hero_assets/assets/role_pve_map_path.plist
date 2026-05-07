@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>show_assemble</key>
+		<dict>
+			<key>delay</key>
+			<real>0.06</real>
+			<key>frames</key>
+			<array>
+				<string>pve_map_path_0.png</string>
+				<string>pve_map_path_1.png</string>
+				<string>pve_map_path_2.png</string>
+				<string>pve_map_path_3.png</string>
+			</array>
+		</dict>
+	</dict>
+</dict>
+</plist>

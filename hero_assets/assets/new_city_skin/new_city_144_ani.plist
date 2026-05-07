@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>new_city_144_daiji</key>
+		<dict>
+			<key>delay</key>
+			<real>0.15</real>
+			<key>frames</key>
+			<array>
+	            <string>shenweimachao_00.png</string>
+	            <string>shenweimachao_02.png</string>
+	            <string>shenweimachao_04.png</string>
+	            <string>shenweimachao_06.png</string>
+	            <string>shenweimachao_08.png</string>
+	            <string>shenweimachao_10.png</string>
+	            <string>shenweimachao_12.png</string>
+	            <string>shenweimachao_14.png</string>
+	            <string>shenweimachao_16.png</string>
+	            <string>shenweimachao_18.png</string>
+	            <string>shenweimachao_20.png</string>
+	            <string>shenweimachao_22.png</string>
+	            <string>shenweimachao_24.png</string>
+	            <string>shenweimachao_26.png</string>
+	            <string>shenweimachao_28.png</string>
+	            <string>shenweimachao_30.png</string>
+	            <string>shenweimachao_32.png</string>
+	            <string>shenweimachao_34.png</string>
+	            <string>shenweimachao_36.png</string>
+	            <string>shenweimachao_38.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>new_city_skin/new_city_144.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

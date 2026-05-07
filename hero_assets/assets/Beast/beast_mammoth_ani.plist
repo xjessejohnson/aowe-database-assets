@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>mammoth_att_ani</key>
+		<dict>
+			<key>delay</key>
+			<real>0.1</real>
+			<key>frames</key>
+			<array>
+				<string>mengmaxiang_gongji_1.png</string>
+				<string>mengmaxiang_gongji_7.png</string>
+				<string>mengmaxiang_gongji_8.png</string>
+				<string>mengmaxiang_gongji_9.png</string>
+				<string>mengmaxiang_gongji_10.png</string>
+				<string>mengmaxiang_gongji_11.png</string>
+				<string>mengmaxiang_gongji_12.png</string>
+				<string>mengmaxiang_gongji_13.png</string>
+				<string>mengmaxiang_gongji_14.png</string>
+				<string>mengmaxiang_gongji_15.png</string>
+				<string>mengmaxiang_gongji_16.png</string>
+				<string>mengmaxiang_gongji_17.png</string>
+				<string>mengmaxiang_gongji_1.png</string>
+			</array>
+		</dict>
+		<key>mammoth_wait_ani</key>
+		<dict>
+			<key>delay</key>
+			<real>0.1</real>
+			<key>frames</key>
+			<array>
+				<string>mengmaxiang_gongji_1.png</string>
+				<string>mengmaxiang_gongji_2.png</string>
+				<string>mengmaxiang_gongji_3.png</string>
+				<string>mengmaxiang_gongji_4.png</string>
+				<string>mengmaxiang_gongji_5.png</string>
+				<string>mengmaxiang_gongji_6.png</string>
+				<string>mengmaxiang_gongji_1.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+	<dict>
+		<key>spritesheets</key>
+		<array>
+			<string>Beast/beast_mammoth_set.plist</string>
+		</array>
+		<key>format</key>
+		<integer>1</integer>
+	</dict>
+</dict>
+</plist>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>new_city_219_daiji</key>
+		<dict>
+			<key>delay</key>
+			<real>0.15</real>
+			<key>frames</key>
+			<array>
+	            <string>duoluoangle_00.png</string>
+	            <string>duoluoangle_02.png</string>
+	            <string>duoluoangle_04.png</string>
+	            <string>duoluoangle_06.png</string>
+	            <string>duoluoangle_08.png</string>
+	            <string>duoluoangle_10.png</string>
+	            <string>duoluoangle_12.png</string>
+	            <string>duoluoangle_14.png</string>
+	            <string>duoluoangle_16.png</string>
+	            <string>duoluoangle_18.png</string>
+	            <string>duoluoangle_20.png</string>
+	            <string>duoluoangle_22.png</string>
+	            <string>duoluoangle_24.png</string>
+	            <string>duoluoangle_26.png</string>
+	            <string>duoluoangle_28.png</string>
+	            <string>duoluoangle_30.png</string>
+	            <string>duoluoangle_32.png</string>
+	            <string>duoluoangle_34.png</string>
+	            <string>duoluoangle_36.png</string>
+	            <string>duoluoangle_38.png</string>
+	            <string>duoluoangle_40.png</string>
+	            <string>duoluoangle_42.png</string>
+	            <string>duoluoangle_44.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>new_city_skin/new_city_219.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

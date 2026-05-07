@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>dice_ani</key>
+		<dict>
+			<key>delay</key>
+			<real>0.05</real>
+			<key>frames</key>
+			<array>
+				<string>dice_1.png</string>
+				<string>dice_2.png</string>
+				<string>dice_2_1.png</string>
+				<string>dice_3.png</string>
+				<string>dice_3_1.png</string>
+				<string>dice_4.png</string>
+				<string>dice_4_1.png</string>
+				<string>dice_5.png</string>
+				<string>dice_5_1.png</string>
+				<string>dice_6.png</string>
+				<string>dice_6_1.png</string>
+				<string>dice_7.png</string>
+			</array>
+		</dict>
+		<key>properties</key>
+		<dict>
+			<key>spritesheets</key>
+			<array>
+				<string>dice_set.plist</string>
+			</array>
+			<key>format</key>
+			<integer>1</integer>
+		</dict>
+	</dict>
+</dict>
+</plist>

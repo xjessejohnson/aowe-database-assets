@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>new_city_171_daiji</key>
+		<dict>
+			<key>delay</key>
+			<real>0.15</real>
+			<key>frames</key>
+			<array>
+	            <string>elingqishi_00.png</string>
+	            <string>elingqishi_01.png</string>
+	            <string>elingqishi_02.png</string>
+	            <string>elingqishi_03.png</string>
+	            <string>elingqishi_04.png</string>
+	            <string>elingqishi_05.png</string>
+	            <string>elingqishi_06.png</string>
+	            <string>elingqishi_07.png</string>
+	            <string>elingqishi_08.png</string>
+	            <string>elingqishi_09.png</string>
+	            <string>elingqishi_10.png</string>
+	            <string>elingqishi_11.png</string>
+	            <string>elingqishi_12.png</string>
+	            <string>elingqishi_13.png</string>
+	            <string>elingqishi_14.png</string>
+	            <string>elingqishi_15.png</string>
+	            <string>elingqishi_16.png</string>
+	            <string>elingqishi_17.png</string>
+	            <string>elingqishi_18.png</string>
+	            <string>elingqishi_19.png</string>
+	            <string>elingqishi_20.png</string>
+	            <string>elingqishi_21.png</string>
+	            <string>elingqishi_22.png</string>
+	            <string>elingqishi_23.png</string>
+	            <string>elingqishi_24.png</string>
+	            <string>elingqishi_25.png</string>
+	            <string>elingqishi_26.png</string>
+	            <string>elingqishi_27.png</string>
+	            <string>elingqishi_28.png</string>
+	            <string>elingqishi_29.png</string>
+	            <string>elingqishi_30.png</string>
+	            <string>elingqishi_31.png</string>
+	            <string>elingqishi_32.png</string>
+	            <string>elingqishi_33.png</string>
+	            <string>elingqishi_34.png</string>
+	            <string>elingqishi_35.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>new_city_skin/new_city_171.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

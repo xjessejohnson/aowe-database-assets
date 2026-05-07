@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>tianshi_daiji</key>
+		<dict>
+			<key>delay</key>
+			<real>0.1</real>
+			<key>frames</key>
+			<array>
+				<string>tianshi_daiji_00000.png</string>
+				<string>tianshi_daiji_00015.png</string>
+				<string>tianshi_daiji_00030.png</string>
+				<string>tianshi_daiji_00045.png</string>
+			</array>
+		</dict>
+		<key>tianshi_gongji</key>
+		<dict>
+			<key>delay</key>
+			<real>0.1</real>
+			<key>frames</key>
+			<array>
+				<string>tianshi_gongji_00000.png</string>
+				<string>tianshi_gongji_00010.png</string>
+				<string>tianshi_gongji_00015.png</string>
+				<string>tianshi_gongji_00018.png</string>
+				<string>tianshi_gongji_00023.png</string>
+				<string>tianshi_gongji_00030.png</string>
+				<string>tianshi_gongji_00031.png</string>
+				<string>tianshi_gongji_00034.png</string>
+				<string>tianshi_gongji_00039.png</string>
+				<string>tianshi_gongji_00046.png</string>
+			</array>
+		</dict>
+		<key>tianshi_shouji</key>
+		<dict>
+			<key>delay</key>
+			<real>0.1</real>
+			<key>frames</key>
+			<array>
+				<string>tianshi_shouji_00000.png</string>
+				<string>tianshi_shouji_00001.png</string>
+				<string>tianshi_shouji_00002.png</string>
+				<string>tianshi_shouji_00004.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>tianshizhandou.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

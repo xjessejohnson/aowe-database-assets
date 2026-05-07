@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>new_city_140_daiji</key>
+		<dict>
+			<key>delay</key>
+			<real>0.15</real>
+			<key>frames</key>
+			<array>
+	            <string>anheihaidaochuan_00.png</string>
+	            <string>anheihaidaochuan_02.png</string>
+	            <string>anheihaidaochuan_04.png</string>
+	            <string>anheihaidaochuan_06.png</string>
+	            <string>anheihaidaochuan_08.png</string>
+	            <string>anheihaidaochuan_10.png</string>
+	            <string>anheihaidaochuan_12.png</string>
+	            <string>anheihaidaochuan_14.png</string>
+	            <string>anheihaidaochuan_16.png</string>
+	            <string>anheihaidaochuan_18.png</string>
+	            <string>anheihaidaochuan_20.png</string>
+	            <string>anheihaidaochuan_22.png</string>
+	            <string>anheihaidaochuan_24.png</string>
+	            <string>anheihaidaochuan_26.png</string>
+	            <string>anheihaidaochuan_28.png</string>
+	            <string>anheihaidaochuan_30.png</string>
+	            <string>anheihaidaochuan_31.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>new_city_skin/new_city_140.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

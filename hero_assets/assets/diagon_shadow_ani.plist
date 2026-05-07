@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>diagon_shadow_fly</key>
+		<dict>
+			<key>delay</key>
+			<real>0.2</real>
+			<key>frames</key>
+			<array>
+				<string>Dragon_1.png</string>
+				<string>Dragon_2.png</string>
+				<string>Dragon_3.png</string>
+				<string>Dragon_4.png</string>
+				<string>Dragon_5.png</string>
+				<string>Dragon_6.png</string>
+				<string>Dragon_7.png</string>
+				<string>Dragon_8.png</string>
+				<string>Dragon_9.png</string>
+				<string>Dragon_10.png</string>
+				<string>Dragon_11.png</string>
+				<string>Dragon_12.png</string>
+				<string>Dragon_13.png</string>
+				<string>Dragon_14.png</string>
+				<string>Dragon_15.png</string>
+				<string>Dragon_16.png</string>
+				<string>Dragon_17.png</string>
+				<string>Dragon_18.png</string>
+				<string>Dragon_19.png</string>
+				<string>Dragon_20.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+	<dict>
+		<key>spritesheets</key>
+		<array>
+			<string>diagon_shadow_set.plist</string>
+		</array>
+		<key>format</key>
+		<integer>1</integer>
+	</dict>
+</dict>
+</plist>

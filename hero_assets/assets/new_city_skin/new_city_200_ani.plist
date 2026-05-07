@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>new_city_200_daiji</key>
+		<dict>
+			<key>delay</key>
+			<real>0.15</real>
+			<key>frames</key>
+			<array>
+	            <string>xlt_00.png</string>
+	            <string>xlt_01.png</string>
+	            <string>xlt_02.png</string>
+	            <string>xlt_03.png</string>
+	            <string>xlt_04.png</string>
+	            <string>xlt_05.png</string>
+	            <string>xlt_06.png</string>
+	            <string>xlt_07.png</string>
+	            <string>xlt_08.png</string>
+	            <string>xlt_09.png</string>
+	            <string>xlt_10.png</string>
+	            <string>xlt_11.png</string>
+	            <string>xlt_12.png</string>
+	            <string>xlt_13.png</string>
+	            <string>xlt_14.png</string>
+	            <string>xlt_15.png</string>
+	            <string>xlt_16.png</string>
+	            <string>xlt_17.png</string>
+	            <string>xlt_18.png</string>
+	            <string>xlt_19.png</string>
+	            <string>xlt_20.png</string>
+	            <string>xlt_21.png</string>
+	            <string>xlt_22.png</string>
+	            <string>xlt_23.png</string>
+	            <string>xlt_24.png</string>
+	            <string>xlt_25.png</string>
+	            <string>xlt_26.png</string>
+	            <string>xlt_27.png</string>
+	            <string>xlt_28.png</string>
+	            <string>xlt_29.png</string>
+	            <string>xlt_30.png</string>
+	            <string>xlt_31.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>new_city_skin/new_city_200.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

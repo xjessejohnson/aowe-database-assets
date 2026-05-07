@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>daiji</key>
+		<dict>
+			<key>delay</key>
+			<real>0.1</real>
+			<key>frames</key>
+			<array>
+				<string>RedGreenCrystalBroken1.png</string>
+				<string>RedGreenCrystalBroken2.png</string>
+				<string>RedGreenCrystalBroken3.png</string>
+				<string>RedGreenCrystalBroken4.png</string>
+				<string>RedGreenCrystalBroken5.png</string>
+				<string>RedGreenCrystalBroken6.png</string>
+				<string>RedGreenCrystalBroken7.png</string>
+				<string>RedGreenCrystalBroken8.png</string>
+				<string>RedGreenCrystalBroken9.png</string>
+				<string>RedGreenCrystalBroken10.png</string>
+				<string>RedGreenCrystalBroken11.png</string>
+				<string>RedGreenCrystalBroken12.png</string>
+				<string>RedGreenCrystalBroken13.png</string>
+				<string>RedGreenCrystalBroken14.png</string>
+				<string>RedGreenCrystalBroken15.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>common/RedGreenCrystalBroken.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

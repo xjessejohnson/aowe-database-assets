@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>NewHeroEnterWitch</key>
+		<dict>
+			<key>delay</key>
+			<real>0.1</real>
+			<key>frames</key>
+			<array>
+				<string>NewHeroEnterAvtar01.png</string>
+				<string>NewHeroEnterAvtar02.png</string>
+				<string>NewHeroEnterAvtar03.png</string>
+				<string>NewHeroEnterAvtar04.png</string>
+				<string>NewHeroEnterAvtar05.png</string>
+				<string>NewHeroEnterAvtar06.png</string>
+				<string>NewHeroEnterAvtar07.png</string>
+				<string>NewHeroEnterAvtar08.png</string>
+				<string>NewHeroEnterAvtar09.png</string>
+				<string>NewHeroEnterAvtar10.png</string>
+				<string>NewHeroEnterAvtar11.png</string>
+				<string>NewHeroEnterAvtar12.png</string>
+				<string>NewHeroEnterAvtar13.png</string>
+				<string>NewHeroEnterAvtar14.png</string>
+				<string>NewHeroEnterAvtar15.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>common/NewHeroEnterWitch.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

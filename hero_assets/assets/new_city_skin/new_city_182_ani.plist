@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>new_city_182_daiji</key>
+		<dict>
+			<key>delay</key>
+			<real>0.15</real>
+			<key>frames</key>
+			<array>
+	            <string>shengdan_00.png</string>
+	            <string>shengdan_01.png</string>
+	            <string>shengdan_02.png</string>
+	            <string>shengdan_03.png</string>
+	            <string>shengdan_04.png</string>
+	            <string>shengdan_05.png</string>
+	            <string>shengdan_06.png</string>
+	            <string>shengdan_07.png</string>
+	            <string>shengdan_08.png</string>
+	            <string>shengdan_09.png</string>
+	            <string>shengdan_10.png</string>
+	            <string>shengdan_11.png</string>
+	            <string>shengdan_12.png</string>
+	            <string>shengdan_13.png</string>
+	            <string>shengdan_14.png</string>
+	            <string>shengdan_15.png</string>
+	            <string>shengdan_16.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>new_city_skin/new_city_182.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

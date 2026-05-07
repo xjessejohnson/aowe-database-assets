@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>new_city_169_daiji</key>
+		<dict>
+			<key>delay</key>
+			<real>0.15</real>
+			<key>frames</key>
+			<array>
+	            <string>weijingzhanshi_00.png</string>
+	            <string>weijingzhanshi_01.png</string>
+	            <string>weijingzhanshi_02.png</string>
+	            <string>weijingzhanshi_03.png</string>
+	            <string>weijingzhanshi_04.png</string>
+	            <string>weijingzhanshi_05.png</string>
+	            <string>weijingzhanshi_06.png</string>
+	            <string>weijingzhanshi_07.png</string>
+	            <string>weijingzhanshi_08.png</string>
+	            <string>weijingzhanshi_09.png</string>
+	            <string>weijingzhanshi_10.png</string>
+	            <string>weijingzhanshi_11.png</string>
+	            <string>weijingzhanshi_12.png</string>
+	            <string>weijingzhanshi_13.png</string>
+	            <string>weijingzhanshi_14.png</string>
+	            <string>weijingzhanshi_15.png</string>
+	            <string>weijingzhanshi_16.png</string>
+	            <string>weijingzhanshi_17.png</string>
+	            <string>weijingzhanshi_18.png</string>
+	            <string>weijingzhanshi_19.png</string>
+	            <string>weijingzhanshi_20.png</string>
+	            <string>weijingzhanshi_21.png</string>
+	            <string>weijingzhanshi_22.png</string>
+	            <string>weijingzhanshi_23.png</string>
+	            <string>weijingzhanshi_24.png</string>
+	            <string>weijingzhanshi_25.png</string>
+	            <string>weijingzhanshi_26.png</string>
+	            <string>weijingzhanshi_27.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+    <dict>
+        <key>spritesheets</key>
+        <array>
+            <string>new_city_skin/new_city_169.plist</string>
+        </array>
+        <key>format</key>
+        <integer>1</integer>
+    </dict>
+</dict>
+</plist>

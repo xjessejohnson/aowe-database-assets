@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animations</key>
+	<dict>
+		<key>qiongqi_att_ani</key>
+		<dict>
+			<key>delay</key>
+			<real>0.1</real>
+			<key>frames</key>
+			<array>
+				<string>qiongqi_1.png</string>
+				<string>qiongqi_2.png</string>
+				<string>qiongqi_3.png</string>
+				<string>qiongqi_4.png</string>
+				<string>qiongqi_5.png</string>
+				<string>qiongqi_6.png</string>
+				<string>qiongqi_7.png</string>
+				<string>qiongqi_8.png</string>
+				<string>qiongqi_9.png</string>
+				<string>qiongqi_10.png</string>
+				<string>qiongqi_11.png</string>
+				<string>qiongqi_12.png</string>
+				<string>qiongqi_13.png</string>
+				<string>qiongqi_14.png</string>
+			</array>
+		</dict>
+	</dict>
+	<key>properties</key>
+	<dict>
+		<key>spritesheets</key>
+		<array>
+			<string>Beast/beast_qiongqi_set.plist</string>
+		</array>
+		<key>format</key>
+		<integer>1</integer>
+	</dict>
+</dict>
+</plist>
